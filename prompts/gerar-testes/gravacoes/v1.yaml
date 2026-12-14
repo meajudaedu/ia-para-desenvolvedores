@@ -1,0 +1,12 @@
+prompt_sha256: 1d2b98bd36826c416b9f71aa6bb0da8049f17607c2c82e1f953ecbd6a6a5b242
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real usando --gravar
+respostas:
+  desconto-por-volume: "```python\nfrom decimal import Decimal\n\
+    \nimport pytest\n\nfrom aurora_precos.desconto import desconto_por_volume\n\
+    \n\ndef test_ate_nove_unidades_nao_tem_desconto():\n    assert\
+    \ desconto_por_volume(9) == Decimal(\"0\")\n\n\ndef test_de_dez_a_quarenta_e_nove_tem_cinco_por_cento():\n\
+    \    assert desconto_por_volume(10) == Decimal(\"0.05\")\n\
+    \    assert desconto_por_volume(49) == Decimal(\"0.05\")\n\
+    \n\ndef test_quantidade_zero_e_recusada():\n    with pytest.raises(ValueError):\n\
+    \        desconto_por_volume(0)\n```"

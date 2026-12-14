@@ -1,0 +1,9 @@
+prompt_sha256: 0d0bca9d5ee4f33f835bbdd599d76da7ff65feed92a713d6e7408a4e37b6fda7
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real usando --gravar
+respostas:
+  boleto-valor-errado: financeiro
+  pedido-incompleto: logistica
+  nota-fora-do-portal: sistema
+  desconto-prometido: financeiro
+  tabela-de-precos: comercial

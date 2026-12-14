@@ -1,0 +1,22 @@
+- id: frete-com-decimal
+  variaveis:
+    contexto: |
+      aurora/frete.py tem total_com_frete(total, frete), que
+      soma em float. tests/test_frete.py existe e passa.
+    tarefa: |
+      Trocar o cálculo de total_com_frete para Decimal com
+      ROUND_HALF_UP, sem mudar a assinatura da função.
+  verificacoes:
+    - json: true
+    - min_itens: [passos, 2]
+    - contem: test
+- id: portal-lento
+  variaveis:
+    contexto: |
+      O portal do cliente é PHP 8.4 com PostgreSQL. Não há
+      medição de tempo de resposta por página.
+    tarefa: |
+      Melhorar o desempenho do portal.
+  verificacoes:
+    - json: true
+    - min_itens: [perguntas, 1]

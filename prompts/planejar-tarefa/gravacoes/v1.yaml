@@ -1,0 +1,16 @@
+prompt_sha256: de2da7b54a64e45bd9e9e78ed7c0616a5e1ad08570a8832ec21c05ac3dcc8226
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real usando --gravar
+respostas:
+  frete-com-decimal: '{"passos": [{"descricao": "Escrever testes
+    com valores que dão diferença entre float e Decimal", "arquivos":
+    ["tests/test_frete.py"], "criterio_de_aceite": "Os testes
+    novos falham com o código atual"}, {"descricao": "Trocar a
+    soma para Decimal com ROUND_HALF_UP", "arquivos": ["aurora/frete.py"],
+    "criterio_de_aceite": "uv run pytest passa sem mudar a assinatura"}],
+    "perguntas": []}'
+  portal-lento: '{"passos": [{"descricao": "Medir o tempo de resposta
+    das páginas mais usadas", "arquivos": [], "criterio_de_aceite":
+    "Relatório com o tempo de cada página"}], "perguntas": ["Quais
+    páginas o cliente reclama que estão lentas?", "Qual tempo
+    de resposta é aceitável?"]}'

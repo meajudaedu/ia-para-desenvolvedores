@@ -1,0 +1,13 @@
+nome: revisar-diff
+versao: 1
+descricao: Primeira versão, escrita às pressas no chat do time.
+max_tokens: 800
+variaveis: [diff]
+sistema: |
+  Você é um revisor de código experiente.
+usuario: |
+  Revise o código abaixo e aponte os problemas.
+
+  $diff
+changelog:
+  - "v1: texto que o Lucas colava no chat"

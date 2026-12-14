@@ -1,0 +1,11 @@
+%% Figura 7.1 — Onde fica cada parte do prompt
+flowchart TB
+  subgraph S["Mensagem de sistema (muda pouco)"]
+    A["Identidade e objetivo"] --> B["Instruções e restrições"]
+    B --> C["Formato de saída"]
+    C --> D["Exemplos e contraexemplos"]
+  end
+  subgraph U["Mensagem do usuário (muda a cada chamada)"]
+    E["Dados do caso, entre tags"] --> F["Pedido, no fim"]
+  end
+  S --> U

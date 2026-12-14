@@ -1,0 +1,10 @@
+prompt_sha256: 6a80823775d391fb3577c605ac14c039d9e7b485811b2b69c025046eb9d1ac37
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real usando --gravar
+respostas:
+  sql-com-fstring: A função monta o SQL com f-string, o que abre
+    espaço para injeção de SQL. Use parâmetros na consulta.
+  frete-em-float: Somar valores em float pode gerar erros de arredondamento.
+    Considere usar Decimal.
+  teste-de-fronteira: O teste está claro e cobre a fronteira entre
+    as faixas. Nada a apontar.

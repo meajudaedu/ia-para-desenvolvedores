@@ -1,0 +1,9 @@
+%% Figura 8.1 — O montador decide o que entra em cada chamada
+flowchart LR
+  R["Regras do<br/>projeto"] --> M(["Montador<br/>orçamento + prioridade"])
+  D["Documentos"] -->|busca| M
+  H["Histórico"] -->|recentes + resumo| M
+  E["Estado e<br/>memória"] --> M
+  P["Pergunta"] --> M
+  M --> C["Mensagens<br/>da chamada"]
+  M --> L["Relatório: o que<br/>entrou e o que saiu"]

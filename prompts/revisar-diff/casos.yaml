@@ -1,0 +1,38 @@
+- id: sql-com-fstring
+  variaveis:
+    diff: |
+      +++ b/aurora/pedidos.py
+      @@ -10,0 +11,4 @@
+      +def pedidos_do_cliente(conexao, cliente_id):
+      +    sql = ("SELECT id, emissao FROM pedidos "
+      +           f"WHERE cliente_id = {cliente_id}")
+      +    return conexao.execute(sql).fetchall()
+  verificacoes:
+    - json: true
+    - igual: [veredito, pedir_mudancas]
+    - min_itens: [achados, 1]
+    - contem: sql
+- id: frete-em-float
+  variaveis:
+    diff: |
+      +++ b/aurora/frete.py
+      @@ -20,0 +21,3 @@
+      +def total_com_frete(total, frete):
+      +    soma = float(total) + float(frete)
+      +    return round(soma, 2)
+  verificacoes:
+    - json: true
+    - igual: [veredito, pedir_mudancas]
+    - contem: decimal
+- id: teste-de-fronteira
+  variaveis:
+    diff: |
+      +++ b/tests/test_desconto.py
+      @@ -12,0 +13,4 @@
+      +def test_cinquenta_unidades_ja_tem_oito_por_cento():
+      +    assert desconto_por_volume(49) == Decimal("0.05")
+      +    assert desconto_por_volume(50) == Decimal("0.08")
+      +
+  verificacoes:
+    - json: true
+    - igual: [veredito, aprovar]

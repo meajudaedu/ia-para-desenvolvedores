@@ -65,3 +65,28 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 4 (7 testes do avaliador) | executado e validado; comparação com modelos reais revisada sem execução |
 | Lab 5 (4 testes) | executado e validado com Ollama simulado; execução com modelo real revisada |
 | Lab 6 (13 testes) e cenários do verificador | executado e validado |
+
+## Parte III (capítulos 7 e 8) — 14/12/2026
+
+- **Cap. 7, Lab 7:** prompts em YAML na pasta `prompts/`, um arquivo por versão, com variáveis
+  declaradas e `string.Template` (cifrão literal escrito `$$`). Exemplos e contraexemplos vão no
+  sistema, entre tags. `versoes.lock` guarda o SHA-256 de cada versão publicada; versão publicada
+  não se edita. Regressão com verificações determinísticas (JSON, igualdade, contém, limites).
+- **Gravações de `prompts/gravacoes/`:** escritas à mão para testar o arnês, e marcadas assim no
+  campo `origem`. Não são saída de modelo; grave com um modelo real usando `--gravar`.
+- **Cap. 8, Lab 8:** montador com orçamento = janela × (1 − margem) − reserva de saída. Regras e
+  pergunta são obrigatórias; estado, última troca, documentos (BM25 por seção, nota ≥ 50% da
+  melhor), turnos recentes, memória e resumo entram por prioridade. Documentos em ordem crescente
+  de relevância, pergunta no fim. Contadores da Anthropic e da OpenAI testados com os SDKs oficiais
+  e rede simulada.
+- **Documentação fictícia:** `aurora/documentos/` repete as regras do código dos capítulos 1
+  (comissão), 4 (frete) e 6 (desconto).
+- **Fatos de cache, compactação e contexto longo:** páginas oficiais consultadas em 14/12/2026.
+- **Diagramas:** fontes Mermaid das figuras 7.1, 7.2, 8.1 e 8.2 em `diagramas/`.
+
+| Item | Situação |
+| --- | --- |
+| Lab 7 (26 testes), trava e regressão com gravações | executado e validado |
+| Lab 7, regressão com modelo real e `--gravar` | revisado sem execução (sem chave de API) |
+| Lab 8 (19 testes) e relatórios do montador | executado e validado |
+| Lab 8, `--perguntar` com modelo real | revisado sem execução (sem chave de API) |

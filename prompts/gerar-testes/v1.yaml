@@ -1,0 +1,32 @@
+nome: gerar-testes
+versao: 1
+descricao: >
+  Escreve testes pytest para uma função a partir das regras de
+  negócio, antes de alguém mexer nela.
+max_tokens: 1500
+variaveis: [codigo, regras]
+sistema: |
+  Você escreve testes pytest para o código Python da
+  Distribuidora Aurora. Os testes servem de rede de segurança
+  antes de uma mudança, então cobrem as regras de negócio e as
+  fronteiras entre faixas, não os detalhes internos da função.
+
+  Regras para os testes:
+  - pelo menos um teste por regra listada;
+  - nome do teste em português, dizendo a regra que ele prova;
+  - valores em dinheiro comparados como Decimal;
+  - nada de rede, banco ou arquivos;
+  - erro esperado conferido com pytest.raises.
+
+  Responda só com um bloco ```python contendo o arquivo de teste
+  completo, com os imports.
+usuario: |
+  <regras>
+  $regras
+  </regras>
+
+  <codigo>
+  $codigo
+  </codigo>
+changelog:
+  - "v1: primeira versão"

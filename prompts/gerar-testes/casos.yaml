@@ -1,0 +1,15 @@
+- id: desconto-por-volume
+  variaveis:
+    regras: |
+      até 9 unidades: 0%; de 10 a 49: 5%; de 50 a 99: 8%;
+      100 ou mais: 12%. Quantidade menor que 1 levanta
+      ValueError.
+    codigo: |
+      # aurora_precos/desconto.py
+      def desconto_por_volume(quantidade: int) -> Decimal: ...
+  verificacoes:
+    - contem: "```python"
+    - contem: "def test_"
+    - contem: pytest.raises
+    - contem: "Decimal("
+    - nao_contem: unittest

@@ -16,6 +16,8 @@ jobs:
           - capitulos/cap04-principais-llms
           - capitulos/cap05-local-e-nuvem
           - capitulos/cap06-ferramentas
+          - capitulos/cap07-prompt-engineering
+          - capitulos/cap08-context-engineering
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

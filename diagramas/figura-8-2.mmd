@@ -1,0 +1,7 @@
+%% Figura 8.2 — Ordem das mensagens montadas
+flowchart TB
+  S["Sistema: instruções + regras do projeto<br/>(igual em toda chamada, aproveita o cache)"]
+  T["Turnos recentes, inteiros"]
+  U["Usuário: memória, resumo, documentos<br/>do menos ao mais relevante"]
+  Q["Estado da tarefa e pergunta, no fim"]
+  S --> T --> U --> Q

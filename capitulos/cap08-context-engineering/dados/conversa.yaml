@@ -1,0 +1,57 @@
+# Conversa de exemplo do laboratório 8: o Lucas e o assistente
+# de desenvolvimento, numa manhã de trabalho. Fictícia.
+historico:
+  - papel: user
+    texto: >-
+      Bom dia. O uv sync está dizendo que não encontra o Python
+      3.14. O que eu faço?
+  - papel: assistant
+    texto: >-
+      Rode uv python install 3.14 e depois uv sync de novo. O uv
+      baixa o interpretador para a pasta dele e não mexe no
+      Python do sistema. Se a máquina não tiver acesso à
+      internet, peça o instalador ao time de infraestrutura.
+  - papel: user
+    texto: >-
+      Resolvido. Agora, no relatório de frete, o total de 7 kg
+      para TO saiu 39.599999999999994. Por quê?
+  - papel: assistant
+    texto: >-
+      Porque a conta foi feita em float, que guarda 0,1 e 0,2
+      como aproximações binárias. Pelos padrões do projeto,
+      dinheiro é Decimal, arredondado no fim com quantize e
+      ROUND_HALF_UP (padroes-de-codigo.md#Dinheiro). Com Decimal,
+      7 kg para TO dá 39,60.
+  - papel: user
+    texto: >-
+      Troquei para Decimal e o teste passou. Vamos para a tarefa
+      AUR-212. Já portei a comissão do vendedor interno e a dos
+      outros vendedores para Python.
+  - papel: assistant
+    texto: >-
+      Ótimo. Faltam o representante e o fator de atraso. No PHP,
+      o bônus do representante entra antes do fator de atraso,
+      então o fator reduz o bônus também.
+  - papel: user
+    texto: >-
+      Para o vendedor interno, a meta também entra como Decimal?
+  - papel: assistant
+    texto: >-
+      Sim. Venda e meta são valores em dinheiro, então os dois
+      são Decimal, e o excedente sobre a meta também.
+  - papel: user
+    texto: >-
+      E o teste de fronteira do atraso, testo com 30 e 31 dias?
+  - papel: assistant
+    texto: >-
+      Isso. Com 30 dias ainda vale o fator 0,9; com 31 a comissão
+      cai pela metade (comissao.md#Atraso no pagamento do
+      cliente). Teste também 0 e 1 dia.
+estado: |
+  Tarefa AUR-212: portar Comissao.php para aurora/comissao.py,
+  usado no relatório mensal de comissões.
+  Feito: vendedor interno e outros, com testes.
+  Falta: representante e fator de atraso.
+memoria: |
+  - O Lucas prefere respostas com o trecho de teste pytest.
+  - O relatório de comissões roda no dia 1 de cada mês.

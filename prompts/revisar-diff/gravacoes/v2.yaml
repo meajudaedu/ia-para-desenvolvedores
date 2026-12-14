@@ -1,0 +1,13 @@
+prompt_sha256: 9d21e579c5a49059039e586826566636820e0ef4b90a38e2b97f1fc76484d8f7
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real usando --gravar
+respostas:
+  sql-com-fstring: '{"veredito": "pedir_mudancas", "achados":
+    [{"linha": 13, "severidade": "alta", "problema": "O SQL é
+    montado com f-string a partir de cliente_id.", "sugestao":
+    "Passe cliente_id como parâmetro: execute(sql, (cliente_id,))."}]}'
+  frete-em-float: '{"veredito": "pedir_mudancas", "achados": [{"linha":
+    22, "severidade": "alta", "problema": "Total e frete são somados
+    em float.", "sugestao": "Some como Decimal e arredonde com
+    quantize e ROUND_HALF_UP."}]}'
+  teste-de-fronteira: '{"veredito": "aprovar", "achados": []}'

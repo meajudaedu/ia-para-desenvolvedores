@@ -1,0 +1,37 @@
+# Chamados de aurora/chamados/chamados.csv que não aparecem nos
+# exemplos do prompt. O rótulo é o da planilha.
+- id: boleto-valor-errado
+  variaveis:
+    chamado: >-
+      o boleto do pedido 10459 veio com valor errado, cobraram
+      r$ 87,00 a mais.
+  verificacoes:
+    - uma_de: [financeiro]
+- id: pedido-incompleto
+  variaveis:
+    chamado: >-
+      Boa tarde, pedido 10958 veio incompleto, podem mandar
+      orçamento do que faltou? Isso é a terceira vez!
+  verificacoes:
+    - uma_de: [logistica]
+- id: nota-fora-do-portal
+  variaveis:
+    chamado: >-
+      A nota do pedido 10969 não aparece no portal pra o contador
+      baixar.
+  verificacoes:
+    - uma_de: [sistema]
+- id: desconto-prometido
+  variaveis:
+    chamado: >-
+      O vendedor prometeu desconto mas a nota veio sem desconto.
+      Aguardo retorno.
+  verificacoes:
+    - uma_de: [financeiro]
+- id: tabela-de-precos
+  variaveis:
+    chamado: >-
+      URGENTE: Tem tabela de preços atualizada para Goiânia? Por
+      favor, verifiquem.
+  verificacoes:
+    - uma_de: [comercial]

@@ -1,0 +1,8 @@
+%% Figura 7.2 — Ciclo de vida de uma versão de prompt
+flowchart LR
+  A["Criar vN+1<br/>com changelog"] --> B["Incluir<br/>na trava"]
+  B --> C(["Regressão com<br/>modelo real"])
+  C -->|falhou| A
+  C -->|passou| D["Gravar as<br/>respostas"]
+  D --> E["Revisão e<br/>merge"]
+  E --> F["Código passa<br/>a usar vN+1"]
