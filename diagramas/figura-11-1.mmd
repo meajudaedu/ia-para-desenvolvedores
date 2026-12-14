@@ -1,0 +1,15 @@
+%% Figura 11.1 — O ciclo de ferramentas
+sequenceDiagram
+  participant U as Vendedor
+  participant A as Aplicação
+  participant M as Modelo
+  participant E as ERP
+  U->>A: pergunta
+  A->>M: conversa + definições das ferramentas
+  M-->>A: pede consultar_estoque {"sku": "LIM-001"}
+  A->>A: valida argumentos e permissão
+  A->>E: SELECT no estoque
+  E-->>A: linhas
+  A->>M: resultado ligado ao pedido
+  M-->>A: texto da resposta
+  A-->>U: resposta

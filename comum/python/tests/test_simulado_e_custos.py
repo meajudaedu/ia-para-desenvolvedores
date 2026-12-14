@@ -53,3 +53,16 @@ def test_registro_soma_custo_por_empresa():
 def test_resposta_rejeita_tokens_negativos():
     with pytest.raises(ValueError):
         Resposta("x", "m", tokens_entrada=-1, tokens_saida=0)
+
+
+def test_total_da_empresa_conta_so_a_partir_do_instante():
+    from datetime import UTC, datetime, timedelta
+    from decimal import Decimal
+
+    from aurora_ia import Preco, RegistroDeConsumo, Resposta
+    reg = RegistroDeConsumo()
+    preco = Preco(Decimal("1"), Decimal("1"))
+    reg.registrar("aurora", "lucas", Resposta("x", "m", 1_000_000, 0), preco)
+    reg.registrar("outra", "ana", Resposta("x", "m", 1_000_000, 0), preco)
+    assert reg.total_da_empresa("aurora", datetime.now(UTC) - timedelta(hours=1)) == Decimal(1)
+    assert reg.total_da_empresa("aurora", datetime.now(UTC) + timedelta(hours=1)) == Decimal(0)

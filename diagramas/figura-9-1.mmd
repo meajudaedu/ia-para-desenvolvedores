@@ -1,0 +1,15 @@
+%% Figura 9.1 — A API intermediária entre o navegador e o provedor
+sequenceDiagram
+  participant N as Navegador
+  participant A as API da Aurora
+  participant P as Provedor
+  N->>A: POST /v1/respostas/fluxo + chave da Aurora
+  A->>A: confere chave e orçamento
+  A->>P: chamada com a chave do provedor
+  P-->>A: 1º pedaço (repete se falhar antes)
+  A-->>N: status 200 e evento "trecho"
+  P-->>A: demais pedaços
+  A-->>N: eventos "trecho"
+  P-->>A: fim, com o uso de tokens
+  A->>A: grava consumo
+  A-->>N: evento "fim", com o custo

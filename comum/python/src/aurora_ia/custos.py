@@ -34,7 +34,8 @@ class RegistroDeConsumo:
     """Grava cada chamada numa tabela SQLite e soma o custo por empresa."""
 
     def __init__(self, caminho: str | Path = ":memory:") -> None:
-        self._db = sqlite3.connect(caminho)
+        # check_same_thread=False: a API do capítulo 9 usa o registro em mais de uma thread.
+        self._db = sqlite3.connect(caminho, check_same_thread=False)
         self._db.execute(
             """CREATE TABLE IF NOT EXISTS consumo (
                    id INTEGER PRIMARY KEY,
@@ -56,6 +57,12 @@ class RegistroDeConsumo:
                 (datetime.now(UTC).isoformat(), empresa, usuario, resposta.modelo,
                  resposta.tokens_entrada, resposta.tokens_cache, resposta.tokens_saida, str(valor)))
         return valor
+
+    def total_da_empresa(self, empresa: str, desde: datetime) -> Decimal:
+        """Soma o custo da empresa a partir de um instante (orçamento diário, capítulo 9)."""
+        linhas = self._db.execute("SELECT custo_usd FROM consumo WHERE empresa = ? AND momento >= ?",
+                                  (empresa, desde.astimezone(UTC).isoformat()))
+        return sum((Decimal(v) for (v,) in linhas), Decimal(0))
 
     def total_por_empresa(self) -> dict[str, Decimal]:
         totais: dict[str, Decimal] = {}

@@ -8,3 +8,7 @@ vendor/
 *.sqlite3
 *.db
 .DS_Store
+
+# Gerados pelos laboratórios 9 a 12
+*.sqlite
+chaves.txt

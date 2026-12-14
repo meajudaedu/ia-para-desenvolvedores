@@ -18,6 +18,10 @@ jobs:
           - capitulos/cap06-ferramentas
           - capitulos/cap07-prompt-engineering
           - capitulos/cap08-context-engineering
+          - capitulos/cap09-apis
+          - capitulos/cap10-respostas-estruturadas
+          - capitulos/cap11-tool-calling
+          - capitulos/cap12-multimodal
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -40,3 +44,15 @@ jobs:
         run: |
           composer install --no-interaction
           vendor/bin/phpunit
+
+  laravel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          tools: composer
+      - name: API do laboratório 9 em Laravel (Agent::fake, sem chave)
+        working-directory: capitulos/cap09-apis/laravel
+        run: bash instalar.sh /tmp/aurora-api

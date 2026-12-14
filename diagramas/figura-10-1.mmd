@@ -1,0 +1,11 @@
+%% Figura 10.1 — O caminho de um e-mail de pedido
+flowchart TD
+  E[E-mail] -- remetente<br/>conhecido --> M[Modelo extrai com<br/>esquema estrito]
+  M --> V{{Validação}}
+  V -- erro de formato,<br/>1ª vez --> M
+  V -- pedido --> G{{Regras do ERP}}
+  V -- não é pedido --> X[Comercial]
+  G -- ok --> O[API do ERP]
+  G -- pendência --> R[Fila de revisão]
+  V -- recusa, corte<br/>ou 2º erro --> R
+  E -- remetente<br/>desconhecido --> R

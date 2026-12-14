@@ -1,0 +1,9 @@
+%% Figura 12.1 — Da imagem ao destino
+flowchart TD
+  A[Arquivo] -- formato e<br/>tamanho aceitos --> M[Modelo lê com<br/>esquema estrito]
+  M --> C{{Conferências}}
+  C -- nota ou boleto ok --> L[Lançar]
+  C -- comprovante ok --> Q[Conciliar com<br/>o extrato]
+  C -- outro documento --> E[Encaminhar]
+  C -- fora do contrato<br/>ou conferência falhou --> R[Revisão]
+  A -- formato<br/>recusado --> R

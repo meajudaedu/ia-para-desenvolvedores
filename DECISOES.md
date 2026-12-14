@@ -90,3 +90,48 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 7, regressão com modelo real e `--gravar` | revisado sem execução (sem chave de API) |
 | Lab 8 (19 testes) e relatórios do montador | executado e validado |
 | Lab 8, `--perguntar` com modelo real | revisado sem execução (sem chave de API) |
+
+## Parte IV (capítulos 9 a 12) — 14/12/2026
+
+- **Comum:** `Mensagem` e `Resposta` ganharam anexos, chamadas e resultados de ferramenta, motivo
+  de parada e itens próprios do provedor; `gerar` aceita `esquema=` (saída estruturada estrita) e
+  `ferramentas=`; `esquemas.estrito()` converte um esquema do Pydantic para o modo estrito. Os
+  adaptadores criam os SDKs com `max_retries=0` e tempo limite de `AURORA_TIMEOUT_SEGUNDOS`: a
+  repetição fica só em `com_retry`.
+- **Cap. 9, Lab 9:** API intermediária em FastAPI. Chave da aplicação com prefixo `aur_`, guardada
+  só como hash SHA-256; orçamento diário por empresa; repetição só de erros transitórios; no
+  streaming (SSE), o primeiro pedaço é buscado numa dependência, antes de a resposta começar, e
+  nunca se repete depois dele. Cliente Node em `cliente/` e a mesma API em Laravel 13 com
+  `laravel/ai` em `laravel/`.
+- **Cap. 10, Lab 10:** extrator de pedidos por e-mail com dois contratos (`PedidoExtraido`, do
+  modelo; `PedidoParaErp`, montado pelo código, sem preço nem desconto). Uma correção com a lista
+  de erros; depois disso, revisão. SKU, unidade e regras do ERP conferidos no código.
+- **Cap. 11, Lab 11:** ferramentas com esquema estrito, usuário vindo da sessão, permissão por
+  carteira dentro de cada função, erro de ferramenta devolvido ao modelo, escrita registrada como
+  solicitação e aprovada por um gerente (não por quem pediu), com revalidação; auditoria e limite
+  de seis passos.
+- **Cap. 12, Lab 12:** triagem de nota, boleto e comprovante com anexo e esquema; conferência por
+  dígitos verificadores (CNPJ alfanumérico, chave de acesso, linha digitável), fator de vencimento
+  reiniciado em 22/02/2025 e cruzamentos. Comprovante vai para conciliação. Versão com OCR
+  (Tesseract) para comparar. Documentos de exemplo sintéticos, gerados com Pillow; banco fictício
+  (999) e CNPJs que não pertencem a empresas reais.
+- **Prompts novos:** `extrair-pedido/v1` e `triar-documento/v1`, travados em `versoes.lock`. As
+  gravações deles e os roteiros do cap. 11 **foram escritos à mão** e não são saída de modelo;
+  grave de novo com um modelo real.
+- **Fatos de API, saídas estruturadas, ferramentas, visão, PDF, áudio e documentos fiscais:**
+  páginas oficiais consultadas em 14/12/2026.
+- **Diagramas:** fontes Mermaid das figuras 9.1, 10.1, 11.1, 11.2 e 12.1 em `diagramas/`.
+
+| Item | Situação |
+| --- | --- |
+| Comum (34 testes) | executado e validado |
+| Lab 9 em FastAPI (14 testes), curl e cliente Node contra a API | executado e validado, com provedor simulado |
+| Lab 9 em Laravel (6 testes com `AssistenteComercial::fake()`) | executado num projeto Laravel 13 montado neste ambiente |
+| Lab 9, `instalar.sh` e job `laravel` do CI | revisado sem execução |
+| Chamadas diretas aos provedores (curl, SDKs, cap. 9) | revisado sem execução (sem chave de API) |
+| Lab 10 (19 testes) e extração com gravações | executado e validado |
+| Lab 11 (20 testes) e roteiros escritos à mão | executado e validado |
+| Lab 12 (25 testes) e triagem com leituras escritas à mão | executado e validado |
+| Lab 12, comparação com OCR (Tesseract 5.3.4) | executado com OCR real |
+| Validador de boleto | conferido com o leiaute de cobrança de um banco (v36) e exemplos sintéticos, não com boletos reais |
+| Labs 10 a 12 com modelo real | revisado sem execução (sem chave de API) |

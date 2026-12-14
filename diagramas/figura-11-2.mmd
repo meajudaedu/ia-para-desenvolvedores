@@ -1,0 +1,9 @@
+%% Figura 11.2 — Leitura direta, escrita com aprovação
+flowchart TD
+  P[Pedido de ferramenta] --> V{{Existe, tem argumentos<br/>válidos e é permitido?}}
+  V -- não --> X[Erro devolvido<br/>ao modelo]
+  V -- leitura --> L[Executa<br/>a consulta]
+  V -- escrita --> S[Registra<br/>solicitação]
+  S --> G{{Gerente aprova e<br/>a revalidação passa?}}
+  G -- sim --> C[Cria o pedido<br/>no ERP]
+  G -- não --> R[Registra<br/>a recusa]

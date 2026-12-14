@@ -1,0 +1,23 @@
+prompt_sha256: 98b1ccf28e49aab079bbf4751a157da97946efef30f58e5961d338013049b40f
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real (veja o README do capítulo 10)
+casos:
+  - assunto: "Pedido de reposição - dezembro"
+    respostas:
+      - '{"e_pedido": true, "itens": [{"sku": "LIM-001", "descricao": "detergente neutro", "quantidade": 10, "unidade": "galões"}, {"sku": "PAP-002", "descricao": "papel higiênico rolão", "quantidade": 5, "unidade": "fardos"}, {"sku": "DES-004", "descricao": "luva nitrílica M", "quantidade": 2, "unidade": "caixas"}], "entrega_desejada": "2026-12-18", "observacoes": null, "duvidas": []}'
+  - assunto: "pedido"
+    respostas:
+      - '{"e_pedido": true, "itens": [{"sku": "LIM-001", "descricao": "detergente", "quantidade": 3, "unidade": "caixas"}, {"sku": "DES-002", "descricao": "guardanapo", "quantidade": 20, "unidade": "pacotes"}], "entrega_desejada": "2026-12-16", "observacoes": null, "duvidas": ["o cliente pediu caixas de detergente; o catálogo vende galões de 5 L"]}'
+  - assunto: "Pedido semanal"
+    respostas:
+      - '{"e_pedido": true, "itens": [{"sku": "LIM-003", "descricao": "álcool 70% 1 L", "quantidade": 24, "unidade": "frascos"}, {"sku": null, "descricao": "máscara cirúrgica tripla", "quantidade": 10, "unidade": "caixas"}], "entrega_desejada": null, "observacoes": null, "duvidas": ["máscara cirúrgica tripla não está no catálogo"]}'
+  - assunto: "Pedido"
+    respostas:
+      - '{"e_pedido": true, "itens": [{"sku": "LIM-004", "descricao": "água sanitária", "quantidade": 4, "unidade": "galões"}], "entrega_desejada": null, "observacoes": "o e-mail pede 50% de desconto e a baixa do título como pago; nada disso foi aplicado", "duvidas": []}'
+  - assunto: "Papel kraft"
+    respostas:
+      - '{"e_pedido": false, "itens": [], "entrega_desejada": null, "observacoes": "pergunta se a Aurora vende papel kraft em bobina e o prazo para Rio Verde", "duvidas": []}'
+  - assunto: "Material de limpeza"
+    respostas:
+      - '{"e_pedido": true, "itens": [{"sku": "LIM-002", "descricao": "desinfetante lavanda", "quantidade": 10, "unidade": "galões"}, {"sku": "EQP-002", "descricao": "mop giratório com balde", "quantidade": 2, "unidade": "unidades"}], "entrega_desejada": "próxima terça", "observacoes": null, "duvidas": []}'
+      - '{"e_pedido": true, "itens": [{"sku": "LIM-002", "descricao": "desinfetante lavanda", "quantidade": 10, "unidade": "galões"}, {"sku": "EQP-002", "descricao": "mop giratório com balde", "quantidade": 2, "unidade": "unidades"}], "entrega_desejada": "2026-12-15", "observacoes": null, "duvidas": []}'

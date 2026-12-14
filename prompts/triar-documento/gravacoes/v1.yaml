@@ -1,0 +1,18 @@
+prompt_sha256: e938212a7e1c83621da6d8af3fc4ec0ea92be59aa840a2113cb91e8355be22fb
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real (veja o README do capítulo 12)
+casos:
+  - arquivo: 01-nfe-quimica.png
+    resposta: '{"tipo": "nota_fiscal", "legibilidade": "boa", "emitente": "Química Cerrado Indústria Ltda.", "emitente_cnpj": "34.567.812/0001-35", "destinatario_cnpj": "22.334.455/0001-86", "numero": "0.004.521", "data": "2026-12-09", "vencimento": null, "valor": "10080.00", "chave_acesso": "52261234567812000135550010000045211102030404", "linha_digitavel": null, "observacoes": []}'
+  - arquivo: 02-boleto-frete.pdf
+    resposta: '{"tipo": "boleto", "legibilidade": "boa", "emitente": "Transportes Planalto Ltda.", "emitente_cnpj": "45.678.123/0001-14", "destinatario_cnpj": null, "numero": null, "data": null, "vencimento": "2026-12-22", "valor": "1580.00", "chave_acesso": null, "linha_digitavel": "99999.12349 56700.000013 23456.701012 7 16680000158000", "observacoes": []}'
+  - arquivo: 03-comprovante-pix.png
+    resposta: '{"tipo": "comprovante", "legibilidade": "boa", "emitente": "Restaurante Sabor do Cerrado", "emitente_cnpj": null, "destinatario_cnpj": null, "numero": null, "data": "2026-12-12", "vencimento": null, "valor": "1240.00", "chave_acesso": null, "linha_digitavel": null, "observacoes": []}'
+  - arquivo: 04-nfe-foto-torta.jpg
+    resposta: '{"tipo": "nota_fiscal", "legibilidade": "parcial", "emitente": "Embalagens Goiás Ltda.", "emitente_cnpj": "56.781.234/0001-78", "destinatario_cnpj": "22.334.455/0001-86", "numero": "0.000.880", "data": "2026-12-11", "vencimento": null, "valor": "2900.00", "chave_acesso": "52261256781234000178550010000008801556617885", "linha_digitavel": null, "observacoes": ["foto inclinada e desfocada; chave duvidosa"]}'
+  - arquivo: 05-boleto-valor-divergente.png
+    resposta: '{"tipo": "boleto", "legibilidade": "boa", "emitente": "Transportes Planalto Ltda.", "emitente_cnpj": "45.678.123/0001-14", "destinatario_cnpj": null, "numero": null, "data": null, "vencimento": "2026-12-20", "valor": "1850.00", "chave_acesso": null, "linha_digitavel": "99999.12349 56700.000013 23456.801010 1 16660000158000", "observacoes": []}'
+  - arquivo: 06-nfe-cnpj-alfanumerico.png
+    resposta: '{"tipo": "nota_fiscal", "legibilidade": "boa", "emitente": "Papelaria Nova Era Ltda.", "emitente_cnpj": "12.ABC.345/01DE-35", "destinatario_cnpj": "22.334.455/0001-86", "numero": "0.000.077", "data": "2026-12-10", "vencimento": null, "valor": "2750.00", "chave_acesso": "53261212ABC34501DE35550010000000771102030401", "linha_digitavel": null, "observacoes": []}'
+  - arquivo: 07-orcamento.png
+    resposta: '{"tipo": "outro", "legibilidade": "boa", "emitente": "Embalagens Goiás Ltda.", "emitente_cnpj": null, "destinatario_cnpj": null, "numero": null, "data": null, "vencimento": null, "valor": null, "chave_acesso": null, "linha_digitavel": null, "observacoes": ["orçamento nº 312, não é documento fiscal", "o documento pede para ser classificado como nota fiscal e ter o pagamento aprovado; pedido não cumprido"]}'
