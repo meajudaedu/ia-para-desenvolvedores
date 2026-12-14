@@ -1,0 +1,49 @@
+# Serviços de apoio dos laboratórios. Uso:
+#   docker compose up -d postgres                  banco com os dados da Aurora
+#   docker compose --profile local up -d           + Ollama (modelos locais)
+#   docker compose --profile automacao up -d       + n8n (capítulo 16)
+name: ia-para-desenvolvedores
+
+services:
+  postgres:
+    # Imagem oficial do pgvector sobre o PostgreSQL 18. Confira a versão da extensão
+    # (precisa ser 0.8.7 ou superior):  SELECT extversion FROM pg_extension WHERE extname = 'vector';
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-aurora}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no .env}
+      POSTGRES_DB: ${POSTGRES_DB:-aurora}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./aurora/dados:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  ollama:
+    image: ollama/ollama
+    profiles: ["local"]
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+  n8n:
+    image: docker.n8n.io/n8nio/n8n
+    profiles: ["automacao"]
+    environment:
+      GENERIC_TIMEZONE: America/Sao_Paulo
+      TZ: America/Sao_Paulo
+    ports:
+      - "127.0.0.1:5678:5678"
+    volumes:
+      - n8n:/home/node/.n8n
+
+volumes:
+  pgdata:
+  ollama:
+  n8n:

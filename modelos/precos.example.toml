@@ -1,0 +1,10 @@
+# Preços em dólares por milhão de tokens. Copie para precos.toml e preencha com os valores
+# da página oficial de preços de cada provedor, anotando a data da consulta.
+# Os valores abaixo são FICTÍCIOS e servem só de exemplo de formato.
+
+consultado_em = "AAAA-MM-DD"
+
+[modelos."modelo-exemplo"]
+entrada = 1.00
+cache = 0.10
+saida = 4.00
