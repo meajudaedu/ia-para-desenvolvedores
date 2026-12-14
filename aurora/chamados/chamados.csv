@@ -1,0 +1,661 @@
+id,cliente,texto,categoria,prioridade,modelo
+1,Hotel Serra Azul,"o boleto do pedido 10459 veio com valor errado, cobraram r$ 87,00 a mais.",financeiro,alta,financeiro-00
+2,Faculdade Atlântico,"URGENTE: A nota do pedido 10297 não aparece no portal para o contador baixar. Por favor, verifiquem.",sistema,alta,ambiguo-07
+3,Faculdade Atlântico,"Boa tarde, podem prorrogar o vencimento do título para o dia 15? Isso é a terceira vez!",financeiro,alta,financeiro-04
+4,Clínica Bem Viver,"Olá, o botão de repetir pedido não faz nada. Obrigado.",sistema,alta,sistema-09
+5,Colégio Novo Horizonte,"Olá, quero parcelar o débito em aberto em três vezes. Att.",financeiro,alta,financeiro-06
+6,Colégio Novo Horizonte,"Olá, a transportadora deixou a mercadoria na portaria errada.",logistica,baixa,logistica-06
+7,Academia Movimento,"URGENTE: O boleto do pedido 10709 veio com valor errado, cobraram R$ 834,00 a mais. Por favor, verifiquem.",financeiro,alta,financeiro-00
+8,Colégio Novo Horizonte,"Boa tarde, pedido 10958 veio incompleto, podem mandar orçamento do que faltou? Isso é a terceira vez!",logistica,alta,ambiguo-05
+9,Shopping Vale Verde,"URGENTE: Esqueci o login do portal, como recupero?",sistema,alta,sistema-07
+10,Academia Movimento,"prezados, pagamos a fatura 10672 mas continua aparecendo como em aberto. isso é a terceira vez!",financeiro,alta,financeiro-02
+11,Academia Movimento,"boa tarde, o xml da nota não aparece para download no portal.",sistema,media,sistema-06
+12,Hospital Santa Clara,URGENTE: Quero um orçamento de 3 fardos de copo descartável.,comercial,alta,comercial-00
+13,Restaurante Sabor do Cerrado,"oi, tudo bem? o aplicativo fecha sozinho quando abro o histórico de pedidos. isso é a terceira vez!",sistema,alta,sistema-02
+14,Restaurante Sabor do Cerrado,Queremos incluir sabonete líquido no nosso contrato de fornecimento.,comercial,media,comercial-04
+15,Hospital Santa Clara,"Prezados, a página do catálogo está muito lenta hoje. Isso é a terceira vez!",sistema,alta,sistema-08
+16,Supermercado Bom Preço,URGENTE: Vocês têm sabonete líquido em estoque para pronta entrega?,comercial,alta,comercial-01
+17,Clínica Bem Viver,"Prezados, pedido 10915 veio incompleto, podem mandar orçamento do que faltou?",logistica,media,ambiguo-05
+18,Colégio Novo Horizonte,"Olá, preciso de uma proposta para abastecer as 3 unidades da rede. Isso é a terceira vez!",comercial,alta,comercial-06
+19,Restaurante Sabor do Cerrado,A nota do pedido 10969 não aparece no portal pra o contador baixar.,sistema,alta,ambiguo-07
+20,Academia Movimento,"Prezados, quero cadastrar uma nova filial para comprar com vocês.",comercial,media,comercial-09
+21,Faculdade Atlântico,"O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar? Obrigado.",logistica,baixa,logistica-03
+22,Shopping Vale Verde,O vendedor prometeu desconto mas a nota veio sem desconto. Aguardo retorno.,financeiro,baixa,ambiguo-04
+23,Supermercado Bom Preço,"Boa tarde, o boleto do pedido 10128 veio com valor errado, cobraram R$ 2644,00 a mais. Isso é a terceira vez!",financeiro,alta,financeiro-00
+24,Restaurante Sabor do Cerrado,"A entrega do pedido 10187 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Obrigado.",financeiro,alta,ambiguo-00
+25,Hospital Santa Clara,"Prezados, queremos incluir sabonete líquido no nosso contrato de fornecimento. Obrigado.",comercial,baixa,comercial-04
+26,Academia Movimento,URGENTE: Vocês cobraram juros indevidos na nota 10558.,financeiro,alta,financeiro-03
+27,Supermercado Bom Preço,"Boa tarde, a integração com nosso ERP parou de importar os pedidos.",sistema,alta,sistema-05
+28,Supermercado Bom Preço,"boa tarde, podem prorrogar o vencimento do título para o dia 28? aguardo retorno.",financeiro,baixa,financeiro-04
+29,Supermercado Bom Preço,o financeiro de vocês mandou cobrança de uma nota que já foi paga. aguardo retorno.,financeiro,alta,financeiro-05
+30,Hospital Santa Clara,"Olá, a entrega do pedido 10964 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Obrigado.",financeiro,baixa,ambiguo-00
+31,Clínica Bem Viver,Bom dia. O aplicativo fecha sozinho quando abro o histórico de pedidos.,sistema,baixa,sistema-02
+32,Faculdade Atlântico,"URGENTE: Tem tabela de preços atualizada para Goiânia? Por favor, verifiquem.",comercial,alta,comercial-05
+33,Faculdade Atlântico,"Bom dia. Pagamos a fatura 10619 mas continua aparecendo como em aberto. Por favor, verifiquem.",financeiro,alta,financeiro-02
+34,Academia Movimento,"boa tarde, não consigo entrar no portal do cliente, aparece senha inválida.",sistema,media,sistema-00
+35,Hotel Serra Azul,"oi, tudo bem? entrega chegou depois das 18h e ninguém estava para receber. obrigado.",logistica,media,logistica-09
+36,Faculdade Atlântico,O relatório de compras do mês não carrega no portal. Att.,sistema,media,sistema-04
+37,Hotel Serra Azul,Gostaria de falar com um vendedor sobre preço para compra mensal.,comercial,media,comercial-02
+38,Academia Movimento,"Olá, falta o comprovante de pagamento do pedido 10727 no sistema de vocês. Att.",financeiro,alta,financeiro-07
+39,Supermercado Bom Preço,URGENTE: Falta o comprovante de pagamento do pedido 10468 no sistema de vcs. Isso é a terceira vez!,financeiro,alta,financeiro-07
+40,Hotel Serra Azul,URGENTE: Nosso limite de crédito foi bloqueado sem aviso.,financeiro,alta,financeiro-08
+41,Shopping Vale Verde,A nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Obrigado.,financeiro,media,financeiro-09
+42,Restaurante Sabor do Cerrado,"Bom dia. Não consigo entrar no portal do cliente, aparece senha inválida. Obrigado.",sistema,alta,sistema-00
+43,Academia Movimento,"prezados, preciso devolver 2 unidades de álcool 70% que vieram com defeito.",logistica,media,logistica-07
+44,Restaurante Sabor do Cerrado,O botão de repetir pedido nao faz nada. Att.,sistema,baixa,sistema-09
+45,Colégio Novo Horizonte,"Preciso de uma proposta para abastecer as 12 unidades da rede. Por favor, verifiquem.",comercial,media,comercial-06
+46,Shopping Vale Verde,"Prezados, esqueci o login do portal, como recupero?",sistema,media,sistema-07
+47,Faculdade Atlântico,URGENTE: Nosso limite de crédito foi bloqueado sem aviso.,financeiro,alta,financeiro-08
+48,Shopping Vale Verde,"URGENTE: A entrega do pedido 10424 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Isso é a terceira vez!",financeiro,alta,ambiguo-00
+49,Restaurante Sabor do Cerrado,Bom dia. Preciso da segunda via do boleto que vence dia 25.,financeiro,alta,financeiro-01
+50,Hospital Santa Clara,"boa tarde, recebemos sabonete líquido errado e já pagaram o boleto, querem o estorno.",financeiro,media,ambiguo-03
+51,Restaurante Sabor do Cerrado,URGENTE: Chegaram 20 caixas de álcool 70% amassadas. Att.,logistica,alta,logistica-01
+52,Academia Movimento,Bom dia. A entrega veio faltando sabonete líquido.,logistica,baixa,logistica-02
+53,Supermercado Bom Preço,"Boa tarde, o aplicativo fecha sozinho quando abro o histórico de pedidos. Isso é a terceira vez!",sistema,alta,sistema-02
+54,Hotel Serra Azul,Falta o comprovante de pagamento do pedido 10956 no sistema de vocês.,financeiro,alta,financeiro-07
+55,Hospital Santa Clara,"Prezados, não consigo entrar no portal do cliente, aparece senha inválida. Att.",sistema,alta,sistema-00
+56,Hospital Santa Clara,URGENTE: Chegaram 12 caixas de sabonete líquido amassadas.,logistica,alta,logistica-01
+57,Colégio Novo Horizonte,"A entrega do pedido 10309 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Att.",financeiro,media,ambiguo-00
+58,Clínica Bem Viver,"boa tarde, o motorista não conseguiu entregar porque o portão estava fechado, podem reagendar? att.",logistica,media,logistica-03
+59,Clínica Bem Viver,"Oi, tudo bem? Pagamos a fatura 10187 mas continua aparecendo como em aberto. Aguardo retorno.",financeiro,media,financeiro-02
+60,Supermercado Bom Preço,Preciso da segunda via do boleto que vence dia 7. Aguardo retorno.,financeiro,media,financeiro-01
+61,Restaurante Sabor do Cerrado,"Olá, a entrega veio faltando luva nitrílica. Att.",logistica,baixa,logistica-02
+62,Shopping Vale Verde,"Qual o desconto para pedido acima de R$ 1269,00? Att.",comercial,baixa,comercial-03
+63,Academia Movimento,"Boa tarde, o aplicativo fecha sozinho quando abro o histórico de pedidos. Por favor, verifiquem.",sistema,alta,sistema-02
+64,Supermercado Bom Preço,"Olá, esqueci o login do portal, como recupero? Att.",sistema,alta,sistema-07
+65,Hospital Santa Clara,Quero cadastrar uma nova filial para comprar com vocês. Aguardo retorno.,comercial,media,comercial-09
+66,Faculdade Atlântico,Podem prorrogar o vencimento do título pra o dia 10? Obrigado.,financeiro,baixa,financeiro-04
+67,Academia Movimento,O aplicativo fecha sozinho quando abro o histórico de pedidos. Obrigado.,sistema,alta,sistema-02
+68,Colégio Novo Horizonte,"Boa tarde, pedido 10138 veio incompleto, podem mandar orçamento do que faltou? Por favor, verifiquem.",logistica,baixa,ambiguo-05
+69,Hospital Santa Clara,falta o comprovante de pagamento do pedido 10624 no sistema de vocês. aguardo retorno.,financeiro,media,financeiro-07
+70,Shopping Vale Verde,"Boa tarde, o site de pedidos dá erro 500 quando clico em finalizar. Obrigado.",sistema,alta,sistema-01
+71,Faculdade Atlântico,"Recebemos papel toalha no lugar de sabonete líquido. Por favor, verifiquem.",logistica,media,logistica-04
+72,Clínica Bem Viver,Queremos incluir mop giratório no nosso contrato de fornecimento. Isso é a terceira vez!,comercial,alta,comercial-04
+73,Shopping Vale Verde,"Boa tarde, a nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Att.",financeiro,alta,financeiro-09
+74,Padaria Trigo de Ouro,Bom dia. Falta o comprovante de pagamento do pedido 10174 no sistema de vocês. Obrigado.,financeiro,media,financeiro-07
+75,Supermercado Bom Preço,bom dia. podem prorrogar o vencimento do título para o dia 26? aguardo retorno.,financeiro,baixa,financeiro-04
+76,Hotel Serra Azul,"Oi, tudo bem? Qual o desconto para pedido acima de R$ 3466,00?",comercial,media,comercial-03
+77,Supermercado Bom Preço,"Quero comprar mais saco de lixo 100 L, mas o portal não deixa finalizar o pedido.",sistema,media,ambiguo-02
+78,Shopping Vale Verde,URGENTE: O portal mostra o pedido como entregue mas não recebemos nada. Aguardo retorno.,logistica,alta,ambiguo-01
+79,Padaria Trigo de Ouro,"Pedido 10746 veio incompleto, podem mandar orçamento do que faltou?",logistica,media,ambiguo-05
+80,Hospital Santa Clara,urgente: falta o comprovante de pagamento do pedido 10432 no sistema de vocês.,financeiro,alta,financeiro-07
+81,Supermercado Bom Preço,A nota do pedido 10890 não aparece no portal pra o contador baixar. Isso é a terceira vez!,sistema,alta,ambiguo-07
+82,Faculdade Atlântico,"Prezados, esqueci o login do portal, como recupero? Isso é a terceira vez!",sistema,alta,sistema-07
+83,Clínica Bem Viver,A transportadora deixou a mercadoria na portaria errada.,logistica,media,logistica-06
+84,Hotel Serra Azul,"URGENTE: A nota do pedido 10405 nao aparece no portal para o contador baixar. Por favor, verifiquem.",sistema,alta,ambiguo-07
+85,Shopping Vale Verde,"Boa tarde, vocês cobraram juros indevidos na nota 10304.",financeiro,media,financeiro-03
+86,Faculdade Atlântico,Bom dia. Falta o comprovante de pagamento do pedido 10503 no sistema de vocês. Aguardo retorno.,financeiro,media,financeiro-07
+87,Padaria Trigo de Ouro,"Boa tarde, esqueci o login do portal, como recupero?",sistema,alta,sistema-07
+88,Padaria Trigo de Ouro,"Boa tarde, esqueci o login do portal, como recupero? Obrigado.",sistema,media,sistema-07
+89,Shopping Vale Verde,"Esqueci o login do portal, como recupero? Att.",sistema,alta,sistema-07
+90,Padaria Trigo de Ouro,Preciso devolver 12 unidades de saco de lixo 100 L que vieram com defeito. Obrigado.,logistica,media,logistica-07
+91,Hospital Santa Clara,Não recebi o e-mail de redefinição de senha. Aguardo retorno.,sistema,alta,sistema-03
+92,Hotel Serra Azul,"Oi, tudo bem? O botão de repetir pedido não faz nada.",sistema,alta,sistema-09
+93,Padaria Trigo de Ouro,Chegaram 20 caixas de mop giratório amassadas. Att.,logistica,media,logistica-01
+94,Shopping Vale Verde,tem tabela de preços atualizada para brasília? att.,comercial,media,comercial-05
+95,Clínica Bem Viver,"Boa tarde, a nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Obrigado.",financeiro,alta,financeiro-09
+96,Padaria Trigo de Ouro,"URGENTE: O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar? Isso é a terceira vez!",logistica,alta,logistica-03
+97,Hotel Serra Azul,"Olá, chegaram 2 caixas de papel A4 amassadas. Aguardo retorno.",logistica,media,logistica-01
+98,Hotel Serra Azul,Entrega chegou depois das 18h e ninguém estava pra receber. Att.,logistica,baixa,logistica-09
+99,Padaria Trigo de Ouro,"Prezados, gostaria de falar com um vendedor sobre preço para compra mensal. Att.",comercial,baixa,comercial-02
+100,Shopping Vale Verde,"Boa tarde, o botão de repetir pedido não faz nada.",sistema,alta,sistema-09
+101,Padaria Trigo de Ouro,"Boa tarde, quero um orçamento de 10 fardos de papel higiênico rolao.",comercial,media,comercial-00
+102,Restaurante Sabor do Cerrado,"Boa tarde, o preco do saco de lixo 100 L subiu muito, conseguem negociar? Obrigado.",comercial,media,comercial-07
+103,Hotel Serra Azul,"olá, o site não mostra o estoque de papel higiênico rolão, vocês têm disponível? obrigado.",comercial,media,ambiguo-06
+104,Colégio Novo Horizonte,"Boa tarde, tem tabela de preços atualizada para Anápolis?",comercial,media,comercial-05
+105,Restaurante Sabor do Cerrado,"Oi, tudo bem? Preciso da segunda via do boleto que vence dia 28. Por favor, verifiquem.",financeiro,alta,financeiro-01
+106,Supermercado Bom Preço,bom dia. preciso de uma proposta para abastecer as 10 unidades da rede.,comercial,baixa,comercial-06
+107,Restaurante Sabor do Cerrado,"oi, tudo bem? o xml da nota não aparece para download no portal. att.",sistema,media,sistema-06
+108,Hospital Santa Clara,Bom dia. A nota do pedido 10714 não aparece no portal para o contador baixar. Obrigado.,sistema,alta,ambiguo-07
+109,Supermercado Bom Preço,"Oi, tudo bem? Nosso limite de crédito foi bloqueado sem aviso.",financeiro,media,financeiro-08
+110,Supermercado Bom Preço,"Prezados, o botão de repetir pedido não faz nada. Por favor, verifiquem.",sistema,alta,sistema-09
+111,Hospital Santa Clara,"boa tarde, vocês cobraram juros indevidos na nota 10669. aguardo retorno.",financeiro,alta,financeiro-03
+112,Padaria Trigo de Ouro,"URGENTE: Nosso limite de crédito foi bloqueado sem aviso. Por favor, verifiquem.",financeiro,alta,financeiro-08
+113,Faculdade Atlântico,"O preço do saco de lixo 100 L subiu muito, conseguem negociar?",comercial,media,comercial-07
+114,Clínica Bem Viver,"Oi, tudo bem? Podem prorrogar o vencimento do título pra o dia 16? Obrigado.",financeiro,media,financeiro-04
+115,Padaria Trigo de Ouro,vocês têm papel a4 em estoque para pronta entrega? obrigado.,comercial,media,comercial-01
+116,Shopping Vale Verde,"Prezados, não recebi o e-mail de redefinicão de senha. Por favor, verifiquem.",sistema,media,sistema-03
+117,Shopping Vale Verde,"Quero comprar mais luva nitrílica, mas o portal nao deixa finalizar o pedido. Aguardo retorno.",sistema,alta,ambiguo-02
+118,Colégio Novo Horizonte,URGENTE: A nota do pedido 10452 não aparece no portal para o contador baixar. Obrigado.,sistema,alta,ambiguo-07
+119,Faculdade Atlântico,URGENTE: O relatório de compras do mês não carrega no portal.,sistema,alta,sistema-04
+120,Hotel Serra Azul,"Prezados, tem tabela de precos atualizada para Anápolis? Isso é a terceira vez!",comercial,alta,comercial-05
+121,Restaurante Sabor do Cerrado,"Prezados, qual o prazo de entrega para Anápolis?",logistica,media,logistica-05
+122,Padaria Trigo de Ouro,Gostaria de falar com um vendedor sobre preço para compra mensal.,comercial,media,comercial-02
+123,Padaria Trigo de Ouro,URGENTE: Recebemos papel A4 no lugar de papel toalha.,logistica,alta,logistica-04
+124,Colégio Novo Horizonte,"O boleto do pedido 10437 veio com valor errado, cobraram R$ 978,00 a mais. Aguardo retorno.",financeiro,baixa,financeiro-00
+125,Clínica Bem Viver,"Bom dia. O pedido 10380 ainda não chegou, a previsão era dia 1. Aguardo retorno.",logistica,baixa,logistica-00
+126,Restaurante Sabor do Cerrado,"Boa tarde, quero comprar mais copo descartável, mas o portal nao deixa finalizar o pedido.",sistema,media,ambiguo-02
+127,Shopping Vale Verde,Pagamos a fatura 10623 mas continua aparecendo como em aberto. Obrigado.,financeiro,alta,financeiro-02
+128,Restaurante Sabor do Cerrado,URGENTE: O botão de repetir pedido não faz nada. Att.,sistema,alta,sistema-09
+129,Academia Movimento,"Oi, tudo bem? Vocês trabalham com copo descartável de outra marca?",comercial,media,comercial-08
+130,Colégio Novo Horizonte,"prezados, qual o desconto para pedido acima de r$ 572,00?",comercial,media,comercial-03
+131,Hotel Serra Azul,"Boa tarde, falta o comprovante de pagamento do pedido 10930 no sistema de vocês. Obrigado.",financeiro,alta,financeiro-07
+132,Padaria Trigo de Ouro,URGENTE: Preciso devolver 10 unidades de sabonete líquido que vieram com defeito.,logistica,alta,logistica-07
+133,Supermercado Bom Preço,A integração com nosso ERP parou de importar os pedidos.,sistema,alta,sistema-05
+134,Restaurante Sabor do Cerrado,Vocês têm papel higiênico rolão em estoque para pronta entrega? Att.,comercial,media,comercial-01
+135,Colégio Novo Horizonte,"prezados, a nota do pedido 10264 não aparece no portal pra o contador baixar. aguardo retorno.",sistema,media,ambiguo-07
+136,Restaurante Sabor do Cerrado,"Boa tarde, a nota fiscal saiu com o CNPJ errado e o pagamento nao foi aprovado aqui. Isso é a terceira vez!",financeiro,alta,financeiro-09
+137,Clínica Bem Viver,"URGENTE: O preço do sabonete líquido subiu muito, conseguem negociar?",comercial,alta,comercial-07
+138,Academia Movimento,URGENTE: O financeiro de vcs mandou cobrança de uma nota que já foi paga.,financeiro,alta,financeiro-05
+139,Restaurante Sabor do Cerrado,Bom dia. Preciso devolver 5 unidades de detergente neutro que vieram com defeito. Obrigado.,logistica,media,logistica-07
+140,Shopping Vale Verde,"Prezados, falta o comprovante de pagamento do pedido 10802 no sistema de vocês. Aguardo retorno.",financeiro,media,financeiro-07
+141,Faculdade Atlântico,"Boa tarde, vocês têm detergente neutro em estoque para pronta entrega?",comercial,media,comercial-01
+142,Hotel Serra Azul,URGENTE: A integraçao com nosso ERP parou de importar os pedidos.,sistema,alta,sistema-05
+143,Supermercado Bom Preço,Vocês trabalham com sabonete líquido de outra marca? Att.,comercial,media,comercial-08
+144,Shopping Vale Verde,"Oi, tudo bem? Queremos incluir sabonete líquido no nosso contrato de fornecimento. Att.",comercial,media,comercial-04
+145,Restaurante Sabor do Cerrado,URGENTE: O botão de repetir pedido não faz nada. Isso é a terceira vez!,sistema,alta,sistema-09
+146,Academia Movimento,"Bom dia. O botão de repetir pedido não faz nada. Por favor, verifiquem.",sistema,media,sistema-09
+147,Academia Movimento,Nosso limite de crédito foi bloqueado sem aviso. Aguardo retorno.,financeiro,media,financeiro-08
+148,Faculdade Atlântico,"O pedido 10236 ainda não chegou, a previsão era dia 16.",logistica,baixa,logistica-00
+149,Hotel Serra Azul,URGENTE: Falta o comprovante de pagamento do pedido 10254 no sistema de vocês.,financeiro,alta,financeiro-07
+150,Academia Movimento,"Prezados, preciso de uma proposta para abastecer as 10 unidades da rede. Obrigado.",comercial,baixa,comercial-06
+151,Restaurante Sabor do Cerrado,Preciso de uma proposta para abastecer as 3 unidades da rede.,comercial,baixa,comercial-06
+152,Faculdade Atlântico,a integracão com nosso erp parou de importar os pedidos. att.,sistema,alta,sistema-05
+153,Supermercado Bom Preço,bom dia. podem prorrogar o vencimento do título para o dia 23? obrigado.,financeiro,alta,financeiro-04
+154,Academia Movimento,"Prezados, quero um orçamento de 3 fardos de álcool 70%. Por favor, verifiquem.",comercial,media,comercial-00
+155,Padaria Trigo de Ouro,"Boa tarde, podem prorrogar o vencimento do título para o dia 25? Isso é a terceira vez!",financeiro,alta,financeiro-04
+156,Supermercado Bom Preço,"Prezados, o aplicativo fecha sozinho quando abro o histórico de pedidos. Att.",sistema,alta,sistema-02
+157,Colégio Novo Horizonte,A entrega veio faltando papel toalha.,logistica,baixa,logistica-02
+158,Academia Movimento,Qual o prazo de entrega para Goiânia? Att.,logistica,media,logistica-05
+159,Academia Movimento,"Boa tarde, não consigo entrar no portal do cliente, aparece senha inválida. Att.",sistema,alta,sistema-00
+160,Hospital Santa Clara,"Oi, tudo bem? Preciso de uma proposta para abastecer as 2 unidades da rede. Att.",comercial,baixa,comercial-06
+161,Academia Movimento,"Quero parcelar o débito em aberto em três vezes. Por favor, verifiquem.",financeiro,baixa,financeiro-06
+162,Restaurante Sabor do Cerrado,"Boa tarde, queremos incluir papel toalha no nosso contrato de fornecimento. Obrigado.",comercial,media,comercial-04
+163,Colégio Novo Horizonte,"O pedido 10374 ainda não chegou, a previsão era dia 9. Por favor, verifiquem.",logistica,media,logistica-00
+164,Hotel Serra Azul,Bom dia. Recebemos papel toalha no lugar de copo descartável. Obrigado.,logistica,media,logistica-04
+165,Padaria Trigo de Ouro,"URGENTE: Recebemos luva nitrílica errado e já pagaram o boleto, querem o estorno. Att.",financeiro,alta,ambiguo-03
+166,Supermercado Bom Preço,O site de pedidos dá erro 500 quando clico em finalizar. Isso é a terceira vez!,sistema,alta,sistema-01
+167,Supermercado Bom Preço,preciso de uma proposta para abastecer as 2 unidades da rede. aguardo retorno.,comercial,media,comercial-06
+168,Clínica Bem Viver,"Olá, recebemos papel A4 errado e já pagaram o boleto, querem o estorno. Por favor, verifiquem.",financeiro,media,ambiguo-03
+169,Hospital Santa Clara,Queremos incluir papel higiênico rolão no nosso contrato de fornecimento. Att.,comercial,media,comercial-04
+170,Hotel Serra Azul,Bom dia. Preciso de uma proposta pra abastecer as 3 unidades da rede.,comercial,media,comercial-06
+171,Padaria Trigo de Ouro,Chegaram 5 caixas de álcool 70% amassadas. Aguardo retorno.,logistica,media,logistica-01
+172,Clínica Bem Viver,O XML da nota não aparece pra download no portal.,sistema,baixa,sistema-06
+173,Faculdade Atlântico,URGENTE: O aplicativo fecha sozinho quando abro o histórico de pedidos. Att.,sistema,alta,sistema-02
+174,Hospital Santa Clara,"Olá, não consigo entrar no portal do cliente, aparece senha inválida. Aguardo retorno.",sistema,alta,sistema-00
+175,Shopping Vale Verde,"Prezados, vocês cobraram juros indevidos na nota 10575. Por favor, verifiquem.",financeiro,media,financeiro-03
+176,Clínica Bem Viver,"Prezados, quero comprar mais papel A4, mas o portal não deixa finalizar o pedido. Isso é a terceira vez!",sistema,alta,ambiguo-02
+177,Colégio Novo Horizonte,URGENTE: Tem tabela de preços atualizada para Brasília?,comercial,alta,comercial-05
+178,Academia Movimento,Preciso devolver 12 unidades de papel higienico rolão que vieram com defeito. Att.,logistica,media,logistica-07
+179,Restaurante Sabor do Cerrado,"oi, tudo bem? o aplicativo fecha sozinho quando abro o histórico de pedidos. att.",sistema,baixa,sistema-02
+180,Colégio Novo Horizonte,O site de pedidos dá erro 500 quando clico em finalizar.,sistema,alta,sistema-01
+181,Hotel Serra Azul,"Oi, tudo bem? Gostaria de falar com um vendedor sobre preço para compra mensal. Att.",comercial,media,comercial-02
+182,Hotel Serra Azul,"Qual o desconto para pedido acima de R$ 225,00?",comercial,media,comercial-03
+183,Supermercado Bom Preço,recebemos papel higiênico rolão no lugar de saco de lixo 100 l.,logistica,media,logistica-04
+184,Padaria Trigo de Ouro,"Olá, preciso de uma proposta para abastecer as 20 unidades da rede.",comercial,baixa,comercial-06
+185,Faculdade Atlântico,"Olá, o site de pedidos dá erro 500 quando clico em finalizar. Aguardo retorno.",sistema,alta,sistema-01
+186,Shopping Vale Verde,"oi, tudo bem? o preço do papel higiênico rolão subiu muito, conseguem negociar? aguardo retorno.",comercial,media,comercial-07
+187,Faculdade Atlântico,Nosso limite de crédito foi bloqueado sem aviso. Obrigado.,financeiro,media,financeiro-08
+188,Colégio Novo Horizonte,Bom dia. Voces tem papel toalha em estoque para pronta entrega?,comercial,baixa,comercial-01
+189,Hotel Serra Azul,bom dia. gostaria de falar com um vendedor sobre preço para compra mensal.,comercial,media,comercial-02
+190,Academia Movimento,"Esqueci o login do portal, como recupero? Att.",sistema,baixa,sistema-07
+191,Restaurante Sabor do Cerrado,"Oi, tudo bem? A entrega veio faltando detergente neutro. Isso é a terceira vez!",logistica,alta,logistica-02
+192,Supermercado Bom Preço,Vocês cobraram juros indevidos na nota 10927.,financeiro,media,financeiro-03
+193,Faculdade Atlântico,"Prezados, pedido 10360 veio incompleto, podem mandar orçamento do que faltou?",logistica,baixa,ambiguo-05
+194,Padaria Trigo de Ouro,"Oi, tudo bem? O motorista nao conseguiu entregar porque o portao estava fechado, podem reagendar? Att.",logistica,media,logistica-03
+195,Shopping Vale Verde,"prezados, pagamos a fatura 10833 mas continua aparecendo como em aberto. isso é a terceira vez!",financeiro,alta,financeiro-02
+196,Colégio Novo Horizonte,URGENTE: O aplicativo fecha sozinho quando abro o histórico de pedidos.,sistema,alta,sistema-02
+197,Hotel Serra Azul,Qual o prazo de entrega para Brasília? Isso é a terceira vez!,logistica,alta,logistica-05
+198,Colégio Novo Horizonte,"Prezados, qual o prazo de entrega para Goiânia? Aguardo retorno.",logistica,baixa,logistica-05
+199,Faculdade Atlântico,"Boa tarde, chegaram 20 caixas de mop giratório amassadas. Att.",logistica,media,logistica-01
+200,Hotel Serra Azul,URGENTE: Recebemos papel toalha no lugar de detergente neutro. Att.,logistica,alta,logistica-04
+201,Hotel Serra Azul,"Boa tarde, recebemos mop giratório no lugar de papel higiênico rolão.",logistica,media,logistica-04
+202,Colégio Novo Horizonte,Vocês trabalham com detergente neutro de outra marca?,comercial,baixa,comercial-08
+203,Restaurante Sabor do Cerrado,"urgente: o vendedor prometeu desconto mas a nota veio sem desconto. por favor, verifiquem.",financeiro,alta,ambiguo-04
+204,Restaurante Sabor do Cerrado,Bom dia. Pagamos a fatura 10654 mas continua aparecendo como em aberto.,financeiro,baixa,financeiro-02
+205,Restaurante Sabor do Cerrado,"A entrega do pedido 10725 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Isso é a terceira vez!",financeiro,alta,ambiguo-00
+206,Colégio Novo Horizonte,"Boa tarde, quero cadastrar uma nova filial pra comprar com vocês. Aguardo retorno.",comercial,media,comercial-09
+207,Hospital Santa Clara,"Oi, tudo bem? Gostaria de falar com um vendedor sobre preço pra compra mensal. Por favor, verifiquem.",comercial,baixa,comercial-02
+208,Padaria Trigo de Ouro,"Prezados, a entrega do pedido 10581 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Isso é a terceira vez!",financeiro,alta,ambiguo-00
+209,Restaurante Sabor do Cerrado,"O motorista nao conseguiu entregar porque o portao estava fechado, podem reagendar?",logistica,media,logistica-03
+210,Restaurante Sabor do Cerrado,Nao recebi o e-mail de redefiniçao de senha.,sistema,alta,sistema-03
+211,Shopping Vale Verde,Nosso limite de crédito foi bloqueado sem aviso. Att.,financeiro,alta,financeiro-08
+212,Clínica Bem Viver,preciso de uma proposta para abastecer as 20 unidades da rede. aguardo retorno.,comercial,baixa,comercial-06
+213,Hospital Santa Clara,"Prezados, qual o prazo de entrega para Goiânia? Aguardo retorno.",logistica,media,logistica-05
+214,Hotel Serra Azul,"Oi, tudo bem? Vocês têm papel higiênico rolão em estoque para pronta entrega? Por favor, verifiquem.",comercial,media,comercial-01
+215,Hotel Serra Azul,A página do catálogo está muito lenta hoje. Obrigado.,sistema,media,sistema-08
+216,Colégio Novo Horizonte,recebemos copo descartável no lugar de saco de lixo 100 l. aguardo retorno.,logistica,media,logistica-04
+217,Hotel Serra Azul,Preciso de uma proposta para abastecer as 2 unidades da rede.,comercial,media,comercial-06
+218,Hotel Serra Azul,"Oi, tudo bem? O portal mostra o pedido como entregue mas não recebemos nada.",logistica,media,ambiguo-01
+219,Shopping Vale Verde,"prezados, quero parcelar o débito em aberto em três vezes.",financeiro,media,financeiro-06
+220,Clínica Bem Viver,"Boa tarde, a entrega veio faltando sabonete líquido. Att.",logistica,media,logistica-02
+221,Colégio Novo Horizonte,Voces tem luva nitrílica em estoque para pronta entrega?,comercial,media,comercial-01
+222,Shopping Vale Verde,O botão de repetir pedido não faz nada. Obrigado.,sistema,media,sistema-09
+223,Restaurante Sabor do Cerrado,a transportadora deixou a mercadoria na portaria errada.,logistica,media,logistica-06
+224,Supermercado Bom Preço,"Vocês trabalham com luva nitrílica de outra marca? Por favor, verifiquem.",comercial,baixa,comercial-08
+225,Shopping Vale Verde,"Olá, o site de pedidos dá erro 500 quando clico em finalizar. Aguardo retorno.",sistema,alta,sistema-01
+226,Hotel Serra Azul,falta o comprovante de pagamento do pedido 10610 no sistema de vocês. isso é a terceira vez!,financeiro,alta,financeiro-07
+227,Supermercado Bom Preço,"Bom dia. Esqueci o login do portal, como recupero?",sistema,alta,sistema-07
+228,Hospital Santa Clara,A transportadora deixou a mercadoria na portaria errada. Isso é a terceira vez!,logistica,alta,logistica-06
+229,Restaurante Sabor do Cerrado,O relatório de compras do mês não carrega no portal. Aguardo retorno.,sistema,alta,sistema-04
+230,Supermercado Bom Preço,"Pagamos a fatura 10904 mas continua aparecendo como em aberto. Por favor, verifiquem.",financeiro,media,financeiro-02
+231,Colégio Novo Horizonte,"Oi, tudo bem? O financeiro de voces mandou cobrança de uma nota que já foi paga. Obrigado.",financeiro,baixa,financeiro-05
+232,Shopping Vale Verde,Bom dia. Preciso da segunda via do boleto que vence dia 17. Isso é a terceira vez!,financeiro,alta,financeiro-01
+233,Restaurante Sabor do Cerrado,"Boa tarde, entrega chegou depois das 18h e ninguém estava para receber.",logistica,media,logistica-09
+234,Hotel Serra Azul,"URGENTE: O boleto do pedido 10915 veio com valor errado, cobraram R$ 607,00 a mais.",financeiro,alta,financeiro-00
+235,Supermercado Bom Preço,"Prezados, pagamos a fatura 10298 mas continua aparecendo como em aberto. Aguardo retorno.",financeiro,alta,financeiro-02
+236,Hotel Serra Azul,"o botao de repetir pedido nao faz nada. por favor, verifiquem.",sistema,baixa,sistema-09
+237,Colégio Novo Horizonte,O botão de repetir pedido nao faz nada. Obrigado.,sistema,alta,sistema-09
+238,Padaria Trigo de Ouro,"Olá, a nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Por favor, verifiquem.",financeiro,alta,financeiro-09
+239,Supermercado Bom Preço,"olá, a página do catálogo está muito lenta hoje. obrigado.",sistema,media,sistema-08
+240,Clínica Bem Viver,"URGENTE: Não consigo entrar no portal do cliente, aparece senha inválida. Obrigado.",sistema,alta,sistema-00
+241,Academia Movimento,"O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar?",logistica,baixa,logistica-03
+242,Academia Movimento,"Boa tarde, vocês têm copo descartável em estoque para pronta entrega? Obrigado.",comercial,media,comercial-01
+243,Restaurante Sabor do Cerrado,Bom dia. Falta o comprovante de pagamento do pedido 10193 no sistema de vcs.,financeiro,media,financeiro-07
+244,Shopping Vale Verde,Queremos incluir copo descartável no nosso contrato de fornecimento. Att.,comercial,media,comercial-04
+245,Padaria Trigo de Ouro,"urgente: entrega chegou depois das 18h e ninguém estava para receber. por favor, verifiquem.",logistica,alta,logistica-09
+246,Supermercado Bom Preço,"Olá, qual o desconto pra pedido acima de R$ 2585,00? Por favor, verifiquem.",comercial,baixa,comercial-03
+247,Colégio Novo Horizonte,"URGENTE: Esqueci o login do portal, como recupero? Por favor, verifiquem.",sistema,alta,sistema-07
+248,Restaurante Sabor do Cerrado,"Prezados, o financeiro de vocês mandou cobrança de uma nota que já foi paga.",financeiro,alta,financeiro-05
+249,Faculdade Atlântico,"Olá, gostaria de falar com um vendedor sobre preço para compra mensal. Att.",comercial,baixa,comercial-02
+250,Faculdade Atlântico,URGENTE: A transportadora deixou a mercadoria na portaria errada.,logistica,alta,logistica-06
+251,Padaria Trigo de Ouro,Quero cadastrar uma nova filial para comprar com vocês.,comercial,baixa,comercial-09
+252,Faculdade Atlântico,"Olá, não recebi o e-mail de redefinição de senha.",sistema,alta,sistema-03
+253,Shopping Vale Verde,bom dia. a transportadora deixou a mercadoria na portaria errada. isso é a terceira vez!,logistica,alta,logistica-06
+254,Padaria Trigo de Ouro,"Olá, queremos incluir álcool 70% no nosso contrato de fornecimento.",comercial,baixa,comercial-04
+255,Supermercado Bom Preço,"Olá, preciso da segunda via do boleto que vence dia 15. Obrigado.",financeiro,media,financeiro-01
+256,Colégio Novo Horizonte,"Oi, tudo bem? Vocês cobraram juros indevidos na nota 10434. Aguardo retorno.",financeiro,alta,financeiro-03
+257,Clínica Bem Viver,"Bom dia. Quero comprar mais detergente neutro, mas o portal não deixa finalizar o pedido. Obrigado.",sistema,media,ambiguo-02
+258,Faculdade Atlântico,URGENTE: Falta o comprovante de pagamento do pedido 10856 no sistema de vocês.,financeiro,alta,financeiro-07
+259,Academia Movimento,O rastreio do pedido 10977 não atualiza desde ontem.,logistica,baixa,logistica-08
+260,Academia Movimento,"Oi, tudo bem? O vendedor prometeu desconto mas a nota veio sem desconto. Att.",financeiro,alta,ambiguo-04
+261,Shopping Vale Verde,"Boa tarde, podem prorrogar o vencimento do título para o dia 15? Isso é a terceira vez!",financeiro,alta,financeiro-04
+262,Hotel Serra Azul,"Oi, tudo bem? Esqueci o login do portal, como recupero?",sistema,alta,sistema-07
+263,Clínica Bem Viver,"Esqueci o login do portal, como recupero?",sistema,media,sistema-07
+264,Academia Movimento,"URGENTE: O site de pedidos dá erro 500 quando clico em finalizar. Por favor, verifiquem.",sistema,alta,sistema-01
+265,Padaria Trigo de Ouro,"Olá, entrega chegou depois das 18h e ninguém estava para receber. Obrigado.",logistica,media,logistica-09
+266,Clínica Bem Viver,"Olá, o botão de repetir pedido não faz nada. Obrigado.",sistema,baixa,sistema-09
+267,Faculdade Atlântico,"Esqueci o login do portal, como recupero? Por favor, verifiquem.",sistema,alta,sistema-07
+268,Padaria Trigo de Ouro,"Olá, o financeiro de vocês mandou cobrança de uma nota que já foi paga. Por favor, verifiquem.",financeiro,media,financeiro-05
+269,Colégio Novo Horizonte,Tem tabela de preços atualizada para Anápolis? Isso é a terceira vez!,comercial,alta,comercial-05
+270,Colégio Novo Horizonte,Bom dia. O portal mostra o pedido como entregue mas não recebemos nada. Obrigado.,logistica,baixa,ambiguo-01
+271,Hotel Serra Azul,"oi, tudo bem? o financeiro de vocês mandou cobrança de uma nota que já foi paga.",financeiro,media,financeiro-05
+272,Supermercado Bom Preço,"Boa tarde, recebemos sabonete líquido no lugar de álcool 70%. Att.",logistica,baixa,logistica-04
+273,Restaurante Sabor do Cerrado,bom dia. não recebi o e-mail de redefinição de senha. att.,sistema,media,sistema-03
+274,Hospital Santa Clara,o site de pedidos dá erro 500 quando clico em finalizar. att.,sistema,alta,sistema-01
+275,Shopping Vale Verde,"O rastreio do pedido 10976 não atualiza desde ontem. Por favor, verifiquem.",logistica,baixa,logistica-08
+276,Academia Movimento,Bom dia. Gostaria de falar com um vendedor sobre preco para compra mensal.,comercial,media,comercial-02
+277,Hotel Serra Azul,Vocês cobraram juros indevidos na nota 10191.,financeiro,alta,financeiro-03
+278,Faculdade Atlântico,Bom dia. A nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui.,financeiro,alta,financeiro-09
+279,Hotel Serra Azul,"Olá, a nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui.",financeiro,media,financeiro-09
+280,Supermercado Bom Preço,Bom dia. Podem prorrogar o vencimento do título para o dia 17? Aguardo retorno.,financeiro,media,financeiro-04
+281,Padaria Trigo de Ouro,O XML da nota não aparece para download no portal. Aguardo retorno.,sistema,baixa,sistema-06
+282,Restaurante Sabor do Cerrado,Quero cadastrar uma nova filial para comprar com vocês. Isso é a terceira vez!,comercial,alta,comercial-09
+283,Clínica Bem Viver,"O boleto do pedido 10528 veio com valor errado, cobraram R$ 1883,00 a mais. Isso é a terceira vez!",financeiro,alta,financeiro-00
+284,Colégio Novo Horizonte,a integração com nosso erp parou de importar os pedidos.,sistema,alta,sistema-05
+285,Academia Movimento,"oi, tudo bem? não consigo entrar no portal do cliente, aparece senha inválida. aguardo retorno.",sistema,alta,sistema-00
+286,Hotel Serra Azul,vocês têm papel higiênico rolão em estoque para pronta entrega?,comercial,baixa,comercial-01
+287,Supermercado Bom Preço,"Boa tarde, o rastreio do pedido 10353 não atualiza desde ontem. Att.",logistica,media,logistica-08
+288,Hospital Santa Clara,"Olá, quero um orçamento de 3 fardos de saco de lixo 100 L.",comercial,media,comercial-00
+289,Supermercado Bom Preço,"Recebemos sabonete líquido no lugar de detergente neutro. Por favor, verifiquem.",logistica,media,logistica-04
+290,Clínica Bem Viver,"Bom dia. Tem tabela de preços atualizada para Palmas? Por favor, verifiquem.",comercial,baixa,comercial-05
+291,Supermercado Bom Preço,"oi, tudo bem? nosso limite de crédito foi bloqueado sem aviso.",financeiro,media,financeiro-08
+292,Colégio Novo Horizonte,"bom dia. o relatório de compras do mês nao carrega no portal. por favor, verifiquem.",sistema,baixa,sistema-04
+293,Shopping Vale Verde,URGENTE: A transportadora deixou a mercadoria na portaria errada. Isso é a terceira vez!,logistica,alta,logistica-06
+294,Restaurante Sabor do Cerrado,"Oi, tudo bem? Preciso da segunda via do boleto que vence dia 21.",financeiro,media,financeiro-01
+295,Colégio Novo Horizonte,"Boa tarde, recebemos sabonete líquido errado e já pagaram o boleto, querem o estorno.",financeiro,media,ambiguo-03
+296,Padaria Trigo de Ouro,"URGENTE: O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar?",logistica,alta,logistica-03
+297,Supermercado Bom Preço,"esqueci o login do portal, como recupero? att.",sistema,media,sistema-07
+298,Colégio Novo Horizonte,A página do catálogo está muito lenta hoje. Aguardo retorno.,sistema,alta,sistema-08
+299,Supermercado Bom Preço,"Bom dia. O pedido 10282 ainda nao chegou, a previsão era dia 11.",logistica,media,logistica-00
+300,Hotel Serra Azul,Preciso da segunda via do boleto que vence dia 24.,financeiro,media,financeiro-01
+301,Colégio Novo Horizonte,Gostaria de falar com um vendedor sobre preço para compra mensal.,comercial,media,comercial-02
+302,Colégio Novo Horizonte,Vocês têm papel toalha em estoque pra pronta entrega? Att.,comercial,media,comercial-01
+303,Hospital Santa Clara,URGENTE: A página do catálogo ta muito lenta hoje. Isso é a terceira vez!,sistema,alta,sistema-08
+304,Faculdade Atlântico,"Boa tarde, o botão de repetir pedido não faz nada.",sistema,media,sistema-09
+305,Supermercado Bom Preço,"Boa tarde, o relatório de compras do mês nao carrega no portal.",sistema,baixa,sistema-04
+306,Shopping Vale Verde,"Oi, tudo bem? A entrega do pedido 10366 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Obrigado.",financeiro,media,ambiguo-00
+307,Supermercado Bom Preço,"Prezados, o rastreio do pedido 10664 não atualiza desde ontem. Aguardo retorno.",logistica,media,logistica-08
+308,Academia Movimento,"Qual o desconto para pedido acima de R$ 3952,00? Att.",comercial,baixa,comercial-03
+309,Shopping Vale Verde,"Prezados, gostaria de falar com um vendedor sobre preço para compra mensal. Obrigado.",comercial,baixa,comercial-02
+310,Hotel Serra Azul,"Boa tarde, pagamos a fatura 10940 mas continua aparecendo como em aberto.",financeiro,alta,financeiro-02
+311,Faculdade Atlântico,"URGENTE: Queremos incluir copo descartável no nosso contrato de fornecimento. Por favor, verifiquem.",comercial,alta,comercial-04
+312,Padaria Trigo de Ouro,"Olá, nosso limite de crédito foi bloqueado sem aviso. Isso é a terceira vez!",financeiro,alta,financeiro-08
+313,Supermercado Bom Preço,"Boa tarde, recebemos detergente neutro no lugar de mop giratório. Isso é a terceira vez!",logistica,alta,logistica-04
+314,Padaria Trigo de Ouro,"Oi, tudo bem? Chegaram 5 caixas de papel toalha amassadas. Aguardo retorno.",logistica,media,logistica-01
+315,Shopping Vale Verde,"Boa tarde, não recebi o e-mail de redefinição de senha. Obrigado.",sistema,baixa,sistema-03
+316,Padaria Trigo de Ouro,"Boa tarde, chegaram 2 caixas de mop giratório amassadas.",logistica,baixa,logistica-01
+317,Colégio Novo Horizonte,"Prezados, o site não mostra o estoque de sabonete líquido, vocês têm disponível?",comercial,media,ambiguo-06
+318,Hospital Santa Clara,"olá, esqueci o login do portal, como recupero?",sistema,alta,sistema-07
+319,Clínica Bem Viver,"Olá, a transportadora deixou a mercadoria na portaria errada. Isso é a terceira vez!",logistica,alta,logistica-06
+320,Supermercado Bom Preço,"Boa tarde, a integração com nosso ERP parou de importar os pedidos. Isso é a terceira vez!",sistema,alta,sistema-05
+321,Colégio Novo Horizonte,"Bom dia. O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar? Por favor, verifiquem.",logistica,media,logistica-03
+322,Shopping Vale Verde,"Bom dia. Qual o desconto para pedido acima de R$ 2389,00?",comercial,media,comercial-03
+323,Faculdade Atlântico,O site de pedidos dá erro 500 quando clico em finalizar. Aguardo retorno.,sistema,alta,sistema-01
+324,Supermercado Bom Preço,"URGENTE: A nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Por favor, verifiquem.",financeiro,alta,financeiro-09
+325,Padaria Trigo de Ouro,"Boa tarde, esqueci o login do portal, como recupero? Isso é a terceira vez!",sistema,alta,sistema-07
+326,Supermercado Bom Preço,"Chegaram 20 caixas de papel higiênico rolão amassadas. Por favor, verifiquem.",logistica,baixa,logistica-01
+327,Academia Movimento,"olá, qual o prazo de entrega para uberlândia?",logistica,media,logistica-05
+328,Restaurante Sabor do Cerrado,"Boa tarde, o financeiro de vcs mandou cobrança de uma nota que já foi paga. Aguardo retorno.",financeiro,alta,financeiro-05
+329,Academia Movimento,"Boa tarde, o preço do saco de lixo 100 L subiu muito, conseguem negociar? Att.",comercial,baixa,comercial-07
+330,Colégio Novo Horizonte,"Oi, tudo bem? Chegaram 12 caixas de sabonete líquido amassadas. Obrigado.",logistica,baixa,logistica-01
+331,Hospital Santa Clara,"Olá, o XML da nota nao aparece para download no portal. Por favor, verifiquem.",sistema,media,sistema-06
+332,Academia Movimento,Entrega chegou depois das 18h e ninguém estava para receber.,logistica,media,logistica-09
+333,Hotel Serra Azul,Queremos incluir papel toalha no nosso contrato de fornecimento.,comercial,media,comercial-04
+334,Academia Movimento,"Prezados, quero cadastrar uma nova filial para comprar com vcs. Aguardo retorno.",comercial,baixa,comercial-09
+335,Academia Movimento,Queremos incluir papel A4 no nosso contrato de fornecimento.,comercial,media,comercial-04
+336,Hospital Santa Clara,"Olá, recebemos detergente neutro errado e já pagaram o boleto, querem o estorno. Por favor, verifiquem.",financeiro,alta,ambiguo-03
+337,Faculdade Atlântico,"O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar?",logistica,media,logistica-03
+338,Academia Movimento,"Bom dia. O preco do luva nitrílica subiu muito, conseguem negociar?",comercial,media,comercial-07
+339,Supermercado Bom Preço,URGENTE: Qual o prazo de entrega pra Palmas? Isso é a terceira vez!,logistica,alta,logistica-05
+340,Padaria Trigo de Ouro,a integraçao com nosso erp parou de importar os pedidos. obrigado.,sistema,alta,sistema-05
+341,Faculdade Atlântico,"Olá, vocês têm luva nitrílica em estoque para pronta entrega? Att.",comercial,media,comercial-01
+342,Restaurante Sabor do Cerrado,"Olá, queremos incluir detergente neutro no nosso contrato de fornecimento. Obrigado.",comercial,baixa,comercial-04
+343,Supermercado Bom Preço,O botão de repetir pedido não faz nada.,sistema,media,sistema-09
+344,Clínica Bem Viver,"Oi, tudo bem? O financeiro de vocês mandou cobrança de uma nota que já foi paga.",financeiro,media,financeiro-05
+345,Restaurante Sabor do Cerrado,"URGENTE: Qual o desconto para pedido acima de R$ 1659,00?",comercial,alta,comercial-03
+346,Academia Movimento,O rastreio do pedido 10118 não atualiza desde ontem. Aguardo retorno.,logistica,media,logistica-08
+347,Faculdade Atlântico,"Prezados, preciso de uma proposta para abastecer as 2 unidades da rede.",comercial,baixa,comercial-06
+348,Shopping Vale Verde,Chegaram 5 caixas de detergente neutro amassadas.,logistica,media,logistica-01
+349,Clínica Bem Viver,URGENTE: A integração com nosso ERP parou de importar os pedidos.,sistema,alta,sistema-05
+350,Hospital Santa Clara,URGENTE: Gostaria de falar com um vendedor sobre preço para compra mensal. Isso é a terceira vez!,comercial,alta,comercial-02
+351,Colégio Novo Horizonte,"Olá, vocês trabalham com papel A4 de outra marca? Aguardo retorno.",comercial,media,comercial-08
+352,Faculdade Atlântico,"Oi, tudo bem? Gostaria de falar com um vendedor sobre preço para compra mensal. Aguardo retorno.",comercial,media,comercial-02
+353,Colégio Novo Horizonte,A nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Obrigado.,financeiro,alta,financeiro-09
+354,Clínica Bem Viver,"Bom dia. O site não mostra o estoque de detergente neutro, vocês têm disponível?",comercial,baixa,ambiguo-06
+355,Faculdade Atlântico,"não recebi o e-mail de redefinicão de senha. por favor, verifiquem.",sistema,alta,sistema-03
+356,Restaurante Sabor do Cerrado,o financeiro de vocês mandou cobrança de uma nota que já foi paga.,financeiro,baixa,financeiro-05
+357,Hotel Serra Azul,A nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Obrigado.,financeiro,media,financeiro-09
+358,Shopping Vale Verde,qual o prazo de entrega para palmas?,logistica,media,logistica-05
+359,Hotel Serra Azul,"Olá, a nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Att.",financeiro,alta,financeiro-09
+360,Padaria Trigo de Ouro,"prezados, o motorista nao conseguiu entregar porque o portao estava fechado, podem reagendar?",logistica,media,logistica-03
+361,Padaria Trigo de Ouro,"boa tarde, o financeiro de vocês mandou cobranca de uma nota que já foi paga. obrigado.",financeiro,baixa,financeiro-05
+362,Academia Movimento,"Olá, o financeiro de vocês mandou cobrança de uma nota que já foi paga. Obrigado.",financeiro,media,financeiro-05
+363,Clínica Bem Viver,"Olá, podem prorrogar o vencimento do título para o dia 8? Att.",financeiro,media,financeiro-04
+364,Faculdade Atlântico,"prezados, vocês têm papel toalha em estoque para pronta entrega?",comercial,baixa,comercial-01
+365,Shopping Vale Verde,"A nota fiscal saiu com o CNPJ errado e o pagamento nao foi aprovado aqui. Por favor, verifiquem.",financeiro,media,financeiro-09
+366,Academia Movimento,"Olá, voces cobraram juros indevidos na nota 10327. Obrigado.",financeiro,alta,financeiro-03
+367,Hotel Serra Azul,"Olá, quero um orçamento de 10 fardos de mop giratório. Att.",comercial,media,comercial-00
+368,Hotel Serra Azul,Preciso de uma proposta para abastecer as 10 unidades da rede.,comercial,media,comercial-06
+369,Colégio Novo Horizonte,o rastreio do pedido 10808 não atualiza desde ontem.,logistica,baixa,logistica-08
+370,Supermercado Bom Preço,O rastreio do pedido 10230 não atualiza desde ontem. Aguardo retorno.,logistica,media,logistica-08
+371,Supermercado Bom Preço,"podem prorrogar o vencimento do título para o dia 13? por favor, verifiquem.",financeiro,media,financeiro-04
+372,Supermercado Bom Preço,"Oi, tudo bem? Pagamos a fatura 10984 mas continua aparecendo como em aberto. Por favor, verifiquem.",financeiro,media,financeiro-02
+373,Shopping Vale Verde,O aplicativo fecha sozinho quando abro o histórico de pedidos. Aguardo retorno.,sistema,alta,sistema-02
+374,Shopping Vale Verde,"Chegaram 5 caixas de luva nitrílica amassadas. Por favor, verifiquem.",logistica,media,logistica-01
+375,Colégio Novo Horizonte,"Olá, o preço do copo descartável subiu muito, conseguem negociar?",comercial,media,comercial-07
+376,Clínica Bem Viver,"oi, tudo bem? gostaria de falar com um vendedor sobre preço para compra mensal. por favor, verifiquem.",comercial,media,comercial-02
+377,Shopping Vale Verde,Entrega chegou depois das 18h e ninguém estava para receber. Isso é a terceira vez!,logistica,alta,logistica-09
+378,Colégio Novo Horizonte,"bom dia. preciso de uma proposta para abastecer as 20 unidades da rede. por favor, verifiquem.",comercial,baixa,comercial-06
+379,Restaurante Sabor do Cerrado,"Oi, tudo bem? A página do catálogo está muito lenta hoje.",sistema,baixa,sistema-08
+380,Padaria Trigo de Ouro,URGENTE: Gostaria de falar com um vendedor sobre preço para compra mensal. Isso é a terceira vez!,comercial,alta,comercial-02
+381,Hotel Serra Azul,"boa tarde, nosso limite de crédito foi bloqueado sem aviso. isso é a terceira vez!",financeiro,alta,financeiro-08
+382,Faculdade Atlântico,A transportadora deixou a mercadoria na portaria errada. Aguardo retorno.,logistica,baixa,logistica-06
+383,Supermercado Bom Preço,"Boa tarde, preciso devolver 5 unidades de álcool 70% que vieram com defeito. Obrigado.",logistica,media,logistica-07
+384,Faculdade Atlântico,Pagamos a fatura 10294 mas continua aparecendo como em aberto.,financeiro,media,financeiro-02
+385,Hotel Serra Azul,"Olá, o boleto do pedido 10275 veio com valor errado, cobraram R$ 1252,00 a mais. Aguardo retorno.",financeiro,media,financeiro-00
+386,Hospital Santa Clara,"O preço do papel A4 subiu muito, conseguem negociar?",comercial,baixa,comercial-07
+387,Faculdade Atlântico,Bom dia. Quero parcelar o débito em aberto em três vezes. Isso é a terceira vez!,financeiro,alta,financeiro-06
+388,Clínica Bem Viver,URGENTE: Qual o prazo de entrega para Goiânia? Aguardo retorno.,logistica,alta,logistica-05
+389,Shopping Vale Verde,URGENTE: Vocês cobraram juros indevidos na nota 10648. Att.,financeiro,alta,financeiro-03
+390,Clínica Bem Viver,Bom dia. A nota fiscal saiu com o CNPJ errado e o pagamento nao foi aprovado aqui. Obrigado.,financeiro,media,financeiro-09
+391,Hotel Serra Azul,Vocês têm papel A4 em estoque para pronta entrega? Obrigado.,comercial,media,comercial-01
+392,Faculdade Atlântico,Pagamos a fatura 10283 mas continua aparecendo como em aberto.,financeiro,alta,financeiro-02
+393,Supermercado Bom Preço,A nota do pedido 10730 nao aparece no portal para o contador baixar. Isso é a terceira vez!,sistema,alta,ambiguo-07
+394,Supermercado Bom Preço,Vocês trabalham com papel A4 de outra marca?,comercial,baixa,comercial-08
+395,Clínica Bem Viver,Preciso de uma proposta para abastecer as 10 unidades da rede.,comercial,media,comercial-06
+396,Clínica Bem Viver,Bom dia. Quero um orçamento de 5 fardos de papel higiênico rolão.,comercial,baixa,comercial-00
+397,Clínica Bem Viver,Quero parcelar o débito em aberto em três vezes.,financeiro,baixa,financeiro-06
+398,Supermercado Bom Preço,"Qual o desconto para pedido acima de R$ 2619,00? Isso é a terceira vez!",comercial,alta,comercial-03
+399,Academia Movimento,Bom dia. Entrega chegou depois das 18h e ninguém estava para receber. Isso é a terceira vez!,logistica,alta,logistica-09
+400,Hotel Serra Azul,"URGENTE: Pedido 10227 veio incompleto, podem mandar orcamento do que faltou? Att.",logistica,alta,ambiguo-05
+401,Clínica Bem Viver,Pagamos a fatura 10501 mas continua aparecendo como em aberto.,financeiro,baixa,financeiro-02
+402,Colégio Novo Horizonte,"Oi, tudo bem? Preciso devolver 10 unidades de luva nitrílica que vieram com defeito. Obrigado.",logistica,media,logistica-07
+403,Shopping Vale Verde,URGENTE: Vocês trabalham com papel higiênico rolão de outra marca? Att.,comercial,alta,comercial-08
+404,Clínica Bem Viver,"Olá, entrega chegou depois das 18h e ninguém estava pra receber. Por favor, verifiquem.",logistica,media,logistica-09
+405,Academia Movimento,"Oi, tudo bem? O preço do sabonete líquido subiu muito, conseguem negociar? Aguardo retorno.",comercial,baixa,comercial-07
+406,Shopping Vale Verde,"Oi, tudo bem? O preço do papel higiênico rolão subiu muito, conseguem negociar?",comercial,media,comercial-07
+407,Supermercado Bom Preço,"Oi, tudo bem? Quero parcelar o débito em aberto em três vezes.",financeiro,baixa,financeiro-06
+408,Padaria Trigo de Ouro,Bom dia. Entrega chegou depois das 18h e ninguém estava para receber.,logistica,baixa,logistica-09
+409,Colégio Novo Horizonte,"Boa tarde, quero comprar mais papel higienico rolão, mas o portal não deixa finalizar o pedido. Obrigado.",sistema,baixa,ambiguo-02
+410,Faculdade Atlântico,"prezados, quero cadastrar uma nova filial para comprar com vocês. aguardo retorno.",comercial,baixa,comercial-09
+411,Academia Movimento,"Oi, tudo bem? Não recebi o e-mail de redefinicão de senha. Por favor, verifiquem.",sistema,alta,sistema-03
+412,Supermercado Bom Preço,"URGENTE: Não consigo entrar no portal do cliente, aparece senha inválida. Att.",sistema,alta,sistema-00
+413,Hospital Santa Clara,"Prezados, preciso da segunda via do boleto que vence dia 11. Obrigado.",financeiro,alta,financeiro-01
+414,Colégio Novo Horizonte,"Prezados, nao recebi o e-mail de redefiniçao de senha. Obrigado.",sistema,media,sistema-03
+415,Padaria Trigo de Ouro,"O XML da nota não aparece para download no portal. Por favor, verifiquem.",sistema,media,sistema-06
+416,Academia Movimento,"Prezados, podem prorrogar o vencimento do título para o dia 13?",financeiro,media,financeiro-04
+417,Faculdade Atlântico,Bom dia. O aplicativo fecha sozinho quando abro o histórico de pedidos. Obrigado.,sistema,media,sistema-02
+418,Hospital Santa Clara,O XML da nota nao aparece para download no portal. Aguardo retorno.,sistema,alta,sistema-06
+419,Shopping Vale Verde,urgente: gostaria de falar com um vendedor sobre preço para compra mensal.,comercial,alta,comercial-02
+420,Academia Movimento,URGENTE: Nosso limite de crédito foi bloqueado sem aviso. Isso é a terceira vez!,financeiro,alta,financeiro-08
+421,Restaurante Sabor do Cerrado,"Prezados, a transportadora deixou a mercadoria na portaria errada. Att.",logistica,baixa,logistica-06
+422,Faculdade Atlântico,"Boa tarde, qual o desconto para pedido acima de R$ 2832,00? Isso é a terceira vez!",comercial,alta,comercial-03
+423,Colégio Novo Horizonte,"Boa tarde, o pedido 10652 ainda não chegou, a previsão era dia 25. Por favor, verifiquem.",logistica,media,logistica-00
+424,Restaurante Sabor do Cerrado,"O site não mostra o estoque de álcool 70%, vocês têm disponível?",comercial,baixa,ambiguo-06
+425,Padaria Trigo de Ouro,O aplicativo fecha sozinho quando abro o histórico de pedidos.,sistema,media,sistema-02
+426,Colégio Novo Horizonte,"Boa tarde, preciso da segunda via do boleto que vence dia 28.",financeiro,baixa,financeiro-01
+427,Shopping Vale Verde,"Olá, preciso devolver 10 unidades de copo descartável que vieram com defeito. Att.",logistica,media,logistica-07
+428,Supermercado Bom Preço,Tem tabela de preços atualizada para Brasília?,comercial,baixa,comercial-05
+429,Clínica Bem Viver,A nota do pedido 10539 nao aparece no portal para o contador baixar. Obrigado.,sistema,media,ambiguo-07
+430,Clínica Bem Viver,não recebi o e-mail de redefinição de senha. aguardo retorno.,sistema,media,sistema-03
+431,Restaurante Sabor do Cerrado,"boa tarde, vocês têm mop giratório em estoque para pronta entrega? por favor, verifiquem.",comercial,baixa,comercial-01
+432,Clínica Bem Viver,"Oi, tudo bem? A nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui. Aguardo retorno.",financeiro,alta,financeiro-09
+433,Restaurante Sabor do Cerrado,urgente: tem tabela de preços atualizada para anápolis? obrigado.,comercial,alta,comercial-05
+434,Academia Movimento,"Boa tarde, o site não mostra o estoque de papel A4, vocês têm disponível? Isso é a terceira vez!",comercial,alta,ambiguo-06
+435,Hospital Santa Clara,"olá, vocês cobraram juros indevidos na nota 10880. obrigado.",financeiro,alta,financeiro-03
+436,Hospital Santa Clara,Quero parcelar o débito em aberto em três vezes. Att.,financeiro,alta,financeiro-06
+437,Colégio Novo Horizonte,recebemos luva nitrílica no lugar de saco de lixo 100 l. aguardo retorno.,logistica,media,logistica-04
+438,Colégio Novo Horizonte,"prezados, qual o prazo de entrega para brasília? att.",logistica,baixa,logistica-05
+439,Padaria Trigo de Ouro,O relatório de compras do mês nao carrega no portal.,sistema,alta,sistema-04
+440,Restaurante Sabor do Cerrado,"Oi, tudo bem? Falta o comprovante de pagamento do pedido 10539 no sistema de vocês. Obrigado.",financeiro,baixa,financeiro-07
+441,Shopping Vale Verde,"Prezados, gostaria de falar com um vendedor sobre preço para compra mensal. Obrigado.",comercial,media,comercial-02
+442,Academia Movimento,"URGENTE: Quero parcelar o débito em aberto em três vezes. Por favor, verifiquem.",financeiro,alta,financeiro-06
+443,Restaurante Sabor do Cerrado,"Oi, tudo bem? A entrega veio faltando sabonete líquido.",logistica,baixa,logistica-02
+444,Faculdade Atlântico,O rastreio do pedido 10837 nao atualiza desde ontem. Obrigado.,logistica,media,logistica-08
+445,Restaurante Sabor do Cerrado,O aplicativo fecha sozinho quando abro o histórico de pedidos.,sistema,baixa,sistema-02
+446,Colégio Novo Horizonte,"Olá, qual o prazo de entrega para Palmas? Isso é a terceira vez!",logistica,alta,logistica-05
+447,Padaria Trigo de Ouro,"Boa tarde, não consigo entrar no portal do cliente, aparece senha inválida.",sistema,baixa,sistema-00
+448,Shopping Vale Verde,"Olá, preciso devolver 5 unidades de luva nitrílica que vieram com defeito.",logistica,media,logistica-07
+449,Restaurante Sabor do Cerrado,"olá, o motorista não conseguiu entregar porque o portão estava fechado, podem reagendar? obrigado.",logistica,media,logistica-03
+450,Clínica Bem Viver,A nota do pedido 10274 nao aparece no portal para o contador baixar.,sistema,alta,ambiguo-07
+451,Padaria Trigo de Ouro,Nosso limite de crédito foi bloqueado sem aviso. Isso é a terceira vez!,financeiro,alta,financeiro-08
+452,Academia Movimento,"URGENTE: O pedido 10236 ainda não chegou, a previsão era dia 4. Isso é a terceira vez!",logistica,alta,logistica-00
+453,Hotel Serra Azul,bom dia. o site de pedidos dá erro 500 quando clico em finalizar.,sistema,alta,sistema-01
+454,Colégio Novo Horizonte,Bom dia. Gostaria de falar com um vendedor sobre preço para compra mensal.,comercial,media,comercial-02
+455,Faculdade Atlântico,"Olá, o portal mostra o pedido como entregue mas nao recebemos nada.",logistica,media,ambiguo-01
+456,Clínica Bem Viver,"Prezados, queremos incluir papel A4 no nosso contrato de fornecimento. Isso é a terceira vez!",comercial,alta,comercial-04
+457,Restaurante Sabor do Cerrado,"prezados, quero cadastrar uma nova filial para comprar com vocês. por favor, verifiquem.",comercial,baixa,comercial-09
+458,Hospital Santa Clara,Vocês têm mop giratório em estoque para pronta entrega? Att.,comercial,media,comercial-01
+459,Hospital Santa Clara,Chegaram 2 caixas de saco de lixo 100 L amassadas.,logistica,media,logistica-01
+460,Colégio Novo Horizonte,"Oi, tudo bem? Chegaram 10 caixas de papel higiênico rolão amassadas.",logistica,baixa,logistica-01
+461,Supermercado Bom Preço,"Qual o desconto para pedido acima de R$ 2837,00?",comercial,media,comercial-03
+462,Restaurante Sabor do Cerrado,"Prezados, a entrega veio faltando papel higiênico rolão. Isso é a terceira vez!",logistica,alta,logistica-02
+463,Shopping Vale Verde,Bom dia. Preciso devolver 3 unidades de luva nitrílica que vieram com defeito.,logistica,media,logistica-07
+464,Padaria Trigo de Ouro,preciso devolver 5 unidades de saco de lixo 100 l que vieram com defeito.,logistica,media,logistica-07
+465,Padaria Trigo de Ouro,A integração com nosso ERP parou de importar os pedidos.,sistema,alta,sistema-05
+466,Shopping Vale Verde,Entrega chegou depois das 18h e ninguém estava para receber.,logistica,media,logistica-09
+467,Restaurante Sabor do Cerrado,"Prezados, tem tabela de preços atualizada para Uberlândia?",comercial,media,comercial-05
+468,Clínica Bem Viver,URGENTE: A nota do pedido 10599 não aparece no portal pra o contador baixar.,sistema,alta,ambiguo-07
+469,Padaria Trigo de Ouro,"Prezados, podem prorrogar o vencimento do título para o dia 26? Att.",financeiro,alta,financeiro-04
+470,Restaurante Sabor do Cerrado,"Boa tarde, quero um orçamento de 2 fardos de luva nitrílica. Obrigado.",comercial,media,comercial-00
+471,Restaurante Sabor do Cerrado,"Oi, tudo bem? Quero cadastrar uma nova filial para comprar com vocês. Por favor, verifiquem.",comercial,media,comercial-09
+472,Faculdade Atlântico,"Boa tarde, preciso de uma proposta para abastecer as 20 unidades da rede. Aguardo retorno.",comercial,media,comercial-06
+473,Supermercado Bom Preço,"boa tarde, esqueci o login do portal, como recupero?",sistema,baixa,sistema-07
+474,Faculdade Atlântico,"olá, preciso de uma proposta para abastecer as 20 unidades da rede. obrigado.",comercial,media,comercial-06
+475,Colégio Novo Horizonte,"Prezados, vocês têm luva nitrílica em estoque para pronta entrega?",comercial,baixa,comercial-01
+476,Shopping Vale Verde,"Prezados, quero um orcamento de 12 fardos de papel higiênico rolão. Att.",comercial,media,comercial-00
+477,Clínica Bem Viver,Gostaria de falar com um vendedor sobre preço para compra mensal. Aguardo retorno.,comercial,baixa,comercial-02
+478,Supermercado Bom Preço,"Prezados, gostaria de falar com um vendedor sobre preço pra compra mensal. Isso é a terceira vez!",comercial,alta,comercial-02
+479,Hospital Santa Clara,"Oi, tudo bem? A página do catálogo está muito lenta hoje. Aguardo retorno.",sistema,media,sistema-08
+480,Clínica Bem Viver,"Boa tarde, chegaram 10 caixas de mop giratório amassadas.",logistica,media,logistica-01
+481,Hotel Serra Azul,"oi, tudo bem? quero parcelar o débito em aberto em três vezes.",financeiro,alta,financeiro-06
+482,Faculdade Atlântico,Bom dia. Vocês cobraram juros indevidos na nota 10642. Att.,financeiro,media,financeiro-03
+483,Faculdade Atlântico,Bom dia. O financeiro de vocês mandou cobrança de uma nota que já foi paga.,financeiro,baixa,financeiro-05
+484,Faculdade Atlântico,Quero parcelar o débito em aberto em três vezes.,financeiro,baixa,financeiro-06
+485,Padaria Trigo de Ouro,"O boleto do pedido 10819 veio com valor errado, cobraram R$ 1752,00 a mais. Aguardo retorno.",financeiro,alta,financeiro-00
+486,Restaurante Sabor do Cerrado,"Bom dia. Queremos incluir papel A4 no nosso contrato de fornecimento. Por favor, verifiquem.",comercial,baixa,comercial-04
+487,Shopping Vale Verde,URGENTE: Não recebi o e-mail de redefinicão de senha. Att.,sistema,alta,sistema-03
+488,Academia Movimento,"Olá, o site de pedidos dá erro 500 quando clico em finalizar. Obrigado.",sistema,alta,sistema-01
+489,Restaurante Sabor do Cerrado,Nosso limite de crédito foi bloqueado sem aviso. Att.,financeiro,baixa,financeiro-08
+490,Padaria Trigo de Ouro,O financeiro de vocês mandou cobrança de uma nota que já foi paga. Att.,financeiro,baixa,financeiro-05
+491,Restaurante Sabor do Cerrado,"Olá, a integracão com nosso ERP parou de importar os pedidos. Att.",sistema,alta,sistema-05
+492,Hospital Santa Clara,"Olá, queremos incluir papel A4 no nosso contrato de fornecimento.",comercial,baixa,comercial-04
+493,Faculdade Atlântico,"O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar?",logistica,media,logistica-03
+494,Hotel Serra Azul,o relatório de compras do mês não carrega no portal. aguardo retorno.,sistema,alta,sistema-04
+495,Hospital Santa Clara,Pagamos a fatura 10293 mas continua aparecendo como em aberto. Aguardo retorno.,financeiro,alta,financeiro-02
+496,Academia Movimento,"olá, nosso limite de crédito foi bloqueado sem aviso. att.",financeiro,media,financeiro-08
+497,Faculdade Atlântico,URGENTE: A integração com nosso ERP parou de importar os pedidos.,sistema,alta,sistema-05
+498,Restaurante Sabor do Cerrado,"boa tarde, o site de pedidos dá erro 500 quando clico em finalizar.",sistema,alta,sistema-01
+499,Shopping Vale Verde,"Oi, tudo bem? O financeiro de vcs mandou cobrança de uma nota que já foi paga. Obrigado.",financeiro,alta,financeiro-05
+500,Supermercado Bom Preço,"Bom dia. O XML da nota não aparece para download no portal. Por favor, verifiquem.",sistema,media,sistema-06
+501,Colégio Novo Horizonte,"Boa tarde, recebemos copo descartável no lugar de saco de lixo 100 L. Att.",logistica,media,logistica-04
+502,Restaurante Sabor do Cerrado,Recebemos álcool 70% no lugar de copo descartável. Isso é a terceira vez!,logistica,alta,logistica-04
+503,Restaurante Sabor do Cerrado,"Boa tarde, a página do catálogo está muito lenta hoje. Obrigado.",sistema,baixa,sistema-08
+504,Shopping Vale Verde,A transportadora deixou a mercadoria na portaria errada.,logistica,media,logistica-06
+505,Hospital Santa Clara,Bom dia. O aplicativo fecha sozinho quando abro o histórico de pedidos. Isso é a terceira vez!,sistema,alta,sistema-02
+506,Supermercado Bom Preço,a página do catálogo está muito lenta hoje. isso é a terceira vez!,sistema,alta,sistema-08
+507,Hotel Serra Azul,"Oi, tudo bem? Quero um orçamento de 3 fardos de luva nitrílica. Obrigado.",comercial,media,comercial-00
+508,Clínica Bem Viver,"Oi, tudo bem? O rastreio do pedido 10244 não atualiza desde ontem.",logistica,media,logistica-08
+509,Padaria Trigo de Ouro,"URGENTE: O boleto do pedido 10806 veio com valor errado, cobraram R$ 3031,00 a mais.",financeiro,alta,financeiro-00
+510,Shopping Vale Verde,"prezados, preciso devolver 20 unidades de sabonete líquido que vieram com defeito.",logistica,media,logistica-07
+511,Hospital Santa Clara,O relatório de compras do mês não carrega no portal. Isso é a terceira vez!,sistema,alta,sistema-04
+512,Academia Movimento,"olá, a nota fiscal saiu com o cnpj errado e o pagamento não foi aprovado aqui.",financeiro,media,financeiro-09
+513,Hotel Serra Azul,Bom dia. O botão de repetir pedido não faz nada. Obrigado.,sistema,baixa,sistema-09
+514,Hospital Santa Clara,"Boa tarde, a nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui.",financeiro,alta,financeiro-09
+515,Clínica Bem Viver,"Oi, tudo bem? O financeiro de vocês mandou cobrança de uma nota que já foi paga. Isso é a terceira vez!",financeiro,alta,financeiro-05
+516,Faculdade Atlântico,Bom dia. Falta o comprovante de pagamento do pedido 10639 no sistema de vocês. Obrigado.,financeiro,baixa,financeiro-07
+517,Padaria Trigo de Ouro,"Bom dia. O boleto do pedido 10353 veio com valor errado, cobraram R$ 3964,00 a mais. Aguardo retorno.",financeiro,baixa,financeiro-00
+518,Clínica Bem Viver,O botao de repetir pedido nao faz nada. Att.,sistema,media,sistema-09
+519,Hospital Santa Clara,"Boa tarde, o XML da nota nao aparece para download no portal. Aguardo retorno.",sistema,alta,sistema-06
+520,Padaria Trigo de Ouro,"Oi, tudo bem? Preciso da segunda via do boleto que vence dia 21. Obrigado.",financeiro,alta,financeiro-01
+521,Colégio Novo Horizonte,Queremos incluir mop giratório no nosso contrato de fornecimento.,comercial,media,comercial-04
+522,Faculdade Atlântico,"prezados, o site não mostra o estoque de papel a4, vocês têm disponível? isso é a terceira vez!",comercial,alta,ambiguo-06
+523,Restaurante Sabor do Cerrado,"Oi, tudo bem? Queremos incluir sabonete líquido no nosso contrato de fornecimento. Por favor, verifiquem.",comercial,media,comercial-04
+524,Supermercado Bom Preço,qual o prazo de entrega para palmas?,logistica,baixa,logistica-05
+525,Hospital Santa Clara,bom dia. o xml da nota não aparece para download no portal. aguardo retorno.,sistema,alta,sistema-06
+526,Shopping Vale Verde,"prezados, chegaram 2 caixas de saco de lixo 100 l amassadas. por favor, verifiquem.",logistica,media,logistica-01
+527,Shopping Vale Verde,A página do catálogo está muito lenta hoje.,sistema,alta,sistema-08
+528,Hotel Serra Azul,"Olá, qual o desconto para pedido acima de R$ 2910,00? Att.",comercial,media,comercial-03
+529,Hospital Santa Clara,"Boa tarde, podem prorrogar o vencimento do título para o dia 15?",financeiro,media,financeiro-04
+530,Colégio Novo Horizonte,"Oi, tudo bem? A entrega do pedido 10717 atrasou e mesmo assim o boleto já venceu, como fica a cobrança?",financeiro,media,ambiguo-00
+531,Hospital Santa Clara,URGENTE: A transportadora deixou a mercadoria na portaria errada. Obrigado.,logistica,alta,logistica-06
+532,Supermercado Bom Preço,"oi, tudo bem? o xml da nota nao aparece para download no portal. por favor, verifiquem.",sistema,alta,sistema-06
+533,Supermercado Bom Preço,"Olá, nao recebi o e-mail de redefinição de senha. Aguardo retorno.",sistema,media,sistema-03
+534,Academia Movimento,"Oi, tudo bem? Falta o comprovante de pagamento do pedido 10797 no sistema de vocês. Att.",financeiro,baixa,financeiro-07
+535,Supermercado Bom Preço,"urgente: o pedido 10934 ainda não chegou, a previsão era dia 10. att.",logistica,alta,logistica-00
+536,Hotel Serra Azul,"Prezados, tem tabela de precos atualizada para Palmas?",comercial,baixa,comercial-05
+537,Clínica Bem Viver,Vocês trabalham com detergente neutro de outra marca?,comercial,baixa,comercial-08
+538,Hotel Serra Azul,"Boa tarde, o financeiro de vocês mandou cobrança de uma nota que já foi paga. Por favor, verifiquem.",financeiro,media,financeiro-05
+539,Colégio Novo Horizonte,"Quero comprar mais papel toalha, mas o portal nao deixa finalizar o pedido.",sistema,media,ambiguo-02
+540,Clínica Bem Viver,URGENTE: O aplicativo fecha sozinho quando abro o histórico de pedidos. Aguardo retorno.,sistema,alta,sistema-02
+541,Padaria Trigo de Ouro,"Prezados, a entrega do pedido 10202 atrasou e mesmo assim o boleto já venceu, como fica a cobrança? Isso é a terceira vez!",financeiro,alta,ambiguo-00
+542,Shopping Vale Verde,"Oi, tudo bem? Quero cadastrar uma nova filial pra comprar com vocês. Aguardo retorno.",comercial,media,comercial-09
+543,Colégio Novo Horizonte,"Boa tarde, falta o comprovante de pagamento do pedido 10530 no sistema de vocês. Por favor, verifiquem.",financeiro,alta,financeiro-07
+544,Colégio Novo Horizonte,Preciso devolver 20 unidades de sabonete líquido que vieram com defeito. Aguardo retorno.,logistica,media,logistica-07
+545,Shopping Vale Verde,Quero um orçamento de 3 fardos de luva nitrílica.,comercial,baixa,comercial-00
+546,Hospital Santa Clara,"boa tarde, o relatório de compras do mês não carrega no portal. por favor, verifiquem.",sistema,alta,sistema-04
+547,Restaurante Sabor do Cerrado,Gostaria de falar com um vendedor sobre preço para compra mensal.,comercial,media,comercial-02
+548,Hospital Santa Clara,URGENTE: Recebemos copo descartável no lugar de luva nitrílica. Att.,logistica,alta,logistica-04
+549,Shopping Vale Verde,URGENTE: Qual o prazo de entrega para Palmas?,logistica,alta,logistica-05
+550,Clínica Bem Viver,"o site não mostra o estoque de detergente neutro, vocês têm disponível?",comercial,media,ambiguo-06
+551,Hospital Santa Clara,Bom dia. O botão de repetir pedido não faz nada.,sistema,media,sistema-09
+552,Academia Movimento,"Prezados, entrega chegou depois das 18h e ninguém estava para receber.",logistica,media,logistica-09
+553,Clínica Bem Viver,O aplicativo fecha sozinho quando abro o histórico de pedidos. Isso é a terceira vez!,sistema,alta,sistema-02
+554,Clínica Bem Viver,"Boa tarde, o financeiro de vocês mandou cobrança de uma nota que já foi paga. Obrigado.",financeiro,baixa,financeiro-05
+555,Academia Movimento,"Olá, nao recebi o e-mail de redefinição de senha.",sistema,baixa,sistema-03
+556,Faculdade Atlântico,Entrega chegou depois das 18h e ninguém estava pra receber.,logistica,media,logistica-09
+557,Hospital Santa Clara,"Bom dia. O preço do luva nitrílica subiu muito, conseguem negociar?",comercial,media,comercial-07
+558,Hotel Serra Azul,"Oi, tudo bem? O XML da nota não aparece pra download no portal. Isso é a terceira vez!",sistema,alta,sistema-06
+559,Shopping Vale Verde,URGENTE: Entrega chegou depois das 18h e ninguém estava para receber.,logistica,alta,logistica-09
+560,Hotel Serra Azul,"Boa tarde, tem tabela de preços atualizada para Palmas? Att.",comercial,baixa,comercial-05
+561,Clínica Bem Viver,"olá, quero comprar mais luva nitrílica, mas o portal nao deixa finalizar o pedido.",sistema,alta,ambiguo-02
+562,Restaurante Sabor do Cerrado,"Oi, tudo bem? Preciso de uma proposta para abastecer as 5 unidades da rede. Att.",comercial,media,comercial-06
+563,Padaria Trigo de Ouro,"Olá, tem tabela de preços atualizada para Goiânia? Obrigado.",comercial,media,comercial-05
+564,Colégio Novo Horizonte,Quero cadastrar uma nova filial para comprar com vcs. Att.,comercial,media,comercial-09
+565,Colégio Novo Horizonte,bom dia. qual o prazo de entrega para brasília? aguardo retorno.,logistica,media,logistica-05
+566,Restaurante Sabor do Cerrado,"Olá, esqueci o login do portal, como recupero? Isso é a terceira vez!",sistema,alta,sistema-07
+567,Hospital Santa Clara,"Oi, tudo bem? O preço do detergente neutro subiu muito, conseguem negociar?",comercial,media,comercial-07
+568,Clínica Bem Viver,"oi, tudo bem? qual o prazo de entrega para palmas? aguardo retorno.",logistica,media,logistica-05
+569,Restaurante Sabor do Cerrado,"Boa tarde, a página do catálogo está muito lenta hoje.",sistema,media,sistema-08
+570,Colégio Novo Horizonte,"Bom dia. Quero comprar mais detergente neutro, mas o portal não deixa finalizar o pedido. Att.",sistema,alta,ambiguo-02
+571,Shopping Vale Verde,URGENTE: A nota fiscal saiu com o CNPJ errado e o pagamento não foi aprovado aqui.,financeiro,alta,financeiro-09
+572,Faculdade Atlântico,URGENTE: Queremos incluir saco de lixo 100 L no nosso contrato de fornecimento. Obrigado.,comercial,alta,comercial-04
+573,Hotel Serra Azul,"Olá, o botão de repetir pedido não faz nada.",sistema,media,sistema-09
+574,Hospital Santa Clara,"Não consigo entrar no portal do cliente, aparece senha inválida. Att.",sistema,media,sistema-00
+575,Restaurante Sabor do Cerrado,"Olá, o rastreio do pedido 10534 não atualiza desde ontem. Por favor, verifiquem.",logistica,media,logistica-08
+576,Padaria Trigo de Ouro,"Olá, quero cadastrar uma nova filial para comprar com vocês. Por favor, verifiquem.",comercial,media,comercial-09
+577,Clínica Bem Viver,"Olá, falta o comprovante de pagamento do pedido 10280 no sistema de vcs. Att.",financeiro,alta,financeiro-07
+578,Restaurante Sabor do Cerrado,"Olá, a transportadora deixou a mercadoria na portaria errada.",logistica,media,logistica-06
+579,Restaurante Sabor do Cerrado,"Boa tarde, pedido 10370 veio incompleto, podem mandar orçamento do que faltou? Aguardo retorno.",logistica,media,ambiguo-05
+580,Faculdade Atlântico,Gostaria de falar com um vendedor sobre preço para compra mensal. Isso é a terceira vez!,comercial,alta,comercial-02
+581,Supermercado Bom Preço,"O motorista não conseguiu entregar porque o portão estava fechado, podem reagendar? Aguardo retorno.",logistica,media,logistica-03
+582,Clínica Bem Viver,A integração com nosso ERP parou de importar os pedidos.,sistema,alta,sistema-05
+583,Hospital Santa Clara,Entrega chegou depois das 18h e ninguém estava para receber. Obrigado.,logistica,media,logistica-09
+584,Clínica Bem Viver,"Oi, tudo bem? O aplicativo fecha sozinho quando abro o histórico de pedidos. Att.",sistema,media,sistema-02
+585,Shopping Vale Verde,"Boa tarde, o aplicativo fecha sozinho quando abro o histórico de pedidos. Att.",sistema,media,sistema-02
+586,Hotel Serra Azul,O site de pedidos dá erro 500 quando clico em finalizar. Aguardo retorno.,sistema,alta,sistema-01
+587,Clínica Bem Viver,"urgente: não consigo entrar no portal do cliente, aparece senha inválida.",sistema,alta,sistema-00
+588,Academia Movimento,"Olá, quero um orcamento de 12 fardos de saco de lixo 100 L.",comercial,media,comercial-00
+589,Colégio Novo Horizonte,Bom dia. Pagamos a fatura 10364 mas continua aparecendo como em aberto. Att.,financeiro,baixa,financeiro-02
+590,Restaurante Sabor do Cerrado,URGENTE: Preciso da segunda via do boleto que vence dia 28.,financeiro,alta,financeiro-01
+591,Padaria Trigo de Ouro,"boa tarde, o portal mostra o pedido como entregue mas não recebemos nada. aguardo retorno.",logistica,baixa,ambiguo-01
+592,Shopping Vale Verde,Bom dia. Entrega chegou depois das 18h e ninguém estava para receber.,logistica,media,logistica-09
+593,Hotel Serra Azul,Bom dia. Recebemos mop giratório no lugar de detergente neutro. Isso é a terceira vez!,logistica,alta,logistica-04
+594,Faculdade Atlântico,URGENTE: O rastreio do pedido 10803 não atualiza desde ontem. Aguardo retorno.,logistica,alta,logistica-08
+595,Supermercado Bom Preço,"Vocês trabalham com sabonete líquido de outra marca? Por favor, verifiquem.",comercial,media,comercial-08
+596,Hotel Serra Azul,Bom dia. O rastreio do pedido 10760 não atualiza desde ontem. Obrigado.,logistica,media,logistica-08
+597,Clínica Bem Viver,podem prorrogar o vencimento do título pra o dia 20? att.,financeiro,alta,financeiro-04
+598,Restaurante Sabor do Cerrado,urgente: vocês têm papel higiênico rolão em estoque para pronta entrega? att.,comercial,alta,comercial-01
+599,Academia Movimento,"Esqueci o login do portal, como recupero?",sistema,alta,sistema-07
+600,Supermercado Bom Preço,"Bom dia. O financeiro de vocês mandou cobrança de uma nota que já foi paga. Por favor, verifiquem.",financeiro,media,financeiro-05
+601,Hotel Serra Azul,"Prezados, o relatório de compras do mês não carrega no portal.",sistema,alta,sistema-04
+602,Colégio Novo Horizonte,"Não consigo entrar no portal do cliente, aparece senha inválida. Att.",sistema,media,sistema-00
+603,Faculdade Atlântico,URGENTE: A integração com nosso ERP parou de importar os pedidos. Isso é a terceira vez!,sistema,alta,sistema-05
+604,Faculdade Atlântico,"Boa tarde, o rastreio do pedido 10211 nao atualiza desde ontem. Aguardo retorno.",logistica,media,logistica-08
+605,Hotel Serra Azul,"Oi, tudo bem? Podem prorrogar o vencimento do título para o dia 25?",financeiro,alta,financeiro-04
+606,Padaria Trigo de Ouro,"Prezados, a transportadora deixou a mercadoria na portaria errada. Por favor, verifiquem.",logistica,media,logistica-06
+607,Padaria Trigo de Ouro,Recebemos copo descartável no lugar de sabonete líquido.,logistica,baixa,logistica-04
+608,Hotel Serra Azul,Bom dia. Quero cadastrar uma nova filial para comprar com vcs.,comercial,media,comercial-09
+609,Academia Movimento,"Bom dia. O boleto do pedido 10374 veio com valor errado, cobraram R$ 1940,00 a mais. Aguardo retorno.",financeiro,media,financeiro-00
+610,Hospital Santa Clara,qual o prazo de entrega para anápolis? isso é a terceira vez!,logistica,alta,logistica-05
+611,Colégio Novo Horizonte,"Boa tarde, entrega chegou depois das 18h e ninguém estava pra receber. Aguardo retorno.",logistica,media,logistica-09
+612,Clínica Bem Viver,"Boa tarde, chegaram 12 caixas de papel higiênico rolão amassadas. Obrigado.",logistica,media,logistica-01
+613,Hospital Santa Clara,"Prezados, recebemos luva nitrílica no lugar de sabonete líquido. Aguardo retorno.",logistica,media,logistica-04
+614,Clínica Bem Viver,"Esqueci o login do portal, como recupero?",sistema,alta,sistema-07
+615,Hospital Santa Clara,"Prezados, qual o prazo de entrega para Goiânia? Isso é a terceira vez!",logistica,alta,logistica-05
+616,Padaria Trigo de Ouro,URGENTE: A integração com nosso ERP parou de importar os pedidos. Aguardo retorno.,sistema,alta,sistema-05
+617,Clínica Bem Viver,"recebemos papel higiênico rolão errado e já pagaram o boleto, querem o estorno. isso é a terceira vez!",financeiro,alta,ambiguo-03
+618,Padaria Trigo de Ouro,Vocês têm copo descartável em estoque para pronta entrega? Aguardo retorno.,comercial,media,comercial-01
+619,Clínica Bem Viver,"Bom dia. O pedido 10309 ainda nao chegou, a previsao era dia 8. Por favor, verifiquem.",logistica,media,logistica-00
+620,Shopping Vale Verde,A página do catálogo está muito lenta hoje.,sistema,alta,sistema-08
+621,Restaurante Sabor do Cerrado,"Oi, tudo bem? Não recebi o e-mail de redefinição de senha.",sistema,media,sistema-03
+622,Supermercado Bom Preço,"Bom dia. O aplicativo fecha sozinho quando abro o histórico de pedidos. Por favor, verifiquem.",sistema,alta,sistema-02
+623,Restaurante Sabor do Cerrado,"A transportadora deixou a mercadoria na portaria errada. Por favor, verifiquem.",logistica,baixa,logistica-06
+624,Restaurante Sabor do Cerrado,"O boleto do pedido 10523 veio com valor errado, cobraram R$ 2706,00 a mais. Aguardo retorno.",financeiro,media,financeiro-00
+625,Hotel Serra Azul,URGENTE: Queremos incluir copo descartável no nosso contrato de fornecimento. Isso é a terceira vez!,comercial,alta,comercial-04
+626,Faculdade Atlântico,"Prezados, a entrega do pedido 10599 atrasou e mesmo assim o boleto já venceu, como fica a cobrança?",financeiro,baixa,ambiguo-00
+627,Academia Movimento,bom dia. a entrega veio faltando saco de lixo 100 l.,logistica,baixa,logistica-02
+628,Faculdade Atlântico,"O boleto do pedido 10119 veio com valor errado, cobraram R$ 166,00 a mais. Isso é a terceira vez!",financeiro,alta,financeiro-00
+629,Restaurante Sabor do Cerrado,"Oi, tudo bem? Não consigo entrar no portal do cliente, aparece senha inválida. Att.",sistema,alta,sistema-00
+630,Padaria Trigo de Ouro,"Gostaria de falar com um vendedor sobre preço para compra mensal. Por favor, verifiquem.",comercial,media,comercial-02
+631,Clínica Bem Viver,preciso da segunda via do boleto que vence dia 11.,financeiro,media,financeiro-01
+632,Hospital Santa Clara,"Oi, tudo bem? A integração com nosso ERP parou de importar os pedidos. Aguardo retorno.",sistema,alta,sistema-05
+633,Hotel Serra Azul,O site de pedidos dá erro 500 quando clico em finalizar.,sistema,alta,sistema-01
+634,Academia Movimento,A integraçao com nosso ERP parou de importar os pedidos.,sistema,alta,sistema-05
+635,Colégio Novo Horizonte,"Oi, tudo bem? Preciso da segunda via do boleto que vence dia 25. Isso é a terceira vez!",financeiro,alta,financeiro-01
+636,Supermercado Bom Preço,Tem tabela de preços atualizada para Goiânia? Aguardo retorno.,comercial,baixa,comercial-05
+637,Clínica Bem Viver,URGENTE: Entrega chegou depois das 18h e ninguém estava para receber. Att.,logistica,alta,logistica-09
+638,Padaria Trigo de Ouro,"Boa tarde, qual o prazo de entrega para Anápolis?",logistica,media,logistica-05
+639,Hospital Santa Clara,O rastreio do pedido 10377 não atualiza desde ontem. Obrigado.,logistica,media,logistica-08
+640,Faculdade Atlântico,O relatório de compras do mês não carrega no portal. Isso é a terceira vez!,sistema,alta,sistema-04
+641,Padaria Trigo de Ouro,"Oi, tudo bem? Qual o prazo de entrega pra Uberlândia?",logistica,media,logistica-05
+642,Restaurante Sabor do Cerrado,"Qual o desconto para pedido acima de R$ 3219,00? Isso é a terceira vez!",comercial,alta,comercial-03
+643,Shopping Vale Verde,preciso devolver 10 unidades de papel a4 que vieram com defeito. obrigado.,logistica,media,logistica-07
+644,Padaria Trigo de Ouro,"boa tarde, esqueci o login do portal, como recupero?",sistema,baixa,sistema-07
+645,Academia Movimento,"Olá, qual o prazo de entrega para Uberlândia? Isso é a terceira vez!",logistica,alta,logistica-05
+646,Faculdade Atlântico,A página do catálogo está muito lenta hoje. Isso é a terceira vez!,sistema,alta,sistema-08
+647,Restaurante Sabor do Cerrado,URGENTE: Preciso da segunda via do boleto que vence dia 12.,financeiro,alta,financeiro-01
+648,Shopping Vale Verde,"prezados, o financeiro de vocês mandou cobrança de uma nota que já foi paga.",financeiro,alta,financeiro-05
+649,Shopping Vale Verde,"Olá, queremos incluir saco de lixo 100 L no nosso contrato de fornecimento.",comercial,media,comercial-04
+650,Restaurante Sabor do Cerrado,Preciso da segunda via do boleto que vence dia 5. Aguardo retorno.,financeiro,media,financeiro-01
+651,Colégio Novo Horizonte,"Bom dia. O site não mostra o estoque de mop giratório, vcs têm disponível?",comercial,media,ambiguo-06
+652,Supermercado Bom Preço,"Oi, tudo bem? Preciso devolver 10 unidades de papel A4 que vieram com defeito. Isso é a terceira vez!",logistica,alta,logistica-07
+653,Restaurante Sabor do Cerrado,"Prezados, recebemos detergente neutro no lugar de saco de lixo 100 L. Aguardo retorno.",logistica,baixa,logistica-04
+654,Shopping Vale Verde,Falta o comprovante de pagamento do pedido 10193 no sistema de vocês.,financeiro,media,financeiro-07
+655,Clínica Bem Viver,O portal mostra o pedido como entregue mas não recebemos nada.,logistica,media,ambiguo-01
+656,Restaurante Sabor do Cerrado,Vocês cobraram juros indevidos na nota 10855.,financeiro,baixa,financeiro-03
+657,Hotel Serra Azul,"Olá, a transportadora deixou a mercadoria na portaria errada.",logistica,media,logistica-06
+658,Restaurante Sabor do Cerrado,"Boa tarde, o pedido 10682 ainda não chegou, a previsão era dia 24. Aguardo retorno.",logistica,media,logistica-00
+659,Faculdade Atlântico,Bom dia. Preciso devolver 2 unidades de luva nitrílica que vieram com defeito.,logistica,media,logistica-07
+660,Padaria Trigo de Ouro,"urgente: o pedido 10138 ainda nao chegou, a previsão era dia 4. att.",logistica,alta,logistica-00

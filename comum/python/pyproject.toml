@@ -6,6 +6,9 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = []
 
+[project.optional-dependencies]
+provedores = ["openai>=3.69", "anthropic>=2.21", "httpx>=0.28"]
+
 [dependency-groups]
 dev = ["pytest>=9.0"]
 

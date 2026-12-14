@@ -1,0 +1,14 @@
+{
+    "name": "aurora/cap01-comissoes",
+    "description": "Laboratório 1: caracterizar, testar e refatorar o módulo de comissões",
+    "type": "project",
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "classmap": ["src/", "legado/"]
+    }
+}

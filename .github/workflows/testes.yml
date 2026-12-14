@@ -7,11 +7,28 @@ on:
 jobs:
   python:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        pasta: [comum/python, capitulos/cap02-fundamentos, capitulos/cap03-llms]
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
       - name: Testes com o provedor simulado (sem chave de API)
-        working-directory: comum/python
+        working-directory: ${{ matrix.pasta }}
         run: |
-          uv sync
+          uv sync --all-extras
           uv run pytest -q
+
+  php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          tools: composer
+      - name: Testes do laboratório 1 com PHPUnit
+        working-directory: capitulos/cap01-cenario
+        run: |
+          composer install --no-interaction
+          vendor/bin/phpunit

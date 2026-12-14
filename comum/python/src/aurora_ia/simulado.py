@@ -27,7 +27,8 @@ class ProvedorSimulado:
         self.chamadas: list[list[Mensagem]] = []
 
     def gerar(self, mensagens: Sequence[Mensagem], *, modelo: str = "simulado-1",
-              max_tokens: int = 1024) -> Resposta:
+              max_tokens: int = 1024, temperatura: float | None = None,
+              esforco: str | None = None) -> Resposta:
         self.chamadas.append(list(mensagens))
         if self._falhas:
             raise self._falhas.pop(0)
