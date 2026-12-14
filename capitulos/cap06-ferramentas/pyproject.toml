@@ -1,0 +1,18 @@
+[project]
+name = "cap06-ferramentas"
+version = "0.1.0"
+description = "Laboratório 6: agente de programação com branch, testes, revisão e commit controlado"
+requires-python = ">=3.14"
+dependencies = []
+
+
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aurora_precos"]

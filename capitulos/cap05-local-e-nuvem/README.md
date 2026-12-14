@@ -1,8 +1,14 @@
 # Capítulo 5 — Modelos locais e modelos na nuvem
 
-**Laboratório 5:** Ollama com modelo pequeno e aplicação que consome a API.
+**Laboratório 5:** resumo das vendas da Aurora com um modelo local (Ollama), medindo velocidade e memória.
 
-Situação: pasta reservada. O código entra quando o capítulo for escrito.
+```bash
+uv sync
+ollama pull <modelo>
+uv run python -m cap05.resumir_vendas --modelo <modelo>
+uv run pytest -q    # o Ollama é simulado nos testes
+```
 
-Cada laboratório terá aqui: objetivo, pré-requisitos, estrutura de arquivos, como rodar,
-resultado esperado, testes e a pasta `solucoes/` com as respostas dos exercícios.
+- `src/cap05/memoria.py`: estimativa de memória por parâmetros e quantização.
+- `src/cap05/ollama.py`: cliente de `/api/tags`, `/api/ps` e `/api/chat`, com tokens por segundo.
+- `src/cap05/resumir_vendas.py`: a aplicação; nenhum dado sai da máquina.

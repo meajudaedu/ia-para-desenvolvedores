@@ -9,7 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        pasta: [comum/python, capitulos/cap02-fundamentos, capitulos/cap03-llms]
+        pasta:
+          - comum/python
+          - capitulos/cap02-fundamentos
+          - capitulos/cap03-llms
+          - capitulos/cap04-principais-llms
+          - capitulos/cap05-local-e-nuvem
+          - capitulos/cap06-ferramentas
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

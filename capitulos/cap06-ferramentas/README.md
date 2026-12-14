@@ -1,8 +1,22 @@
 # Capítulo 6 — Ferramentas de IA para desenvolvedores
 
-**Laboratório 6:** Agente de programação com branch, testes, revisão e commit controlado.
+**Laboratório 6:** um agente de programação trabalhando numa branch, com instruções do projeto
+(`AGENTS.md`) e verificação automática antes da revisão humana.
 
-Situação: pasta reservada. O código entra quando o capítulo for escrito.
+```bash
+uv sync
+git checkout -b agente/desconto-volume
+# peça ao agente a tarefa descrita no capítulo
+uv run python ferramentas/verificar_branch.py main
+```
 
-Cada laboratório terá aqui: objetivo, pré-requisitos, estrutura de arquivos, como rodar,
-resultado esperado, testes e a pasta `solucoes/` com as respostas dos exercícios.
+A verificação reprova: trabalho direto na `main`, arquivo protegido alterado, possível segredo
+no diff, diff grande demais e testes falhando. A pasta deste laboratório não depende do pacote `aurora_ia` e traz a solução pronta em
+`src/aurora_precos/desconto.py`. Para fazer o laboratório com o seu agente:
+
+```bash
+cp -r capitulos/cap06-ferramentas ~/lab06 && cd ~/lab06
+cp ponto_de_partida_desconto.py src/aurora_precos/desconto.py   # volta ao ponto de partida
+git init -b main && git add . && git commit -m "Ponto de partida do laboratório 6"
+git checkout -b agente/desconto-volume
+```

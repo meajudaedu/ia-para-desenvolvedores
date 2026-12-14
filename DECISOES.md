@@ -43,3 +43,25 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 1 (PHP 8.3.6, 24 testes) | executado e validado com executor mínimo; PHPUnit revisado sem execução |
 | Lab 2 (5 testes) e medições | executado e validado |
 | Lab 3 (5 testes) e adaptadores (6 testes) | executado e validado com rede simulada; chamadas reais revisadas sem execução |
+
+## Parte II (capítulos 4 a 6) — 14/12/2026
+
+- **Fichas de modelos (cap. 4):** dados das páginas oficiais de modelos e preços consultadas em
+  14/12/2026; Meta (Muse) e parte do Qwen vieram de imprensa especializada, indicado no texto.
+  Células sem dado oficial ficam como "não verificado" ou "não consultado".
+- **Cap. 4, Lab 4:** avaliação automática por testes ocultos (frete) e por campos (extração).
+  Código gerado roda em processo separado com `python -I` e tempo limite; isso não é sandbox.
+  A comparação real depende de chaves de API e não foi executada no ambiente de produção do livro.
+- **Cap. 5, Lab 5:** cliente do Ollama sobre `/api/tags`, `/api/ps` e `/api/chat`; durações em
+  nanossegundos; tokens por segundo = `eval_count` / `eval_duration`. Ollama simulado nos testes;
+  a execução com modelo real ficou revisada sem execução (sem acesso a ollama.com no ambiente).
+- **Cap. 6, Lab 6:** `verificar_branch.py` compara `main...HEAD`; protege `tabela_oficial.py`,
+  `AGENTS.md` e `ferramentas/`. Os dois cenários do livro (aprovado e reprovado) foram executados
+  numa cópia do laboratório com commits que simulam o trabalho de um agente.
+- **Código dos trechos do livro:** formatado em até 66 colunas para caber na página sem quebra.
+
+| Item | Situação |
+| --- | --- |
+| Lab 4 (7 testes do avaliador) | executado e validado; comparação com modelos reais revisada sem execução |
+| Lab 5 (4 testes) | executado e validado com Ollama simulado; execução com modelo real revisada |
+| Lab 6 (13 testes) e cenários do verificador | executado e validado |
