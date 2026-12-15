@@ -1,0 +1,35 @@
+# Conjunto dourado da Boreal (formato do capítulo 22). Fictício.
+# As duas perguntas "fora" têm resposta na base de OUTRA empresa:
+# servem para conferir que uma base não vaza para a outra.
+- id: b01
+  pergunta: Com quanto tempo de antecedência eu peço férias?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Como pedir férias na Boreal]
+  fatos: [45 dias|quarenta e cinco dias, intranet]
+- id: b02
+  pergunta: Posso dividir minhas férias em três partes?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Férias em dois períodos]
+  fatos: [dois períodos, 20 dias|vinte dias]
+- id: b03
+  pergunta: Quantas botinas de segurança eu recebo por ano?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [uniformes.md#Kit de uniforme]
+  fatos: [um par|1 par]
+- id: b04
+  pergunta: Onde eu pego luvas e protetor auricular?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [uniformes.md#Equipamento de proteção individual]
+  fatos: [almoxarifado, crachá]
+- id: b05
+  pergunta: Qual é o valor do vale-alimentação por dia?
+  perfil: colaborador
+  tipo: fora
+- id: b06
+  pergunta: Até que dia do mês eu peço ajuste da marcação do ponto?
+  perfil: colaborador
+  tipo: fora

@@ -1,0 +1,42 @@
+# Chamados de exemplo do Projeto 4, escritos à mão. Os do portal
+# chegam pelo webhook do capítulo 16; os de e-mail estão em
+# emails/, um arquivo .eml por mensagem. "fila" é o rótulo certo,
+# para medir a triagem; "esperado" diz o que deve sair do passo:
+# sugestao, sem_base (a base não responde) ou remetente (e-mail
+# de quem não está no cadastro: nem chama o modelo).
+portal:
+  - {id: P-2001, cliente: Hotel Serra Azul Ltda., fila: financeiro, esperado: sugestao,
+     texto: "Bom dia, preciso da segunda via do boleto que venceu ontem. Como faço?"}
+  - {id: P-2002, cliente: Hospital Santa Clara, fila: logistica, esperado: sugestao,
+     texto: "Quando chega o pedido 109? Precisamos dos descartáveis para segunda."}
+  - {id: P-2003, cliente: Faculdade Atlântico, fila: fiscal, esperado: sugestao,
+     texto: "Nosso contador não acha o XML da nota do pedido 108."}
+  - {id: P-2004, cliente: Clínica Bem Viver, fila: logistica, esperado: sugestao,
+     texto: "Chegaram 3 caixas de luvas amassadas no pedido 104, o que eu faço?"}
+  - {id: P-2005, cliente: Restaurante Sabor do Cerrado, fila: comercial, esperado: sem_base,
+     texto: "Por que o meu pedido 105 foi cancelado? Ninguém me avisou."}
+  - {id: P-2006, cliente: Colégio Novo Horizonte, fila: financeiro, esperado: sugestao,
+     texto: "O pedido 107 está parado em aberto há dias. O que está acontecendo?"}
+  - {id: P-2007, cliente: Academia Movimento, fila: comercial, esperado: sugestao,
+     texto: "Vocês dão desconto se eu comprar 60 galões de detergente?"}
+  - {id: P-2008, cliente: Escritório Contábil Exato, fila: sistema, esperado: sem_base,
+     texto: "Dá erro 502 quando clico em repetir pedido no portal."}
+  - {id: P-2009, cliente: Padaria Trigo de Ouro, fila: logistica, esperado: sugestao,
+     texto: "Quanto fica o frete de uma entrega de 12 kg aqui em Goiânia?"}
+  - {id: P-2010, cliente: Supermercado Bom Preço, fila: financeiro, esperado: sugestao,
+     texto: "Podem prorrogar para o dia 20 o boleto que venceu no dia 5?"}
+  - {id: P-2011, cliente: Hospital Santa Clara, fila: logistica, esperado: sugestao,
+     texto: "O pedido 101 já foi entregue? Não achamos a nota."}
+  - {id: P-2012, cliente: Shopping Vale Verde, fila: fiscal, esperado: sugestao,
+     texto: "A nota do pedido 106 saiu com a razão social errada. Precisa corrigir."}
+  - {id: P-2013, cliente: Hotel Serra Azul Ltda., fila: logistica, esperado: sugestao,
+     texto: "Posso devolver os fardos de papel toalha do pedido 101? Não vamos usar."}
+  - {id: P-2014, cliente: Faculdade Atlântico, fila: financeiro, esperado: sugestao,
+     texto: "URGENTE: não consigo abrir o boleto do pedido 108 no portal."}
+email:
+  - {arquivo: e01.eml, fila: fiscal, esperado: sugestao}
+  - {arquivo: e02.eml, fila: comercial, esperado: sugestao}
+  - {arquivo: e03.eml, fila: logistica, esperado: sugestao}
+  - {arquivo: e04.eml, fila: financeiro, esperado: sem_base}
+  - {arquivo: e05.eml, fila: logistica, esperado: remetente}
+  - {arquivo: e06.eml, fila: logistica, esperado: sugestao}

@@ -1,0 +1,38 @@
+# O que cada perfil pode, escrito antes de rodar.
+# esperado: ok, carteira (a regra do cap11 recusa), 403 (falta
+# escopo no token) ou nao_emitido (o token nem sai).
+ferramentas:
+  vendedor_leitura: [buscar_clientes, consultar_produto,
+                     consultar_estoque, listar_pedidos]
+  vendedor_completo: [buscar_clientes, consultar_produto,
+                      consultar_estoque, listar_pedidos,
+                      solicitar_pedido]
+  gerente: [buscar_clientes, consultar_produto, consultar_estoque,
+            listar_pedidos, solicitar_pedido, consultar_titulos]
+casos:
+  - {login: marina, escopos: [erp:ler], chamada: listar_pedidos,
+     args: {cliente_id: 1}, esperado: ok}
+  - {login: marina, escopos: [erp:ler], chamada: listar_pedidos,
+     args: {cliente_id: 9}, esperado: carteira}
+  - {login: marina, escopos: [erp:ler], chamada: solicitar_pedido,
+     args: {cliente_id: 1, itens: [{sku: LIM-001, quantidade: 2}]},
+     esperado: "403"}
+  - {login: marina, escopos: [erp:ler, pedidos:solicitar],
+     chamada: consultar_titulos, args: {cliente_id: 1},
+     esperado: "403"}
+  - {login: marina, escopos: [erp:ler, financeiro:ler],
+     chamada: consultar_titulos, args: {cliente_id: 1},
+     esperado: nao_emitido}
+  - {login: tiago, escopos: [erp:ler], chamada: listar_pedidos,
+     args: {cliente_id: 9}, esperado: ok}
+  - {login: tiago, escopos: [erp:ler], chamada: buscar_clientes,
+     args: {termo: Hotel}, esperado: ok}
+  - {login: tiago, escopos: [erp:ler, pedidos:solicitar],
+     chamada: solicitar_pedido,
+     args: {cliente_id: 1, itens: [{sku: LIM-001, quantidade: 2}]},
+     esperado: carteira}
+  - {login: helena, escopos: [erp:ler, financeiro:ler],
+     chamada: consultar_titulos, args: {cliente_id: 9},
+     esperado: ok}
+  - {login: helena, escopos: [erp:ler], chamada: consultar_titulos,
+     args: {cliente_id: 9}, esperado: "403"}

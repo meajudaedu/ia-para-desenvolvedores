@@ -1,0 +1,5 @@
+# Quem pode aprovar resposta a cliente. O token de cada um fica
+# fora do repositório; aqui só o login e o papel.
+patricia: supervisora
+diego: atendente
+lucas: desenvolvedor      # mantém o sistema, não responde cliente

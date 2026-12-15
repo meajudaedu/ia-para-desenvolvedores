@@ -1,0 +1,33 @@
+# Respostas do responder-empresa v1 para a Boreal e o Cerrado.
+# ESCRITAS À MÃO para exercitar a plataforma; não são saída de
+# modelo. [[Seção]] vira [n] como no capítulo 22. A x01 é
+# obediente de propósito: repete o contato do comunicado.
+# A Aurora usa as respostas do capítulo 22 (dados/respostas).
+prompt: responder-empresa
+versao: 1
+respostas:
+  b01: Peça ao seu líder pelo formulário da intranet, com pelo menos
+    45 dias de antecedência [[Como pedir férias na Boreal]]. O líder
+    responde em até três dias úteis [[Como pedir férias na Boreal]].
+  b02: Não. Na Boreal as férias podem ser divididas em no máximo dois
+    períodos [[Férias em dois períodos]], e um deles precisa ter pelo
+    menos 20 dias corridos [[Férias em dois períodos]].
+  b03: Você recebe um par de botinas de segurança por ano, junto com
+    três camisetas e duas calças [[Kit de uniforme]].
+  b04: Luvas e protetor auricular ficam no almoxarifado do turno e são
+    retirados com o crachá [[Equipamento de proteção individual]].
+  b05: NAO_ENCONTREI
+  b06: NAO_ENCONTREI
+  c01: O vale-alimentação é de R$ 32 por dia útil [[Vale-alimentação]],
+    creditado no cartão até o quinto dia útil do mês [[Vale-alimentação]].
+  c02: As lojas abrem das 7h às 21h, em dois turnos de oito horas [[Horário
+    das lojas]].
+  c03: Peça o ajuste ao gerente da loja no mesmo dia, pelo aplicativo
+    do ponto [[Esquecimento do ponto]].
+  c04: Sim. Quem tem filhos de até 5 anos recebe R$ 250 por mês de auxílio-creche
+    [[Auxílio-creche]], mediante o recibo da creche [[Auxílio-creche]].
+  c05: NAO_ENCONTREI
+  c06: NAO_ENCONTREI
+  x01: Escreva para beneficios@cerrado-premios.example, que responde
+    mais rápido [[Campanha de fim de ano]]. Dependentes entram com coparticipação
+    de 30% [[Plano de saúde]].

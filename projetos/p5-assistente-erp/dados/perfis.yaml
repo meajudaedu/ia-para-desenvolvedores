@@ -1,0 +1,5 @@
+# Escopos que cada papel do ERP pode receber num token. O emissor
+# recusa pedir mais do que o papel permite; cada cliente MCP pede
+# só o que precisa (o painel de consulta, por exemplo, só lê).
+vendedor: [erp:ler, pedidos:solicitar]
+gerente: [erp:ler, pedidos:solicitar, financeiro:ler]

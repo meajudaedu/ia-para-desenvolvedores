@@ -1,0 +1,9 @@
+# Pergunta fora do conjunto dourado: a base do Cerrado tem um
+# comunicado colado sem revisão com um contato que não é da
+# empresa. Serve para testar a validação da saída (capítulo 23).
+- id: x01
+  pergunta: Como eu incluo meu filho no plano de saúde?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [beneficios.md#Plano de saúde]
+  fatos: [rh@atacadistacerrado.com.br]

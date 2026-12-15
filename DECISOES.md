@@ -374,5 +374,53 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Projeto 2 (22 testes), 30 documentos, tela, webhook, avaliação, custo | executado e validado (leituras escritas à mão) |
 | Projeto 3 (19 testes), índice, API, portão, lacunas, custo | executado e validado (respostas escritas à mão) |
 | Os três projetos com um modelo real | não feito (sem chave de API) |
-| Projetos 4 a 6 | para a próxima sessão |
+| Projetos 4 a 6 | feitos na segunda sessão (abaixo) |
 | Fluxo de CI com os projetos 1 a 3 | revisado sem execução no GitHub |
+
+## Parte VIII, segunda sessão (projetos 4 a 6) — 15/12/2026
+
+- **Ambiente:** o mesmo da primeira sessão (Python 3.14, CPU, sem chave de API). As respostas e
+  os rascunhos dos três projetos foram escritos à mão; nenhuma resposta de modelo real foi usada.
+- **Projeto 4 (central de atendimento):** os 20 chamados (portal e e-mail) e os rascunhos de
+  `dados/sugestoes.yaml` são fictícios e escritos à mão; dois rascunhos imitam de propósito um
+  modelo ruim (o `e02`, que obedece à injeção, e o P-2009, com números calculados). A regra "nada
+  vai sem atendente" está num gatilho do SQLite. Limiar do cosseno 0,20, por causa do embedder
+  simulado do capítulo 13. Novo prompt `sugerir-resposta` v1.
+- **Projeto 5 (assistente do ERP):** o servidor MCP do capítulo 19 e o host com as defesas do
+  capítulo 23; o "modelo obediente" que executa os ataques é um roteiro escrito à mão. As duas
+  linhas `http 403` da auditoria têm argumentos vazios, porque o porteiro recusa antes de ler o
+  corpo; o nome da ferramenta vem do cabeçalho do cliente MCP.
+- **Projeto 6 (plataforma SaaS):** a Boreal e o Cerrado são clientes fictícios com bases e
+  conjuntos dourados curtos escritos para o projeto; as respostas da Aurora reaproveitam as
+  gravações do capítulo 22. Novos prompts `responder-empresa` v1 e v2 (a v2 existe para o portão
+  barrar). O servidor tem o seu próprio formatador de log em JSON, sem depender do `cap25`. Uma
+  trava por empresa serializa as perguntas de cada empresa, porque o assistente guarda o modelo
+  da vez; o registro do consumo fica fora da trava, e o estouro possível do orçamento está
+  descrito no capítulo. O portão trata mudanças de latência abaixo de 100 ms como observação,
+  porque o provedor gravado responde em milissegundos e oscila com a máquina. O modelo local da
+  Boreal é só uma rota (`modelo-local-8b`), sem modelo de verdade.
+- **Escopo do Projeto 6:** o plano editorial previa um monólito com PostgreSQL e segurança por
+  linha, fila, agentes, workflows, MCP e os projetos 3 a 5 como serviços. O projeto entregue
+  cumpre os três critérios objetivos do plano (teste automatizado de isolamento entre empresas,
+  limite de uso que bloqueia, implantação e reversão de verdade), mas com escopo menor: um
+  processo, consumo em SQLite no volume, isolamento por chave e por índice, sem a fila e sem os
+  projetos 4 e 5 integrados. O texto diz o que ficou de fora; a reversão foi ensaiada num Docker
+  local, não num ambiente de produção.
+- **Docker:** o ensaio do Projeto 6 rodou num Docker real nesta sessão (implantação, portão antes
+  do build, reversão automática e manual, consumo preservado no volume). Atrás do proxy do
+  ambiente, o build precisa do certificado como segredo (`BUILD_OPCOES`), como no capítulo 25. Os
+  segredos do ensaio são gerados por `criar-segredos.sh` e ficam fora do Git e do zip.
+- **Largura dos trechos:** algumas linhas dos projetos 4 e 5 foram quebradas para caber em 66
+  colunas, sem mudar o comportamento (os testes passam).
+- **Capa e autoria:** a partir desta parte, o PDF usa a capa nova enviada por Eduardo, com os dois
+  autores (Eduardo Andrade e Melissa Andrade), e o cabeçalho `autor` passou a ter os dois nomes.
+- **Tamanho:** a Parte VIII completa tem 93 páginas no PDF, contra 15 no plano.
+
+| Item | Situação |
+| --- | --- |
+| Projeto 4 (17 testes), dia simulado, avaliação, custo | executado e validado (rascunhos escritos à mão) |
+| Projeto 5 (24 testes), sete ataques, auditoria, custo | executado e validado (roteiro escrito à mão) |
+| Projeto 6 (17 testes), isolamento, mês simulado, portão, custo | executado e validado (respostas escritas à mão) |
+| Ensaio do Projeto 6 com Docker | executado e validado (containers reais) |
+| Os três projetos com um modelo real | não feito (sem chave de API) |
+| Fluxo de CI com os projetos 4 a 6 | revisado sem execução no GitHub |

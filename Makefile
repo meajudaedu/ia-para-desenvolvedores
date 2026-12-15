@@ -1,5 +1,5 @@
 # Atalhos do repositório. Os laboratórios ganham alvos próprios conforme os capítulos são escritos.
-.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12 lab-13 lab-14 lab-15 lab-16 lab-17 lab-18 lab-19 lab-20 lab-21 lab-22 lab-23 lab-24 lab-25 proj-1 proj-2 proj-3
+.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12 lab-13 lab-14 lab-15 lab-16 lab-17 lab-18 lab-19 lab-20 lab-21 lab-22 lab-23 lab-24 lab-25 proj-1 proj-2 proj-3 proj-4 proj-5 proj-6
 
 test:
 	cd comum/python && uv run pytest -q
@@ -86,3 +86,18 @@ proj-2:
 proj-3:
 	cd projetos/p3-chatbot-documentacao && uv run pytest -q && \
 	uv run python -m p3.avaliar && uv run python -m p3.custo
+
+proj-4:
+	cd projetos/p4-central-atendimento && uv run pytest -q && \
+	uv run python -m p4.avaliar && uv run python -m p4.custo
+
+proj-5:
+	cd projetos/p5-assistente-erp && uv run pytest -q && \
+	uv run python -m p5.avaliar && uv run python -m p5.custo
+
+# O ensaio com Docker (ensaio.sh) fica fora: ele sobe containers.
+proj-6:
+	cd projetos/p6-plataforma-saas && uv run pytest -q && \
+	uv run python -m p6.portao --versao 1 && \
+	uv run python -m p6.avaliar && uv run python -m p6.simular && \
+	uv run python -m p6.custo

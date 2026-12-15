@@ -31,3 +31,10 @@ capitulos/cap20-multiagentes/trabalho/
 projetos/p1-assistente-dev/trabalho/
 projetos/p2-extrator-documentos/trabalho/
 projetos/p3-chatbot-documentacao/trabalho/
+projetos/p4-central-atendimento/trabalho/
+projetos/p5-assistente-erp/trabalho/
+projetos/p6-plataforma-saas/trabalho/
+
+# Projeto 6: segredos, chaves de API e estado da implantação
+projetos/p6-plataforma-saas/segredos/
+projetos/p6-plataforma-saas/estado/

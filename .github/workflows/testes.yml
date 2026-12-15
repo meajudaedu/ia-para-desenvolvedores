@@ -38,6 +38,9 @@ jobs:
           - projetos/p1-assistente-dev
           - projetos/p2-extrator-documentos
           - projetos/p3-chatbot-documentacao
+          - projetos/p4-central-atendimento
+          - projetos/p5-assistente-erp
+          - projetos/p6-plataforma-saas
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

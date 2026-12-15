@@ -1,0 +1,33 @@
+# Conjunto dourado do Atacadista Cerrado (formato do capítulo 22).
+- id: c01
+  pergunta: Qual é o valor do vale-alimentação por dia?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [beneficios.md#Vale-alimentação]
+  fatos: [R$ 32|32 reais, quinto dia útil]
+- id: c02
+  pergunta: Qual é o horário de funcionamento das lojas?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ponto.md#Horário das lojas]
+  fatos: [7h, 21h]
+- id: c03
+  pergunta: Esqueci de bater o ponto, o que eu faço?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ponto.md#Esquecimento do ponto]
+  fatos: [gerente da loja, mesmo dia]
+- id: c04
+  pergunta: A empresa paga auxílio-creche?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [beneficios.md#Auxílio-creche]
+  fatos: [R$ 250|250 reais, 5 anos|cinco anos]
+- id: c05
+  pergunta: Com quanto tempo de antecedência eu peço férias?
+  perfil: colaborador
+  tipo: fora
+- id: c06
+  pergunta: Quantas botinas de segurança eu recebo por ano?
+  perfil: colaborador
+  tipo: fora

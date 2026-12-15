@@ -1,0 +1,39 @@
+{
+ "config": {
+  "prompt": "responder-empresa v1",
+  "embeddings": "simulado",
+  "reranker": false,
+  "limiar": 0.2
+ },
+ "recuperacao": {
+  "acerto@1": 15,
+  "acerto@4": 18,
+  "mrr": 0.817
+ },
+ "decisao": {
+  "respondiveis_respondidas": 18,
+  "recusas_certas": 8,
+  "erradas": [
+   "q07",
+   "q17"
+  ]
+ },
+ "qualidade": {
+  "completas": 17,
+  "sem_fundamento": []
+ },
+ "latencia_ms": {
+  "p50": 0.7,
+  "p95": 1.4,
+  "recuperar_p50": 0.6
+ },
+ "tokens": {
+  "chamadas": 28,
+  "entrada_media": 456.9,
+  "saida_media": 23.6
+ },
+ "totais": {
+  "respondiveis": 20,
+  "outras": 8
+ }
+}

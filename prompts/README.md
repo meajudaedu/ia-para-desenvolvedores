@@ -31,3 +31,5 @@ Regras:
 | `juiz-fundamentacao` | 1 | modelo como juiz da fundamentação (laboratório 22) |
 | `revisar-branch` | 1 | revisão de branch com diff numerado (Projeto 1) |
 | `condensar-pergunta` | 1 | pergunta de seguimento reescrita para a busca (Projeto 3) |
+| `sugerir-resposta` | 1 | rascunho de resposta ao cliente, com fontes (Projeto 4) |
+| `responder-empresa` | 1, 2 | RAG com fontes para cada empresa da plataforma (Projeto 6) |

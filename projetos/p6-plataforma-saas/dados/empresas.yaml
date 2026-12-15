@@ -1,0 +1,41 @@
+# Empresas clientes da plataforma (dados fictícios).
+# rotas e dados_podem_sair seguem o formato do capítulo 21; plano,
+# contatos e base são do Projeto 6. A Aurora é a dona da
+# plataforma e usa o manual do capítulo 14.
+aurora:
+  nome: Distribuidora Aurora
+  dados_podem_sair: true
+  cache_horas: 0
+  rotas:
+    - {nome: anthropic, formato: anthropic,
+       modelos: {resposta: claude-sonnet-5-5}}
+  base: manual-aurora
+  plano: {mensal_brl: "0", orcamento_usd: "40", por_minuto: 60}
+  contatos:
+    emails: [rh@aurora.com.br]
+    dominios: [aurora.com.br, portal.aurora.com.br]
+boreal:
+  nome: Distribuidora Boreal
+  # Contrato da Boreal: as perguntas não saem da rede dela.
+  dados_podem_sair: false
+  cache_horas: 0
+  rotas:
+    - {nome: ollama-local, formato: ollama,
+       modelos: {resposta: modelo-local-8b}}
+  base: boreal
+  plano: {mensal_brl: "6500", orcamento_usd: "0", por_minuto: 30}
+  contatos:
+    emails: [pessoas@boreal.com.br]
+    dominios: [boreal.com.br]
+cerrado:
+  nome: Atacadista Cerrado
+  dados_podem_sair: true
+  cache_horas: 0
+  rotas:
+    - {nome: anthropic, formato: anthropic,
+       modelos: {resposta: claude-sonnet-5-5}}
+  base: cerrado
+  plano: {mensal_brl: "1200", orcamento_usd: "1.50", por_minuto: 10}
+  contatos:
+    emails: [rh@atacadistacerrado.com.br]
+    dominios: [atacadistacerrado.com.br]

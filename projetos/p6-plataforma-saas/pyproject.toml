@@ -1,0 +1,44 @@
+[project]
+name = "p6-plataforma-saas"
+version = "0.1.0"
+description = "Projeto 6: plataforma SaaS multiempresa com IA, do isolamento à implantação com reversão"
+requires-python = ">=3.14"
+dependencies = [
+    "aurora-ia",
+    "cap07-prompt-engineering",
+    "cap08-context-engineering",
+    "cap13-embeddings",
+    "cap14-rag",
+    "cap21-arquitetura",
+    "cap22-avaliacao",
+    "cap23-seguranca",
+    "cap24-custos",
+    "fastapi>=0.168",
+    "httpx>=0.28",
+    "pyyaml>=6.0.3",
+    "uvicorn>=0.57",
+]
+
+[tool.uv.sources]
+aurora-ia = { path = "../../comum/python", editable = true }
+cap07-prompt-engineering = { path = "../../capitulos/cap07-prompt-engineering", editable = true }
+cap08-context-engineering = { path = "../../capitulos/cap08-context-engineering", editable = true }
+cap13-embeddings = { path = "../../capitulos/cap13-embeddings", editable = true }
+cap14-rag = { path = "../../capitulos/cap14-rag", editable = true }
+cap21-arquitetura = { path = "../../capitulos/cap21-arquitetura", editable = true }
+cap22-avaliacao = { path = "../../capitulos/cap22-avaliacao", editable = true }
+cap23-seguranca = { path = "../../capitulos/cap23-seguranca", editable = true }
+cap24-custos = { path = "../../capitulos/cap24-custos", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/p6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

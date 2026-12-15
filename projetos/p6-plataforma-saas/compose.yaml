@@ -1,0 +1,45 @@
+# Produção da plataforma: um serviço, um volume para o consumo.
+# A versão da imagem vem de VERSAO, que o implantar.sh define.
+name: aurora-plataforma
+
+services:
+  plataforma:
+    image: aurora-plataforma:${VERSAO:?defina VERSAO}
+    environment:
+      P6_CHAVES: /run/secrets/chaves
+      ADMIN_CHAVE_FILE: /run/secrets/admin_chave
+    secrets: [chaves, admin_chave]
+    volumes:
+      - consumo:/dados
+    ports:
+      - "127.0.0.1:${PORTA:-8026}:8026"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c",
+        "import urllib.request as u;
+        u.urlopen('http://127.0.0.1:8026/saude', timeout=2)"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 30s
+      start_interval: 2s
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+secrets:
+  # O arquivo de chaves só tem hashes; o segredo é a chave de
+  # administrador. Os dois ficam fora da imagem e do Git.
+  chaves:
+    file: ./segredos/chaves.json
+  admin_chave:
+    file: ./segredos/admin_chave.txt
+
+volumes:
+  consumo:

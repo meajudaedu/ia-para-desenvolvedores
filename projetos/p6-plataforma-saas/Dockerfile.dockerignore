@@ -1,0 +1,25 @@
+# Vale para o build com -f projetos/p6-plataforma-saas/Dockerfile.
+# Começa negando tudo e libera só o que a imagem usa.
+*
+!comum/python
+!capitulos/cap07-prompt-engineering
+!capitulos/cap08-context-engineering
+!capitulos/cap10-respostas-estruturadas
+!capitulos/cap13-embeddings
+!capitulos/cap14-rag
+!capitulos/cap21-arquitetura
+!capitulos/cap22-avaliacao
+!capitulos/cap23-seguranca
+!capitulos/cap24-custos
+!aurora
+!prompts
+!projetos/p6-plataforma-saas
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/tests
+**/trabalho
+**/segredos
+**/estado
+**/.env
+**/backups
