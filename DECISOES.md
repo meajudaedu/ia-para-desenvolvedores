@@ -436,3 +436,30 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Ensaio do Projeto 6 com Docker | executado e validado (containers reais) |
 | Os três projetos com um modelo real | não feito (sem chave de API) |
 | Fluxo de CI com os projetos 4 a 6 | revisado sem execução no GitHub |
+
+## Parte IX (capítulo 26) — 15/12/2026
+
+- **Ambiente:** o mesmo das partes anteriores (Python 3.14, CPU, sem chave de API). O laboratório
+  26 não chama modelo nenhum: o produto é uma proposta escrita, e o código só confere a proposta e
+  calcula o custo.
+- **Exemplo fictício:** o Escritório Contábil Ipê, a Renata (sócia) e o Fábio (assistente) são
+  fictícios, assim como a entrevista, os volumes (110 documentos por dia, 40% de NF-e) e a
+  proposta. O Lucas e a Helena são os personagens da Aurora.
+- **Custo:** `cap26.custo` reaproveita a tabela de preços do capítulo 24 (`precos.toml`, consultada
+  em 15/12/2026) e a função `estimar_mensal`, com 10% de folga para reenvio. Os tokens por
+  documento (1.050 de entrada e 85 de saída) são a média do Projeto 2 com o provedor simulado, e o
+  `volumes.toml` diz isso. O conferidor reprova a proposta com preços de mais de 90 dias.
+- **Conferidor:** `cap26.conferir` olha só a forma (seções, colunas das tabelas, entrega e critério
+  por etapa, data dos preços, promessas absolutas). Não julga se o diagnóstico está certo, e o
+  capítulo diz isso.
+- **Dados de mercado:** consultados em 15/12/2026 nas fontes citadas no capítulo (Fórum Econômico
+  Mundial, Future of Jobs Report 2025; Stack Overflow Developer Survey 2025, seção de IA; LinkedIn
+  Empregos em Alta 2026 Brasil, pela Forbes Brasil de 8/1/2026, porque a página do LinkedIn não
+  foi encontrada). Não há tabela de salários: não encontrei fonte oficial com método publicado.
+- **Tamanho:** o capítulo tem cerca de 25 páginas de corpo no PDF, contra 9 no plano.
+
+| Item | Situação |
+| --- | --- |
+| Laboratório 26 (8 testes), custo, conferência das propostas e do plano | executado e validado |
+| Proposta com custo medido num piloto real | não feito (sem chave de API e sem cliente real) |
+| Fluxo de CI com o capítulo 26 | revisado sem execução no GitHub |

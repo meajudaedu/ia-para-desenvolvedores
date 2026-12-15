@@ -1,0 +1,21 @@
+# Volumes do Escritório Contábil Ipê (fictício), tirados da
+# entrevista de diagnóstico (entrevista.md). Só entram aqui os
+# documentos que vão para o modelo: as NF-e chegam em XML e são
+# importadas sem IA.
+[cliente]
+nome = "Escritório Contábil Ipê"
+
+[volume]
+chamadas_dia = 66          # 110 documentos por dia, 40% em XML
+dias_uteis = 22
+reprocessamento = "0.10"   # folga para reenvio e releitura
+
+# Média medida no Projeto 2 (uv run python -m p2.custo).
+[tokens]
+entrada = 1050
+saida = 85
+origem = "média do Projeto 2"
+
+[modelos]
+candidatos = ["claude-sonnet-5-5", "gpt-6.2-sol",
+              "claude-haiku-5-5", "gpt-6-luna"]

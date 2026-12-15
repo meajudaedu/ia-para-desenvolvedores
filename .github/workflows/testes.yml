@@ -35,6 +35,7 @@ jobs:
           - capitulos/cap23-seguranca
           - capitulos/cap24-custos
           - capitulos/cap25-implantacao
+          - capitulos/cap26-carreira
           - projetos/p1-assistente-dev
           - projetos/p2-extrator-documentos
           - projetos/p3-chatbot-documentacao

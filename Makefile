@@ -1,5 +1,5 @@
 # Atalhos do repositório. Os laboratórios ganham alvos próprios conforme os capítulos são escritos.
-.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12 lab-13 lab-14 lab-15 lab-16 lab-17 lab-18 lab-19 lab-20 lab-21 lab-22 lab-23 lab-24 lab-25 proj-1 proj-2 proj-3 proj-4 proj-5 proj-6
+.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12 lab-13 lab-14 lab-15 lab-16 lab-17 lab-18 lab-19 lab-20 lab-21 lab-22 lab-23 lab-24 lab-25 lab-26 proj-1 proj-2 proj-3 proj-4 proj-5 proj-6
 
 test:
 	cd comum/python && uv run pytest -q
@@ -73,6 +73,12 @@ lab-24:
 lab-25:
 	cd capitulos/cap25-implantacao && ./criar-segredos.sh && \
 	uv run pytest -q
+
+# Capítulo 26: confere a proposta de exemplo e o custo dela.
+lab-26:
+	cd capitulos/cap26-carreira && uv run pytest -q && \
+	uv run python -m cap26.custo exemplo/ipe/volumes.toml && \
+	uv run python -m cap26.conferir exemplo/ipe/proposta.md
 
 # Projetos da Parte VIII: testes, avaliação e custo de cada um.
 proj-1:
