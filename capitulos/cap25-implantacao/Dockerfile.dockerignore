@@ -1,0 +1,11 @@
+# Vale para o build com -f cap25-implantacao/Dockerfile.
+# Começa negando tudo e libera só o que a imagem usa.
+*
+!cap24-custos/pyproject.toml
+!cap24-custos/src
+!cap24-custos/dados
+!cap25-implantacao/pyproject.toml
+!cap25-implantacao/uv.lock
+!cap25-implantacao/src
+**/__pycache__
+**/.venv

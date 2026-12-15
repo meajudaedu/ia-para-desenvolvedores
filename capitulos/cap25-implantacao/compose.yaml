@@ -1,0 +1,64 @@
+# Produção do painel de custos: banco + painel.
+# A versão da imagem vem de VERSAO, que o implantar.sh define.
+name: aurora-producao
+
+services:
+  banco:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: aurora
+      POSTGRES_DB: aurora
+      POSTGRES_PASSWORD_FILE: /run/secrets/banco_senha
+    secrets: [banco_senha]
+    volumes:
+      - dados:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "aurora", "-d", "aurora"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+    # Sem "ports": só o painel enxerga o banco, na rede interna.
+
+  painel:
+    image: aurora-painel:${VERSAO:?defina VERSAO}
+    environment:
+      BANCO_HOST: banco
+      BANCO_USUARIO: aurora
+      BANCO_NOME: aurora
+      BANCO_SENHA_FILE: /run/secrets/banco_senha
+      PAINEL_CHAVE_FILE: /run/secrets/painel_chave
+    secrets: [banco_senha, painel_chave]
+    depends_on:
+      banco:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${PORTA:-8024}:8024"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c",
+        "import urllib.request as u;
+        u.urlopen('http://127.0.0.1:8024/saude', timeout=2)"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 20s
+      start_interval: 2s
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+secrets:
+  banco_senha:
+    file: ./segredos/banco_senha.txt
+  painel_chave:
+    file: ./segredos/painel_chave.txt
+
+volumes:
+  dados:

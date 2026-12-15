@@ -298,3 +298,35 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 22 com modelo real e juiz real | revisado sem execução (sem chave de API) |
 | Lab 23 (22 testes), ataques, matriz, detector, contêiner | executado e validado (roteiros escritos à mão) |
 | Lab 23 contra um modelo real | não feito; o roteiro é o pior caso de propósito |
+
+## Parte VII, segunda sessão (capítulos 24 e 25) — 15/12/2026
+
+- **Ambiente:** Python 3.14, CPU, sem GPU e sem chave de API. Docker Engine 29.10.1 e Docker
+  Compose 5.8.1; PostgreSQL com pgvector (`pgvector/pgvector:pg18`) do `compose.yaml` da raiz.
+- **Fontes consultadas em 15/12/2026:** páginas de preços da OpenAI e da Anthropic (cache, lote,
+  busca na web, embeddings); notas de versão do Docker Engine (29.10.2, de 10/12/2026); página de
+  versões do Docker Compose (5.8.0, de 17/11/2026; a 5.0 delegou o build ao Bake); documentação
+  de segredos do Compose. Os preços do cap. 24 são os desta data e vencem em 90 dias no painel.
+- **Cap. 24, Lab 24:** registro de consumo em PostgreSQL com custo gravado no momento da chamada
+  e a data da tabela de preços. O consumo de novembro de 2026 é simulado (semente 24, 25.851
+  chamadas), com um laço de 12 mil chamadas do Cerrado em 21/11. Os números do negócio
+  (`dados/negocio.toml`) são fictícios. A conta de roteamento supõe os mesmos tokens em outro
+  modelo e não mede qualidade. A pasta dos dados pode ser trocada por `CAP24_DADOS`, que a
+  imagem do cap. 25 usa.
+- **Cap. 25, Lab 25:** a imagem instala o `uv` pelo `pip`, com versão travada, porque o
+  registro de onde vem a imagem oficial do `uv` estava bloqueado na rede dos testes. Em rede com
+  certificado próprio, o certificado entra como segredo de build (`BUILD_OPCOES`). A
+  implantação, a reversão automática, o backup e a restauração rodaram em containers reais, e os
+  números do texto vêm dessas execuções.
+- **CI:** o fluxo `.github/workflows/testes.yml` ganhou os labs 24 e 25 e um job com PostgreSQL
+  para o painel. Foi conferido como YAML válido e os comandos rodaram localmente, mas o fluxo
+  não rodou no GitHub (nada foi enviado ao repositório remoto).
+- **Diagramas:** fontes das figuras 24.1 e 25.1 em `diagramas/`.
+- **Tamanho:** cap. 24 com 26 páginas e cap. 25 com 26 páginas no PDF, contra 10 e 11 no plano.
+
+| Item | Situação |
+| --- | --- |
+| Lab 24 (15 testes), simulação, relatórios, API do painel | executado e validado (consumo simulado) |
+| Lab 24 com consumo real de provedores | não feito (sem chave de API) |
+| Lab 25 (12 testes), imagem, Compose, implantação, reversão, backup | executado e validado |
+| Fluxo de CI com os labs 24 e 25 | revisado sem execução no GitHub |

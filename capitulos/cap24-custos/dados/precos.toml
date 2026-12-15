@@ -1,0 +1,70 @@
+# Preços em dólares por milhão de tokens (MTok), tarifa padrão,
+# copiados das páginas oficiais na data abaixo. Confira antes de
+# usar: os valores mudam a cada poucos meses.
+#
+# entrada        tokens de entrada fora do cache
+# cache_gravado  tokens gravados no cache (Anthropic: 5 minutos)
+# cache_lido     tokens lidos do cache
+# saida          tokens de saída (inclui os de raciocínio)
+# lote           fator da API de lotes (0.5 = metade do preço)
+consultado_em = 2026-12-15
+
+[fontes]
+openai = "developers.openai.com/api/docs/pricing"
+anthropic = "platform.claude.com/docs/en/about-claude/pricing"
+
+[modelos."gpt-6.2-sol"]
+provedor = "openai"
+entrada = "2.00"
+cache_gravado = "2.00"   # a OpenAI não cobra a gravação à parte
+cache_lido = "0.10"
+saida = "10.00"
+lote = "0.5"
+
+[modelos."gpt-6-luna"]
+provedor = "openai"
+entrada = "0.10"
+cache_gravado = "0.10"
+cache_lido = "0.01"
+saida = "0.50"
+lote = "0.5"
+
+[modelos."claude-sonnet-5-5"]
+provedor = "anthropic"
+entrada = "2.00"
+cache_gravado = "2.50"
+cache_lido = "0.10"
+saida = "10.00"
+lote = "0.5"
+
+# Haiku 5.5 até 100 mil tokens de prompt; acima disso, US$ 0,50 /
+# 2,50. O laboratório não manda prompts tão longos para ele.
+[modelos."claude-haiku-5-5"]
+provedor = "anthropic"
+entrada = "0.10"
+cache_gravado = "0.125"
+cache_lido = "0.01"
+saida = "0.50"
+lote = "0.5"
+
+[modelos."text-embedding-3-small"]
+provedor = "openai"
+entrada = "0.02"
+cache_gravado = "0.02"
+cache_lido = "0.02"
+saida = "0"
+lote = "0.5"
+
+# Modelo local da Boreal: o token não custa nada; o servidor com
+# GPU entra como custo fixo em negocio.toml.
+[modelos."modelo-local-8b"]
+provedor = "local"
+entrada = "0"
+cache_gravado = "0"
+cache_lido = "0"
+saida = "0"
+lote = "1"
+
+# Busca na web cobrada por chamada (US$ 10 por mil nas duas).
+[ferramentas]
+busca_web = "0.010"

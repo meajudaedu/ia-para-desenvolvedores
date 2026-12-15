@@ -1,0 +1,8 @@
+%% Figura 25.1 — Uma implantação que volta sozinha quando falha
+flowchart LR
+  C[Commit] --> I[CI: testes<br/>e imagem]
+  I --> V[Imagem com<br/>versão]
+  V --> U[Sobe a<br/>versão nova]
+  U --> H{{Health check<br/>passou?}}
+  H -->|sim| N[Fica no ar]
+  H -->|não| A[Volta para<br/>a anterior]

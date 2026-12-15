@@ -1,0 +1,29 @@
+# Números do negócio da Aurora para o laboratório. São FICTÍCIOS:
+# troque pelos seus. Nada aqui veio de página de fornecedor.
+
+# Cotação usada só para converter o custo em dólar para reais nos
+# exemplos. Não é a cotação do dia: use a do seu contrato de câmbio.
+cotacao_usd_brl = "5.50"
+
+# Custos fixos mensais, em reais.
+[fixos.compartilhados]
+servidor_api = "900"        # duas instâncias da API
+postgresql = "600"          # banco gerenciado com backup
+observabilidade = "400"     # rastros e logs (capítulo 22)
+
+[fixos.dedicados]
+boreal = "4200"             # servidor com GPU do modelo local
+
+# Mensalidade cobrada de cada empresa, em reais. A Aurora não paga
+# a si mesma: o valor dela é o benefício estimado abaixo.
+[mensalidade]
+boreal = "6500"
+cerrado = "1200"
+
+# Benefício estimado na Aurora: minutos poupados por unidade de
+# trabalho e custo da hora de quem fazia o trabalho à mão.
+[beneficio.aurora]
+custo_hora = "48"
+extrator = "3.0"            # minutos por pedido lido do e-mail
+atendimento = "6.0"         # minutos por chamado resolvido
+portal = "1.5"              # minutos por pergunta respondida

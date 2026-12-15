@@ -1,0 +1,9 @@
+%% Figura 24.1 — Os controles ficam antes da chamada, o registro depois
+flowchart LR
+  P[Pedido de<br/>uma empresa] --> T{{Limite<br/>de taxa}}
+  T --> O{{Orçamento<br/>do mês}}
+  O --> R[Roteador<br/>escolhe o modelo]
+  R --> M[Modelo]
+  M --> G[(Registro de<br/>consumo)]
+  G --> D[Painel]
+  G -.gasto do mês.-> O

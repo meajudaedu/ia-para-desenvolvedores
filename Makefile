@@ -1,5 +1,5 @@
 # Atalhos do repositório. Os laboratórios ganham alvos próprios conforme os capítulos são escritos.
-.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12 lab-13 lab-14 lab-15 lab-16 lab-17 lab-18 lab-19 lab-20 lab-21 lab-22 lab-23
+.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12 lab-13 lab-14 lab-15 lab-16 lab-17 lab-18 lab-19 lab-20 lab-21 lab-22 lab-23 lab-24 lab-25
 
 test:
 	cd comum/python && uv run pytest -q
@@ -63,3 +63,13 @@ lab-22:
 
 lab-23:
 	cd capitulos/cap23-seguranca && uv run pytest -q && uv run python -m cap23.atacar --detalhes
+
+# O painel lê DATABASE_URL do .env (rode "make up" antes).
+lab-24:
+	cd capitulos/cap24-custos && set -a && . ../../.env && set +a && \
+	uv run pytest -q && uv run python -m cap24.simular && \
+	uv run python -m cap24.relatorio
+
+lab-25:
+	cd capitulos/cap25-implantacao && ./criar-segredos.sh && \
+	uv run pytest -q
