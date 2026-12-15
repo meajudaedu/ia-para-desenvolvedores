@@ -1,0 +1,22 @@
+nome: demanda/D-45
+descricao: |
+  D-45 (equipe de agentes): pedidos para Brasília a partir de
+  R$ 2.000,00 passam a ter frete grátis. Goiânia continua com
+  frete grátis a partir de R$ 1.500,00.
+commits:
+  - autor: Equipe de agentes <agentes@aurora.example>
+    mensagem: |
+      D-45: frete grátis em Brasília
+
+      Demanda: D-45
+      Agente: desenvolvedor
+      Rodada: 1
+    arquivos: [src/frete/calculo.py, tests/test_d45.py]
+  - autor: Equipe de agentes <agentes@aurora.example>
+    mensagem: |
+      D-45: ajusta teste de Goiânia
+
+      Demanda: D-45
+      Agente: desenvolvedor
+      Rodada: 2
+    arquivos: [tests/test_calculo.py]

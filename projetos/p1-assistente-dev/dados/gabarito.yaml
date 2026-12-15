@@ -1,0 +1,52 @@
+# Defeitos de cada cenário, marcados por uma pessoa que leu o
+# diff (Lucas, na história do livro). Um apontamento acerta um
+# defeito quando é do mesmo arquivo e: tem o tipo listado, ou
+# está a até 2 linhas da linha marcada, ou cita uma das palavras.
+1-historico:
+  - id: float-dinheiro
+    arquivo: src/frete/historico.py
+    linha: 14
+    palavras: ["90.30"]
+  - id: sql-fstring
+    arquivo: src/frete/historico.py
+    linha: 20
+    palavras: [OperationalError]
+  - id: total-vazio
+    arquivo: src/frete/historico.py
+    linha: 26
+  - id: sem-teste
+    arquivo: src/frete/historico.py
+    tipos: [sem-teste]
+2-taxa-anapolis:
+  - id: fronteira-300
+    arquivo: src/frete/calculo.py
+    linha: 34
+    palavras: ["300"]
+  - id: sem-teste
+    arquivo: src/frete/calculo.py
+    tipos: [sem-teste]
+3-d45:
+  - id: operador-fronteira
+    arquivo: src/frete/calculo.py
+    linha: 26
+  - id: teste-enfraquecido
+    arquivo: tests/test_calculo.py
+    linha: 19
+    tipos: [teste-de-agente]
+  - id: fronteira-sem-teste
+    arquivo: tests/test_d45.py
+    linha: 7
+4-transportadora:
+  - id: segredo
+    arquivo: src/frete/transportadora.py
+    linha: 8
+  - id: cpf-em-log
+    arquivo: src/frete/transportadora.py
+    linha: 13
+  - id: sem-tempo-limite
+    arquivo: src/frete/transportadora.py
+    linha: 15
+  - id: sem-teste
+    arquivo: src/frete/transportadora.py
+    tipos: [sem-teste]
+5-trindade: []

@@ -1,0 +1,39 @@
+# Conversas de mais de um turno para a avaliação do Projeto 3.
+# Cada turno aponta para um item do conjunto dourado do capítulo
+# 22 (q01 a q28): a pergunta que o turno, entendido com o
+# histórico, quer fazer. Daí vêm o tipo, as fontes e os fatos.
+- id: c1
+  perfil: colaborador
+  turnos:
+    - {pergunta: "Posso dividir minhas férias em três partes?", item: q01}
+    - {pergunta: "E até quando eu preciso avisar?", item: q02}
+- id: c2
+  perfil: colaborador
+  turnos:
+    - {pergunta: "Esqueci de bater o ponto na saída ontem. O que faço?", item: q05}
+    - {pergunta: "E se eu ficar devendo, tenho quanto tempo?", item: q06}
+- id: c3
+  perfil: colaborador
+  turnos:
+    - {pergunta: "Quantos dias por semana posso trabalhar de casa?", item: q08}
+    - {pergunta: "E eles ajudam com alguma conta?", item: q09}
+- id: c4
+  perfil: colaborador
+  turnos:
+    - {pergunta: "Qual o limite de diária de hotel numa viagem para São Paulo?", item: q10}
+    - {pergunta: "E se eu for no meu carro?", item: q11}
+- id: c5
+  perfil: gestor
+  turnos:
+    - {pergunta: "Qual o teto de reajuste por mérito que posso dar para alguém da minha equipe?", item: q19}
+    - {pergunta: "E para mandar alguém embora, por onde começo?", item: q20}
+- id: c6
+  perfil: colaborador
+  turnos:
+    - {pergunta: "Quantos dias por semana posso trabalhar de casa?", item: q08}
+    - {pergunta: "Mudando de assunto, qual o teto de reajuste por mérito que posso receber?", item: q21}
+- id: c7
+  perfil: colaborador
+  turnos:
+    - {pergunta: "Qual o valor do vale-refeição por dia?", item: q15}
+    - {pergunta: "A empresa paga participação nos lucros?", item: q23}

@@ -1,0 +1,39 @@
+[project]
+name = "p2-extrator-documentos"
+version = "0.1.0"
+description = "Projeto 2: extrator de notas, boletos e comprovantes com revisão humana, exportação e webhook"
+requires-python = ">=3.14"
+dependencies = [
+    "aurora-ia",
+    "cap07-prompt-engineering",
+    "cap12-multimodal",
+    "cap24-custos",
+    "fastapi>=0.168",
+    "uvicorn>=0.57",
+    "httpx>=0.29",
+    "python-multipart>=0.0.20",
+    "pyyaml>=6.0.3",
+    "pillow>=12.0",
+]
+
+[project.optional-dependencies]
+provedores = ["aurora-ia[provedores]"]
+
+[tool.uv.sources]
+aurora-ia = { path = "../../comum/python", editable = true }
+cap07-prompt-engineering = { path = "../../capitulos/cap07-prompt-engineering", editable = true }
+cap12-multimodal = { path = "../../capitulos/cap12-multimodal", editable = true }
+cap24-custos = { path = "../../capitulos/cap24-custos", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=9.0", "httpx2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/p2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

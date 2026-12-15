@@ -29,3 +29,5 @@ Regras:
 | `responder-com-fontes` | 1, 2 | RAG com citação das fontes (laboratórios 14 e 22) |
 | `triar-chamado` | 1 | segunda opinião na triagem (laboratório 16) |
 | `juiz-fundamentacao` | 1 | modelo como juiz da fundamentação (laboratório 22) |
+| `revisar-branch` | 1 | revisão de branch com diff numerado (Projeto 1) |
+| `condensar-pergunta` | 1 | pergunta de seguimento reescrita para a busca (Projeto 3) |

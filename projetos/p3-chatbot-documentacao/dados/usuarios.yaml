@@ -1,0 +1,16 @@
+# Usuários de demonstração do Projeto 3. Os tokens são fictícios
+# e só valem para os testes e para rodar a API na sua máquina.
+# Em produção, o perfil vem do login da empresa (SSO).
+- token: tk-lucas-demo
+  login: lucas
+  nome: Lucas
+  perfil: colaborador
+- token: tk-helena-demo
+  login: helena
+  nome: Helena
+  perfil: gestor
+- token: tk-sonia-demo
+  login: sonia
+  nome: Sônia
+  perfil: gestor
+  papeis: [rh]

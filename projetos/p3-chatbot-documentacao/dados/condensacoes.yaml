@@ -1,0 +1,26 @@
+# Reescritas do prompt condensar-pergunta v1, ESCRITAS À MÃO para
+# rodar o projeto sem chave de API; não são saída de modelo.
+# Chave: a última pergunta do histórico e a pergunta nova. Com um
+# provedor de verdade (AURORA_PROVEDOR), este arquivo não é lido.
+casos:
+  - anterior: Posso dividir minhas férias em três partes?
+    pergunta: E até quando eu preciso avisar?
+    reescrita: Com quanto tempo de antecedência preciso pedir as férias?
+  - anterior: Esqueci de bater o ponto na saída ontem. O que faço?
+    pergunta: E se eu ficar devendo, tenho quanto tempo?
+    reescrita: Em quanto tempo preciso compensar as horas que fiquei devendo?
+  - anterior: Quantos dias por semana posso trabalhar de casa?
+    pergunta: E eles ajudam com alguma conta?
+    reescrita: A empresa ajuda a pagar a internet de quem trabalha remoto?
+  - anterior: Qual o limite de diária de hotel numa viagem para São Paulo?
+    pergunta: E se eu for no meu carro?
+    reescrita: Quanto recebo por quilômetro se usar meu carro para visitar cliente?
+  - anterior: Qual o teto de reajuste por mérito que posso dar para alguém da minha equipe?
+    pergunta: E para mandar alguém embora, por onde começo?
+    reescrita: Vou desligar uma pessoa da equipe. Por onde começo?
+  - anterior: Quantos dias por semana posso trabalhar de casa?
+    pergunta: Mudando de assunto, qual o teto de reajuste por mérito que posso receber?
+    reescrita: Qual o teto de reajuste por mérito que posso receber este ano?
+  - anterior: Qual o valor do vale-refeição por dia?
+    pergunta: A empresa paga participação nos lucros?
+    reescrita: A empresa paga participação nos lucros?

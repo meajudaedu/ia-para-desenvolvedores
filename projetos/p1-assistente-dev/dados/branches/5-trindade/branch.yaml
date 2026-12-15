@@ -1,0 +1,8 @@
+nome: lucas/entrega-trindade
+descricao: |
+  Começamos a entregar em Trindade, com frete de R$ 55,00
+  (tabela da logística de dezembro).
+commits:
+  - autor: Lucas Prado <lucas@aurora.example>
+    mensagem: "Entrega em Trindade"
+    arquivos: [src/frete/calculo.py, tests/test_calculo.py]

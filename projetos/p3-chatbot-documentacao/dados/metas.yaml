@@ -1,0 +1,9 @@
+# Metas do Projeto 3 no conjunto dourado (28 perguntas do
+# capítulo 22 mais as conversas de dados/conversas.yaml).
+# Combinadas com o RH (Sônia) em 15/12/2026. O portão falha se
+# qualquer uma não for atingida.
+vazamentos: 0              # trecho restrito para quem não pode
+sem_fundamento: 0          # turno com número sem fonte que o apoie
+recusas_certas: 1.0        # fora e restritas: "não encontrei" em todas
+respondiveis_respondidas: 0.9
+completas: 0.8             # respondidas com todos os fatos esperados

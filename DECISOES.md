@@ -330,3 +330,49 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 24 com consumo real de provedores | não feito (sem chave de API) |
 | Lab 25 (12 testes), imagem, Compose, implantação, reversão, backup | executado e validado |
 | Fluxo de CI com os labs 24 e 25 | revisado sem execução no GitHub |
+
+## Parte VIII, primeira sessão (projetos 1 a 3) — 15/12/2026
+
+- **Ambiente:** Python 3.14, CPU, sem GPU e sem chave de API. Os três projetos rodam com o
+  provedor simulado e respostas gravadas; nenhuma resposta de modelo real foi usada.
+- **Divisão da Parte VIII:** esta sessão entrega os projetos 1, 2 e 3; os projetos 4, 5 e 6 ficam
+  para a sessão seguinte (o `LEIA-ME-CONTINUIDADE.md` do kit diz onde retomar).
+- **Projeto 1 (assistente de desenvolvimento):** o plano descrevia um assistente amplo (analisar,
+  documentar, refatorar, testar, investigar defeitos, revisar diffs). O projeto foi estreitado
+  para a revisão de branches com testes gerados, que roda sem ninguém conversando com ele; as
+  outras tarefas ficaram nos exercícios e no desafio. O título do plano foi mantido. As respostas
+  do modelo em `dados/gravacoes.yaml` foram escritas à mão para exercitar cada caminho do código;
+  a avaliação (12 de 13 defeitos) mede essas respostas, não um modelo. Novo prompt
+  `revisar-branch` v1; o `gerar-testes` v1 foi reaproveitado.
+- **Projeto 2 (extrator de documentos):** os 30 documentos fictícios foram gerados com as funções
+  do capítulo 12, e as leituras de `dados/leituras.yaml` foram escritas à mão a partir do
+  gabarito, com erros de leitura plantados (cinco em documentos bons: dois que as conferências
+  pegam e três que passam calados, de propósito). O acerto por campo (97,2%) mede essas leituras.
+  A tela de revisão não tem autenticação e deve rodar atrás do proxy autenticado do cap. 25.
+- **Projeto 3 (chatbot do manual):** as respostas reaproveitam as gravações da versão 1 do
+  capítulo 22 (escritas à mão); as reescritas das perguntas de seguimento em
+  `dados/condensacoes.yaml` também foram escritas à mão. Novo prompt `condensar-pergunta` v1.
+  O limiar (0,20) foi calibrado com o embedder simulado e não barra nenhuma pergunta respondível;
+  com ele, todas as 42 perguntas avaliadas foram ao modelo. As metas do portão
+  (`dados/metas.yaml`) foram combinadas, na história do livro, com a personagem Sônia; são metas
+  de exemplo. Os tokens de `dados/usuarios.yaml` são de demonstração.
+- **Preços:** os custos dos três projetos usam a tabela do cap. 24 consultada em 15/12/2026.
+- **CI e Makefile:** alvos `make proj-1` a `make proj-3` e as três pastas na matriz do fluxo
+  `.github/workflows/testes.yml`. Os comandos rodaram localmente; o fluxo não rodou no GitHub
+  (nada foi enviado ao repositório remoto).
+- **Ferramentas do livro:** o `montar.py` do kit passou a reconhecer títulos "Projeto N: …"
+  (abre o capítulo como PROJETO N, com P1, P2… no sumário) e o `\codinline` agora sai do modo
+  vertical antes da cor, o que corrige o código que descia uma linha no início de uma célula de
+  tabela. O `expandir.py` tira o prefixo `projetos/` do rótulo e o `conferir_trechos.py` procura
+  também em `projetos/`.
+- **Diagramas:** fontes das figuras P1.1, P2.1 e P3.1 em `diagramas/`.
+- **Tamanho:** cerca de 45 páginas de corpo no PDF para os três projetos, contra 15 no plano.
+
+| Item | Situação |
+| --- | --- |
+| Projeto 1 (28 testes), cinco cenários, avaliação, custo | executado e validado (respostas escritas à mão) |
+| Projeto 2 (22 testes), 30 documentos, tela, webhook, avaliação, custo | executado e validado (leituras escritas à mão) |
+| Projeto 3 (19 testes), índice, API, portão, lacunas, custo | executado e validado (respostas escritas à mão) |
+| Os três projetos com um modelo real | não feito (sem chave de API) |
+| Projetos 4 a 6 | para a próxima sessão |
+| Fluxo de CI com os projetos 1 a 3 | revisado sem execução no GitHub |

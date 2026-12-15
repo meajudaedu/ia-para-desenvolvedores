@@ -1,0 +1,7 @@
+flowchart LR
+  B[Branch] --> R[Regras<br/>bloqueiam]
+  B --> M[Modelo<br/>comenta]
+  B -- se nada<br/>bloqueou --> T[Testes<br/>sugeridos]
+  R --> S[Relatório]
+  M --> S
+  T --> S

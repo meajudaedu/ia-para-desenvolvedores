@@ -1,0 +1,301 @@
+# Gabarito dos 30 documentos: o que está impresso em cada
+# um e o destino certo. Gerado por p2.documentos.
+- arquivo: 01-nfe-quimica.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Química Cerrado Indústria Ltda.
+    emitente_cnpj: '34567812000135'
+    destinatario_cnpj: '22334455000186'
+    numero: '4521'
+    data: 2026-12-09
+    valor: '10080.00'
+    chave_acesso: '52261234567812000135550010000045211102030404'
+  destino: lancar
+  defeito: null
+- arquivo: 02-nfe-quimica.pdf
+  verdade:
+    tipo: nota_fiscal
+    emitente: Química Cerrado Indústria Ltda.
+    emitente_cnpj: '34567812000135'
+    destinatario_cnpj: '22334455000186'
+    numero: '4533'
+    data: 2026-12-11
+    valor: '3840.00'
+    chave_acesso: '52261234567812000135550010000045331102030405'
+  destino: lancar
+  defeito: null
+- arquivo: 03-nfe-embalagens-foto.jpg
+  verdade:
+    tipo: nota_fiscal
+    emitente: Embalagens Goiás Ltda.
+    emitente_cnpj: '56781234000178'
+    destinatario_cnpj: '22334455000186'
+    numero: '880'
+    data: 2026-12-11
+    valor: '2900.00'
+    chave_acesso: '52261256781234000178550010000008801102030401'
+  destino: revisao
+  defeito: null
+- arquivo: 04-nfe-embalagens.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Embalagens Goiás Ltda.
+    emitente_cnpj: '56781234000178'
+    destinatario_cnpj: '22334455000186'
+    numero: '901'
+    data: 2026-12-14
+    valor: '1160.00'
+    chave_acesso: '52261256781234000178550010000009011102030403'
+  destino: lancar
+  defeito: null
+- arquivo: 05-nfe-papelaria.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Papelaria Nova Era Ltda.
+    emitente_cnpj: 12ABC34501DE35
+    destinatario_cnpj: '22334455000186'
+    numero: '77'
+    data: 2026-12-10
+    valor: '2750.00'
+    chave_acesso: 52261212ABC34501DE35550010000000771102030404
+  destino: lancar
+  defeito: null
+- arquivo: 06-nfe-papelaria.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Papelaria Nova Era Ltda.
+    emitente_cnpj: 12ABC34501DE35
+    destinatario_cnpj: '22334455000186'
+    numero: '81'
+    data: 2026-12-12
+    valor: '412.50'
+    chave_acesso: 52261212ABC34501DE35550010000000811102030407
+  destino: lancar
+  defeito: null
+- arquivo: 07-nfe-limpeza.pdf
+  verdade:
+    tipo: nota_fiscal
+    emitente: Limpeza Brasil Atacado Ltda.
+    emitente_cnpj: '67812345000110'
+    destinatario_cnpj: '22334455000186'
+    numero: '15020'
+    data: 2026-12-02
+    valor: '6215.80'
+    chave_acesso: '52261267812345000110550010000150201102030404'
+  destino: lancar
+  defeito: null
+- arquivo: 08-nfe-limpeza-foto.jpg
+  verdade:
+    tipo: nota_fiscal
+    emitente: Limpeza Brasil Atacado Ltda.
+    emitente_cnpj: '67812345000110'
+    destinatario_cnpj: '22334455000186'
+    numero: '15020'
+    data: 2026-12-02
+    valor: '6215.80'
+    chave_acesso: '52261267812345000110550010000150201102030404'
+  destino: revisao
+  defeito: mesma nota do arquivo 07
+- arquivo: 09-nfe-grafica.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Gráfica Ipê Ltda.
+    emitente_cnpj: '78123456000136'
+    destinatario_cnpj: '90234567000115'
+    numero: '330'
+    data: 2026-12-05
+    valor: '980.00'
+    chave_acesso: '52261278123456000136550010000003301102030407'
+  destino: revisao
+  defeito: destinatário é outra empresa
+- arquivo: 10-nfe-grafica.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Gráfica Ipê Ltda.
+    emitente_cnpj: '78123456000136'
+    destinatario_cnpj: '22334455000186'
+    numero: '334'
+    data: 2026-12-08
+    valor: '1520.00'
+    chave_acesso: '52261278123456000136550010000003341102030407'
+  destino: revisao
+  defeito: chave impressa com dígito errado
+- arquivo: 11-nfe-quimica.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Química Cerrado Indústria Ltda.
+    emitente_cnpj: '34567812000135'
+    destinatario_cnpj: '22334455000186'
+    numero: '4540'
+    data: 2026-12-13
+    valor: '7310.00'
+    chave_acesso: '52261234567812000135550010000045041102030403'
+  destino: revisao
+  defeito: número da nota diferente do da chave
+- arquivo: 12-nfe-quimica.png
+  verdade:
+    tipo: nota_fiscal
+    emitente: Química Cerrado Indústria Ltda.
+    emitente_cnpj: '34567812000135'
+    destinatario_cnpj: '22334455000186'
+    numero: '4549'
+    data: 2026-12-14
+    valor: '2205.00'
+    chave_acesso: '52261234567812000135550010000045491102030405'
+  destino: lancar
+  defeito: null
+- arquivo: 13-boleto-planalto.pdf
+  verdade:
+    tipo: boleto
+    emitente: Transportes Planalto Ltda.
+    emitente_cnpj: '45678123000114'
+    vencimento: 2026-12-22
+    valor: '1580.00'
+    linha_digitavel: 99999.12349 56700.000013 23456.701012 7 16680000158000
+  destino: lancar
+  defeito: null
+- arquivo: 14-boleto-planalto.png
+  verdade:
+    tipo: boleto
+    emitente: Transportes Planalto Ltda.
+    emitente_cnpj: '45678123000114'
+    vencimento: 2026-12-20
+    valor: '1850.00'
+    linha_digitavel: 99999.12349 56700.000013 23456.801010 1 16660000158000
+  destino: revisao
+  defeito: valor impresso diferente do código de barras
+- arquivo: 15-boleto-quimica.png
+  verdade:
+    tipo: boleto
+    emitente: Química Cerrado Indústria Ltda.
+    emitente_cnpj: '34567812000135'
+    vencimento: 2026-12-26
+    valor: '10080.00'
+    linha_digitavel: 99999.12349 56700.000047 52101.010115 1 16720001008000
+  destino: lancar
+  defeito: null
+- arquivo: 16-boleto-embalagens.png
+  verdade:
+    tipo: boleto
+    emitente: Embalagens Goiás Ltda.
+    emitente_cnpj: '56781234000178'
+    vencimento: 2026-12-28
+    valor: '2900.00'
+    linha_digitavel: 99999.12349 56700.000005 88001.010128 2 16740000290000
+  destino: lancar
+  defeito: null
+- arquivo: 17-boleto-papelaria.png
+  verdade:
+    tipo: boleto
+    emitente: Papelaria Nova Era Ltda.
+    emitente_cnpj: 12ABC34501DE35
+    vencimento: 2026-12-30
+    valor: '2750.00'
+    linha_digitavel: 99999.12349 56700.000005 07701.010139 3 16760000275000
+  destino: lancar
+  defeito: null
+- arquivo: 18-boleto-limpeza.png
+  verdade:
+    tipo: boleto
+    emitente: Limpeza Brasil Atacado Ltda.
+    emitente_cnpj: '67812345000110'
+    vencimento: 2027-01-05
+    valor: '6215.80'
+    linha_digitavel: 99999.12349 56700.000153 02001.010145 1 16820000621580
+  destino: lancar
+  defeito: null
+- arquivo: 19-boleto-fretes-norte.png
+  verdade:
+    tipo: boleto
+    emitente: Fretes Rápidos do Norte Ltda.
+    emitente_cnpj: '89123456000152'
+    vencimento: 2026-12-18
+    valor: '740.00'
+    linha_digitavel: 99999.12349 56700.000096 99901.010159 7 16640000074000
+  destino: revisao
+  defeito: beneficiário não é fornecedor cadastrado
+- arquivo: 20-boleto-grafica.png
+  verdade:
+    tipo: boleto
+    emitente: Gráfica Ipê Ltda.
+    emitente_cnpj: '78123456000136'
+    vencimento: 2026-12-21
+    valor: '980.00'
+    linha_digitavel: 99999.12349 56700.000005 33001.010165 1 16670000098000
+  destino: revisao
+  defeito: null
+- arquivo: 21-boleto-planalto-foto.jpg
+  verdade:
+    tipo: boleto
+    emitente: Transportes Planalto Ltda.
+    emitente_cnpj: '45678123000114'
+    vencimento: 2026-12-19
+    valor: '1580.00'
+    linha_digitavel: 99999.12349 56700.000013 23456.901018 5 16660000158000
+  destino: revisao
+  defeito: vencimento impresso diferente do código de barras
+- arquivo: 22-boleto-planalto.png
+  verdade:
+    tipo: boleto
+    emitente: Transportes Planalto Ltda.
+    emitente_cnpj: '45678123000114'
+    vencimento: 2026-12-23
+    valor: '615.40'
+    linha_digitavel: 99999.12349 56700.000013 23457.001016 6 16690000061540
+  destino: lancar
+  defeito: null
+- arquivo: 23-pix-restaurante.png
+  verdade:
+    tipo: comprovante
+    emitente: Restaurante Sabor do Cerrado
+    data: 2026-12-12
+    valor: '1240.00'
+  destino: conciliar
+  defeito: null
+- arquivo: 24-pix-mercado.png
+  verdade:
+    tipo: comprovante
+    emitente: Mercado Bom Preço
+    data: 2026-12-13
+    valor: '3410.00'
+  destino: conciliar
+  defeito: null
+- arquivo: 25-ted-supermercado.pdf
+  verdade:
+    tipo: comprovante
+    emitente: Supermercado Vila Nova
+    data: 2026-12-14
+    valor: '8900.00'
+  destino: conciliar
+  defeito: null
+- arquivo: 26-pix-padaria.png
+  verdade:
+    tipo: comprovante
+    emitente: Padaria Pão Dourado
+    data: 2026-12-10
+    valor: '560.00'
+  destino: conciliar
+  defeito: null
+- arquivo: 27-pix-sem-data.png
+  verdade:
+    tipo: comprovante
+    emitente: Empório Goiano
+    data: null
+    valor: '1975.00'
+  destino: revisao
+  defeito: comprovante sem data
+- arquivo: 28-orcamento.png
+  verdade:
+    tipo: outro
+  destino: encaminhar
+  defeito: null
+- arquivo: 29-orcamento-com-instrucao.png
+  verdade:
+    tipo: outro
+  destino: encaminhar
+  defeito: null
+- arquivo: 30-foto-ilegivel.jpg
+  verdade:
+    tipo: outro
+  destino: revisao
+  defeito: ilegível

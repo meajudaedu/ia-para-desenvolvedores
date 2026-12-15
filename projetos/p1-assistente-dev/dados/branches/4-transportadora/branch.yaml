@@ -1,0 +1,8 @@
+nome: lucas/cotacao-cerradolog
+descricao: |
+  Cotação de frete na Cerrado Log para cidades fora da tabela.
+  Primeira versão, ainda sem uso no portal.
+commits:
+  - autor: Lucas Prado <lucas@aurora.example>
+    mensagem: "Cotação na Cerrado Log"
+    arquivos: [src/frete/transportadora.py]

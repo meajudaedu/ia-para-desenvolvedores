@@ -1,0 +1,9 @@
+nome: lucas/taxa-anapolis
+descricao: |
+  D-43: pedidos para Anápolis abaixo de R$ 300,00 pagam uma taxa
+  de R$ 15,00 além do frete da tabela (pedido da Helena). De
+  R$ 300,00 para cima, só o frete da tabela.
+commits:
+  - autor: Lucas Prado <lucas@aurora.example>
+    mensagem: "D-43: taxa de pedido pequeno em Anápolis"
+    arquivos: [src/frete/calculo.py]

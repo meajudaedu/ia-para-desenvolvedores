@@ -1,0 +1,5 @@
+flowchart LR
+  L[Arquivo<br/>lido pelo<br/>modelo] --> C{Confere?}
+  C -- não --> P[Revisão<br/>humana]
+  C -- sim --> W[Webhook<br/>ERP]
+  P --> W

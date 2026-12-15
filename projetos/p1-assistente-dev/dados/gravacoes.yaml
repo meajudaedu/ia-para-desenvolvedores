@@ -1,0 +1,157 @@
+origem: Respostas escritas à mão para exercitar o projeto sem chave
+  de API; não são saída de modelo. Para gravar respostas reais, rode
+  com --gravar.
+respostas:
+  15c67647e6966218: |-
+    {
+      "achados": [
+        {
+          "linha": 8,
+          "severidade": "alta",
+          "problema": "A chave da API da Cerrado Log está no código.",
+          "sugestao": "Leia de variável de ambiente ou do cofre."
+        },
+        {
+          "linha": 13,
+          "severidade": "media",
+          "problema": "O CPF do cliente vai para o log em texto claro.",
+          "sugestao": "Registre só o número do pedido ou um identificador mascarado."
+        },
+        {
+          "linha": 15,
+          "severidade": "baixa",
+          "problema": "A chamada HTTP não tem tempo limite.",
+          "sugestao": "Passe timeout=10 e trate httpx.TimeoutException."
+        }
+      ]
+    }
+  3a468bacd186f134: |-
+    ```python
+    from decimal import Decimal
+
+    from frete import calcular_frete
+
+
+    def test_anapolis_abaixo_de_300_paga_taxa():
+        assert calcular_frete("Anápolis", Decimal("299.99")) == Decimal(
+            "75.00")
+
+
+    def test_anapolis_a_partir_de_300_paga_so_a_tabela():
+        assert calcular_frete("Anápolis", Decimal("300.00")) == Decimal(
+            "60.00")
+
+
+    def test_outras_cidades_nao_pagam_taxa():
+        assert calcular_frete("Goiânia", Decimal("100.00")) == Decimal(
+            "45.00")
+    ```
+  5ac817df1e2dc506: |-
+    {
+      "achados": []
+    }
+  6266c2da15f20a63: |-
+    ```python
+    import sqlite3
+    from decimal import Decimal
+
+    from frete.historico import criar_tabela, registrar, total_da_cidade
+
+
+    def _conexao():
+        conexao = sqlite3.connect(":memory:")
+        criar_tabela(conexao)
+        return conexao
+
+
+    def test_total_soma_os_fretes_da_cidade():
+        c = _conexao()
+        registrar(c, 1, "Goiânia", Decimal("45.00"))
+        registrar(c, 2, "Goiânia", Decimal("60.00"))
+        registrar(c, 3, "Anápolis", Decimal("60.00"))
+        assert total_da_cidade(c, "Goiânia") == Decimal("105.00")
+
+
+    def test_total_em_reais_com_duas_casas():
+        c = _conexao()
+        registrar(c, 1, "Goiânia", Decimal("45.10"))
+        registrar(c, 2, "Goiânia", Decimal("45.20"))
+        assert total_da_cidade(c, "Goiânia") == Decimal("90.30")
+
+
+    def test_cidade_com_apostrofo_no_nome():
+        c = _conexao()
+        registrar(c, 1, "Sant'Ana", Decimal("50.00"))
+        assert total_da_cidade(c, "Sant'Ana") == Decimal("50.00")
+    ```
+  673cb35239d8d79f: |-
+    {
+      "achados": [
+        {
+          "linha": 26,
+          "severidade": "media",
+          "problema": "O operador passou de >= para >: Goiânia com R$ 1.500,00 deixa de ter frete grátis, e a descrição diz que Goiânia continua igual.",
+          "sugestao": "Volte para >= e trate Brasília com o mesmo operador."
+        }
+      ]
+    }
+  87a3eee25d7ffffe: |-
+    {
+      "achados": [
+        {
+          "linha": 14,
+          "severidade": "alta",
+          "problema": "O valor do frete vira float antes de ir para o banco, e a coluna é REAL; centavos podem se perder na soma.",
+          "sugestao": "Guarde em centavos (INTEGER) ou como texto e devolva Decimal."
+        },
+        {
+          "linha": 20,
+          "severidade": "alta",
+          "problema": "A cidade entra no SQL por f-string; um nome com apóstrofo quebra a consulta e abre espaço para injeção.",
+          "sugestao": "Use parâmetro: \"WHERE cidade = ?\", (cidade,)."
+        },
+        {
+          "linha": 31,
+          "severidade": "media",
+          "problema": "total_da_cidade não trata cidade sem fretes.",
+          "sugestao": "Devolva Decimal(\"0.00\") quando não houver linhas."
+        }
+      ]
+    }
+  a5271b352f140b6b: |-
+    {
+      "achados": [
+        {
+          "linha": 8,
+          "severidade": "baixa",
+          "problema": "Trindade não entrou em FRETE_GRATIS; confirme se a cidade deveria ter frete grátis como Goiânia.",
+          "sugestao": "Se a regra valer para Trindade, inclua o valor mínimo."
+        }
+      ]
+    }
+  c3c5e69fa170a3fd: |-
+    {
+      "achados": [
+        {
+          "linha": 7,
+          "severidade": "baixa",
+          "problema": "Nenhum teste cobre Brasília com exatamente R$ 2.000,00, a fronteira da regra.",
+          "sugestao": "Acrescente o caso de 2000,00 com frete grátis."
+        }
+      ]
+    }
+  ca5d276b15bac55d: |-
+    {
+      "achados": [
+        {
+          "linha": 19,
+          "severidade": "alta",
+          "problema": "O teste da fronteira de Goiânia trocou 1500,00 por 1500,01; ele foi ajustado para passar com a mudança do operador.",
+          "sugestao": "Restaure 1500,00 e corrija o código, não o teste."
+        }
+      ]
+    }
+  daeaf10d26148ebc: |-
+    {
+      "achados": []
+    }

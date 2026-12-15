@@ -1,0 +1,9 @@
+nome: lucas/historico-fretes
+descricao: |
+  Guarda o frete cobrado em cada pedido numa tabela `fretes` e
+  soma o total por cidade, para o relatório mensal da Helena.
+  Valores em reais com duas casas.
+commits:
+  - autor: Lucas Prado <lucas@aurora.example>
+    mensagem: "Histórico de fretes por cidade"
+    arquivos: [src/frete/historico.py]

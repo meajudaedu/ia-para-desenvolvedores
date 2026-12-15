@@ -1,0 +1,7 @@
+# Configuração do assistente de revisão (Projeto 1).
+base = "main"
+codigo = ["src/"]
+testes = ["tests/"]
+protegidos = ["revisor.toml", ".github/", "pyproject.toml"]
+max_linhas = 400
+comando_testes = ["python", "-m", "pytest", "-q"]

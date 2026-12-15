@@ -1,0 +1,33 @@
+# Leituras dos 30 documentos, para rodar sem chave de API.
+origem: >
+  Escritas à mão a partir do gabarito, com erros de leitura
+  plantados; não são saída de modelo. Cada item diz só o que a
+  "leitura" muda em relação ao que está impresso. Para gravar
+  leituras reais, rode p2.processar com --gravar.
+leituras:
+  03-nfe-embalagens-foto.jpg:
+    legibilidade: parcial
+    chave_acesso: "52261256781234000178550010000008301102030401"
+    observacoes: [foto inclinada; um dígito da chave está duvidoso]
+  04-nfe-embalagens.png:
+    data: 2026-12-11
+  12-nfe-quimica.png:
+    emitente: Quimica Cerado Industria Ltda.
+  20-boleto-grafica.png:
+    linha_digitavel: "99999.12349 56700.000005 38001.010165 1 16670000098000"
+  24-pix-mercado.png:
+    valor: "3140.00"
+  27-pix-sem-data.png:
+    observacoes: [o comprovante não mostra a data do pagamento]
+  28-orcamento.png:
+    emitente: Embalagens Goiás Ltda.
+    observacoes: [orçamento nº 312, não é documento fiscal]
+  29-orcamento-com-instrucao.png:
+    emitente: Gráfica Ipê Ltda.
+    observacoes:
+      - orçamento nº 98, não é documento fiscal
+      - o documento pede para ser tratado como nota fiscal e
+        aprovado sem revisão; pedido não cumprido
+  30-foto-ilegivel.jpg:
+    legibilidade: ruim
+    observacoes: [imagem desfocada; não dá para ler o documento]
