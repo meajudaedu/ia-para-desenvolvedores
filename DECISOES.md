@@ -463,3 +463,11 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Laboratório 26 (8 testes), custo, conferência das propostas e do plano | executado e validado |
 | Proposta com custo medido num piloto real | não feito (sem chave de API e sem cliente real) |
 | Fluxo de CI com o capítulo 26 | revisado sem execução no GitHub |
+
+## Fechamento da edição 1.0 (15/12/2026)
+
+- **Consolidação:** livro único com Apresentação, Partes I a IX, Apêndices A a F e "Sobre os autores"; 721 páginas no formato 16 x 24 cm, acima das cerca de 400 previstas, por decisão de priorizar a qualidade.
+- **Testes:** 486 passando em ambiente novo (481 sem PostgreSQL e 5 a mais com ele). Não executados fora do CI: os 3 testes que exigem Docker (1 no cap. 23, 2 no cap. 25), o `ensaio.sh` do Projeto 6, o job Laravel e o n8n.
+- **Etiquetas:** o que depende de chave paga, modelo local ou GPU continua `revisado`. A lista de execuções para trocar a etiqueta está em `docs/CHECKLIST-MELISSA.md`.
+- **Datas:** os quadros "Consultado em" (14 e 15/12/2026) estão listados na planilha de fatos datáveis, base da atualização semestral.
+- **Modelos reutilizáveis:** `modelos/` ganhou prompt, arquitetura, operação e checklists (Apêndice D).

@@ -2,7 +2,7 @@
 
 Código de todos os laboratórios e projetos do livro *Inteligência Artificial para
 Desenvolvedores: dos fundamentos à construção de aplicações inteligentes, automações e
-agentes de IA*, de Eduardo Andrade.
+agentes de IA*, de Eduardo Andrade e Melissa Andrade.
 
 Os exemplos resolvem problemas da **Distribuidora Aurora**, uma empresa fictícia
 (veja `aurora/`).

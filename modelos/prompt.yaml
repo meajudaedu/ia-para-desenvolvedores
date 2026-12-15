@@ -1,0 +1,39 @@
+nome: nome-do-prompt
+versao: 1
+descricao: >
+  Uma frase que diz o que o prompt faz e quem usa a resposta
+  (uma pessoa, um programa).
+max_tokens: 800
+variaveis: [entrada]
+sistema: |
+  Você é <papel> na <empresa>. A resposta é usada por <quem ou o
+  quê>; por isso <motivo do formato>.
+
+  Faça, nesta ordem:
+  1. <o que fazer primeiro>
+  2. <o que fazer depois>
+
+  Se a informação não estiver no que foi fornecido, diga que não
+  encontrou. Não invente.
+
+  Responda só com <formato>, sem texto antes ou depois:
+  <esquema ou exemplo do formato>
+usuario: |
+  <entrada>
+  $entrada
+  </entrada>
+
+  <pedido numa frase>.
+exemplos:
+  - entrada: |
+      <um caso resolvido, diferente de todos os casos de teste>
+    saida: >-
+      <a resposta certa para esse caso>
+contraexemplos:
+  - motivo: <o erro que o modelo insiste em cometer>
+    entrada: |
+      <o mesmo tipo de caso>
+    saida: >-
+      <a resposta errada, para o modelo reconhecer o padrão>
+changelog:
+  - "v1: primeira versão"
