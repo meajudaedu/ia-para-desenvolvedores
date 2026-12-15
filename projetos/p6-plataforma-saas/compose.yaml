@@ -1,22 +1,65 @@
-# Produção da plataforma: um serviço, um volume para o consumo.
+# Produção da plataforma: PostgreSQL, a migração (um passo que
+# roda e sai) e o serviço, que também traz o trabalhador da fila.
 # A versão da imagem vem de VERSAO, que o implantar.sh define.
 name: aurora-plataforma
 
+x-endurecido: &endurecido
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  logging:
+    driver: json-file
+    options:
+      max-size: 10m
+      max-file: "3"
+
 services:
+  postgres:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: aurora
+      POSTGRES_DB: aurora
+      POSTGRES_PASSWORD_FILE: /run/secrets/banco_dono_senha
+    secrets: [banco_dono_senha]
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aurora -d aurora"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  migrar:
+    # Só este passo conhece a senha do dono das tabelas.
+    <<: *endurecido
+    image: aurora-plataforma:${VERSAO:?defina VERSAO}
+    command: ["python", "-m", "p6.migrar"]
+    environment:
+      BANCO_DONO_FILE: /run/secrets/banco_dono
+      BANCO_APP_FILE: /run/secrets/banco_app
+      BANCO_PAINEL_FILE: /run/secrets/banco_painel
+    secrets: [banco_dono, banco_app, banco_painel]
+    depends_on:
+      postgres: {condition: service_healthy}
+    restart: "no"
+
   plataforma:
+    <<: *endurecido
     image: aurora-plataforma:${VERSAO:?defina VERSAO}
     environment:
       P6_CHAVES: /run/secrets/chaves
       ADMIN_CHAVE_FILE: /run/secrets/admin_chave
-    secrets: [chaves, admin_chave]
+      BANCO_APP_FILE: /run/secrets/banco_app
+      BANCO_PAINEL_FILE: /run/secrets/banco_painel
+    secrets: [chaves, admin_chave, banco_app, banco_painel]
+    depends_on:
+      migrar: {condition: service_completed_successfully}
     volumes:
-      - consumo:/dados
+      - dados:/dados          # o ERP de exemplo da Aurora
     ports:
       - "127.0.0.1:${PORTA:-8026}:8026"
-    read_only: true
-    tmpfs: [/tmp]
-    cap_drop: [ALL]
-    security_opt: ["no-new-privileges:true"]
     healthcheck:
       test: ["CMD", "python", "-c",
         "import urllib.request as u;
@@ -27,19 +70,22 @@ services:
       start_period: 30s
       start_interval: 2s
     restart: unless-stopped
-    logging:
-      driver: json-file
-      options:
-        max-size: 10m
-        max-file: "3"
 
 secrets:
-  # O arquivo de chaves só tem hashes; o segredo é a chave de
-  # administrador. Os dois ficam fora da imagem e do Git.
+  # Tudo fora da imagem e do Git; o criar-segredos.sh gera.
   chaves:
     file: ./segredos/chaves.json
   admin_chave:
     file: ./segredos/admin_chave.txt
+  banco_dono_senha:
+    file: ./segredos/banco_dono_senha.txt
+  banco_dono:
+    file: ./segredos/banco_dono.txt
+  banco_app:
+    file: ./segredos/banco_app.txt
+  banco_painel:
+    file: ./segredos/banco_painel.txt
 
 volumes:
-  consumo:
+  pgdata:
+  dados:

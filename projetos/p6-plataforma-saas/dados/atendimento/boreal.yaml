@@ -1,0 +1,35 @@
+# Atendimento da Boreal na plataforma (dados fictícios).
+# Os chamados imitam o portal da Boreal; "esperado" é o que o
+# rascunho deve ser. Os rascunhos foram ESCRITOS À MÃO a partir das
+# fontes que a busca devolve; não são saída de modelo. [[Seção]]
+# vira [n] (o número da fonte) como no responder-empresa; se a
+# seção não veio na busca, o rascunho vira NAO_ENCONTREI.
+chamados:
+  - {referencia: B-301, cliente: Mercado Pinheiral, esperado: sugestao,
+     texto: "Chegou uma caixa amassada na entrega de ontem e só vi a avaria hoje. Ainda dá para reclamar?"}
+  - {referencia: B-302, cliente: Padaria Serra Fina, esperado: sugestao,
+     texto: "Meu boleto venceu semana passada. Como pego outro?"}
+  - {referencia: B-303, cliente: Mercado Pinheiral, esperado: sugestao,
+     texto: "O motorista pode avisar antes de chegar? Só recebemos com hora marcada."}
+  - {referencia: B-304, cliente: Hotel Vale do Sol, esperado: sem_base,
+     texto: "Vocês podem tirar a multa do boleto que atrasou dois dias?"}
+  - {referencia: B-305, cliente: Padaria Serra Fina, esperado: sem_base,
+     texto: "Quanto fica o frete de uma entrega de 12 kg aqui em Goiânia?"}
+rascunhos:
+  - trecho: "caixa amassada na entrega"
+    resposta: >-
+      Dá, sim. Quando a avaria só aparece depois da entrega, você tem
+      48 horas para mandar fotos pelo portal, em Pedidos > Ocorrências
+      [[Avaria na entrega]].
+  - trecho: "Meu boleto venceu semana passada"
+    resposta: >-
+      O boleto vencido é reemitido pelo próprio portal, em Financeiro
+      > Boletos, já com multa de 2% e juros de 0,033% ao dia
+      [[Boletos da Boreal]].
+  - trecho: "Só recebemos com hora marcada"
+    resposta: >-
+      Pode, sim. Cadastre o horário de recebimento no portal, em Minha
+      empresa > Recebimento, e o motorista liga 30 minutos antes de
+      chegar [[Agendamento de recebimento]].
+  - trecho: "tirar a multa do boleto"
+    resposta: NAO_ENCONTREI

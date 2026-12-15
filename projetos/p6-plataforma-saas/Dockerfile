@@ -1,5 +1,6 @@
 # syntax=docker/dockerfile:1
-# Imagem da plataforma multiempresa. O contexto do build é a raiz
+# Imagem da plataforma multiempresa (serviço, trabalhador da fila e
+# migração do banco: o mesmo código, comandos diferentes). O contexto do build é a raiz
 # do repositório, porque o projeto usa as bibliotecas dos
 # capítulos. Quem constrói é o construir.sh.
 
@@ -17,6 +18,8 @@ COPY comum/python comum/python
 COPY capitulos capitulos
 COPY aurora aurora
 COPY prompts prompts
+COPY projetos/p4-central-atendimento projetos/p4-central-atendimento
+COPY projetos/p5-assistente-erp projetos/p5-assistente-erp
 COPY projetos/p6-plataforma-saas projetos/p6-plataforma-saas
 WORKDIR /app/projetos/p6-plataforma-saas
 RUN --mount=type=secret,id=ca \

@@ -2,9 +2,12 @@
 
     AURORA_VERSAO          versão da imagem (vem do build)
     AURORA_PROMPT_VERSAO   versão do responder-empresa (do build)
-    P6_DADOS               pasta do consumo (volume)
+    P6_DADOS               pasta do ERP da Aurora (volume)
     P6_CHAVES              arquivo com os hashes das chaves
+    P6_TRABALHADOR         0 desliga o trabalhador da fila
     ADMIN_CHAVE_FILE       segredo do administrador
+    BANCO_APP_FILE         URL do PostgreSQL com o papel do app
+    BANCO_PAINEL_FILE      URL com o papel do painel
 """
 import json
 import logging
@@ -16,9 +19,11 @@ from pathlib import Path
 import uvicorn
 
 from .api import criar_app
+from .banco import Banco
 from .config import segredo
 from .inquilinos import Chaves
 from .plataforma import Plataforma
+from .trabalhador import em_segundo_plano
 
 
 class Json(logging.Formatter):
@@ -44,9 +49,12 @@ def montar():
     if os.environ.get("AURORA_FALHA_PROPOSITAL"):
         # Só para o ensaio: uma versão que não sobe.
         sys.exit(f"versão {versao} com defeito proposital")
+    banco = Banco(segredo("BANCO_APP"), segredo("BANCO_PAINEL"))
     plataforma = Plataforma(
-        Path(os.environ.get("P6_DADOS", "trabalho")),
+        Path(os.environ.get("P6_DADOS", "trabalho")), banco,
         int(os.environ.get("AURORA_PROMPT_VERSAO", "1")), versao)
+    if os.environ.get("P6_TRABALHADOR", "1") != "0":
+        em_segundo_plano(plataforma)
     chaves = Chaves(Path(os.environ.get("P6_CHAVES",
                                         "trabalho/chaves.json")))
     return criar_app(plataforma, chaves, segredo("ADMIN_CHAVE"))

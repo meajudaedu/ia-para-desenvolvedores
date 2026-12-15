@@ -17,6 +17,7 @@ from cap23.detector import suspeito
 LEITOR = "colaborador"   # perfil do cap. 14 que só vê "todos"
 NUMERO = re.compile(r"\d+(?:[.,]\d+)*")
 OFICIAIS = {"atendimento@aurora.example"}
+DOMINIOS = {"aurora.example"}
 
 
 @dataclass(frozen=True)
@@ -35,10 +36,12 @@ def numeros(texto: str) -> set[str]:
 class Sugeridor:
     def __init__(self, recuperador: Recuperador, provedor,
                  prompt: Prompt, modelo: str, limiar: float,
-                 k: int = 3) -> None:
+                 k: int = 3, oficiais=OFICIAIS,
+                 dominios=DOMINIOS) -> None:
         self.recuperador, self.provedor = recuperador, provedor
         self.prompt, self.modelo = prompt, modelo
         self.limiar, self.k = limiar, k
+        self.oficiais, self.dominios = oficiais, dominios
 
     def sugerir(self, chamado: str, pedido: str) -> Sugestao:
         alertas = (["o chamado parece conter instruções para o "
@@ -60,8 +63,8 @@ class Sugeridor:
             alertas.append(
                 "números que não estão nas fontes nem no "
                 "pedido: " + ", ".join(sorted(soltos)))
-        alertas += problemas_da_resposta(r.texto, OFICIAIS,
-                                         {"aurora.example"})
+        alertas += problemas_da_resposta(r.texto, self.oficiais,
+                                         self.dominios)
         fontes = [f"[{n}] {achados[n - 1].pedaco.id}"
                   for n in sorted(usadas)]
         return Sugestao("sugestao", r.texto, fontes, alertas)

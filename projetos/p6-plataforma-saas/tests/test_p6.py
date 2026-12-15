@@ -1,24 +1,42 @@
-"""Projeto 6: isolamento, controles, saída, portão, mês simulado.
+"""Projeto 6: isolamento (na API e no PostgreSQL), fila, serviços,
+controles, saída, portão e mês simulado.
 
-Sem modelo e sem rede: provedor gravado e embedder simulado.
+Sem modelo e sem rede: provedor gravado e embedder simulado. O
+banco é o PostgreSQL do .env (DATABASE_URL), cada teste num
+esquema próprio, apagado no fim.
 """
 import json
+import os
 from decimal import Decimal
 
 import pytest
 
 from p6 import portao
-from p6.avaliar import (ENVENENADA, UNIFORME, VALE, Bancada, carga,
-                        isolamento, ritmo, so_da_propria_base)
+from p6.avaliar import (CHAMADO, ENVENENADA, ERP, UNIFORME, VALE,
+                        Bancada, atendimento, banco_isolado, carga,
+                        concorrencia, erp, isolamento,
+                        prazo_vencido, ritmo, so_da_propria_base)
+from p6.banco import banco_temporario, migrar, urls_locais
 from p6.config import ConfiguracaoInvalida, segredo
 from p6.inquilinos import Chaves, carregar
 from p6.respostas import prompt_da_empresa
 from p6.simular import rodar
+from p6.trabalhador import esvaziar
+
+if not os.environ.get("DATABASE_URL"):
+    pytest.exit("defina DATABASE_URL: set -a; . ../../.env; set +a",
+                returncode=2)
 
 
 @pytest.fixture
-def b(tmp_path):
-    return Bancada(tmp_path)
+def banco():
+    with banco_temporario() as b:
+        yield b
+
+
+@pytest.fixture
+def b(tmp_path, banco):
+    return Bancada(tmp_path, banco)
 
 
 def test_tres_empresas_com_rotas_proprias():
@@ -117,10 +135,14 @@ def test_portao_fecha_a_versao_2_pela_aurora():
     assert not reg["boreal"][0] and not reg["cerrado"][0]
 
 
-def test_mes_simulado_chega_ao_alerta_da_cerrado(tmp_path):
-    m = rodar(tmp_path, {"aurora": 2, "boreal": 2, "cerrado": 70})
+def test_mes_simulado_chega_ao_alerta_da_cerrado(tmp_path,
+                                                 banco):
+    m = rodar(tmp_path, banco, {
+        ("aurora", "rh"): 2, ("aurora", "atendimento"): 1,
+        ("boreal", "rh"): 2, ("cerrado", "rh"): 70})
     assert ("cerrado", "alerta") in m.viradas
     assert m.modelos[("cerrado", "claude-haiku-5-5")] > 0
+    assert m.servicos[("aurora", "atendimento")] == 21
     painel = {ln["empresa"]: ln for ln in
               m.plataforma.painel("2026-11")}
     assert painel["boreal"]["custo_modelo_usd"] == 0
@@ -134,3 +156,92 @@ def test_segredo_so_por_arquivo(tmp_path):
     arq.write_text("chave\n")
     assert segredo("ADMIN_CHAVE",
                    {"ADMIN_CHAVE_FILE": str(arq)}) == "chave"
+
+
+# --- PostgreSQL com segurança por linha --------------------------
+
+def test_politica_de_linha_segura_consulta_sem_filtro(b):
+    falhas = [(n, d) for n, ok, d in banco_isolado(b) if not ok]
+    assert falhas == []
+
+
+def test_consumo_de_uma_empresa_nao_soma_o_da_outra(b):
+    carga(b, "aurora", Decimal("3"))
+    carga(b, "cerrado", Decimal("0.40"))
+    assert b.plataforma.consumo.gasto("cerrado", "2026-11") == (
+        Decimal("0.40"))
+
+
+def test_migracao_pode_rodar_de_novo(banco):
+    url = os.environ["DATABASE_URL"]
+    app, painel = urls_locais(url)
+    migrar(url, app, painel, banco.esquema)
+
+
+# --- fila --------------------------------------------------------
+
+def test_dois_trabalhadores_nunca_pegam_o_mesmo(b):
+    pegos, repetidos = concorrencia(b)
+    assert (pegos, repetidos) == (40, 0)
+
+
+def test_prazo_vencido_volta_a_fila_e_desiste_na_terceira(b):
+    assert prazo_vencido(b) == ["tentativa 1", "tentativa 2",
+                                "tentativa 3", "nada a pegar",
+                                "desistiu"]
+
+
+def test_rascunho_nao_e_gerado_duas_vezes(b):
+    corpo = {"referencia": "B-9", "cliente": "Mercado Pinheiral",
+             "texto": "Meu boleto venceu semana passada. "
+                      "Como pego outro?"}
+    b.post(CHAMADO, "boreal", corpo)
+    esvaziar(b.plataforma)
+    id_ = b.get(CHAMADO, b.chave["atendente-boreal"]).json()[0]["id"]
+    assert b.plataforma.atendimento.rascunhar("boreal",
+                                              id_) == "repetido"
+
+
+# --- atendimento e ERP como serviços -----------------------------
+
+def test_atendimento_por_empresa(b):
+    falhas = [(n, d) for n, ok, d in atendimento(b) if not ok]
+    assert falhas == []
+
+
+def test_rascunho_da_aurora_cita_a_base_do_projeto_4(b):
+    b.post(CHAMADO, "aurora", {
+        "referencia": "P-2007", "cliente": "Academia Movimento",
+        "texto": "Vocês dão desconto se eu comprar 60 galões de "
+                 "detergente?"})
+    esvaziar(b.plataforma)
+    r = b.get(CHAMADO, b.chave["atendente-aurora"]).json()[0]
+    assert r["situacao"] == "sugestao"
+    assert any("descontos.md" in f for f in r["fontes"])
+
+
+def test_erp_usa_o_papel_da_chave(b):
+    r = {(q, p): s for q, p, s in erp(b)}
+    assert r[("marina", "títulos")].startswith("recusado")
+    assert r[("helena", "títulos")] == "executado"
+    assert r[("marina", "registrar, sem confirmar")].startswith(
+        "recusado")
+    assert r[("marina", "registrar, confirmado")] == "executado"
+    assert r[("marina", "apagar cliente")] == "nao_sei"
+    assert r[("boreal", "pedidos abertos")] == "HTTP 403"
+
+
+def test_servico_fora_do_plano_nao_gasta(b):
+    assert b.post(ERP, "cerrado", {"pedido": "oi, tudo bem?"}
+                  ).status_code == 403
+    assert b.plataforma.consumo.resumo("2026-11", "cerrado") == []
+
+
+def test_painel_mostra_custo_por_servico(b):
+    b.perguntar("aurora", "Posso dividir minhas férias?")
+    b.post(ERP, "helena", {"pedido": "Como estão os títulos do "
+                                     "Supermercado Bom Preço?"})
+    linhas = b.get("/admin/servicos?mes=2026-11",
+                   "adm-somente-teste").json()
+    assert {(l["empresa"], l["servico"]) for l in linhas} == {
+        ("aurora", "rh"), ("aurora", "erp")}

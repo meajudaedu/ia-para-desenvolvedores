@@ -1,7 +1,7 @@
 [project]
 name = "p6-plataforma-saas"
 version = "0.1.0"
-description = "Projeto 6: plataforma SaaS multiempresa com IA, do isolamento à implantação com reversão"
+description = "Projeto 6: plataforma SaaS multiempresa com IA: PostgreSQL com segurança por linha, fila, três serviços e implantação com reversão"
 requires-python = ">=3.14"
 dependencies = [
     "aurora-ia",
@@ -15,6 +15,9 @@ dependencies = [
     "cap24-custos",
     "fastapi>=0.168",
     "httpx>=0.28",
+    "p4-central-atendimento",
+    "p5-assistente-erp",
+    "psycopg[binary]>=3.3",
     "pyyaml>=6.0.3",
     "uvicorn>=0.57",
 ]
@@ -29,6 +32,8 @@ cap21-arquitetura = { path = "../../capitulos/cap21-arquitetura", editable = tru
 cap22-avaliacao = { path = "../../capitulos/cap22-avaliacao", editable = true }
 cap23-seguranca = { path = "../../capitulos/cap23-seguranca", editable = true }
 cap24-custos = { path = "../../capitulos/cap24-custos", editable = true }
+p4-central-atendimento = { path = "../p4-central-atendimento", editable = true }
+p5-assistente-erp = { path = "../p5-assistente-erp", editable = true }
 
 [dependency-groups]
 dev = ["pytest>=9.0"]

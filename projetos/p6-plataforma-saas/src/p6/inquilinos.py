@@ -22,7 +22,8 @@ DADOS = Path(__file__).resolve().parents[2] / "dados"
 class Plano:
     mensal_brl: Decimal      # o que a empresa paga por mês
     orcamento_usd: Decimal   # teto de gasto com modelo; 0 = local
-    por_minuto: int          # perguntas por minuto
+    por_minuto: int          # chamadas por minuto, somando tudo
+    servicos: frozenset[str]  # rh, atendimento, erp
 
 
 @dataclass(frozen=True)
@@ -33,6 +34,7 @@ class Inquilino:
     plano: Plano
     emails: frozenset[str]
     dominios: frozenset[str]
+    atendimento: dict | None = None   # base e contatos
 
     @property
     def nome(self) -> str:
@@ -55,9 +57,11 @@ def carregar(arquivo: Path = DADOS / "empresas.yaml"
         id_, empresas[id_], e["base"],
         Plano(Decimal(e["plano"]["mensal_brl"]),
               Decimal(e["plano"]["orcamento_usd"]),
-              int(e["plano"]["por_minuto"])),
+              int(e["plano"]["por_minuto"]),
+              frozenset(e["plano"]["servicos"])),
         frozenset(e["contatos"]["emails"]),
-        frozenset(e["contatos"]["dominios"]))
+        frozenset(e["contatos"]["dominios"]),
+        e.get("atendimento"))
         for id_, e in bruto.items()}
 
 

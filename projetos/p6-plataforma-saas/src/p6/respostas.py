@@ -73,9 +73,11 @@ class Gravado:
     def __init__(self, por_pergunta: dict[str, str]) -> None:
         self.por_pergunta = por_pergunta
 
+    def escolher(self, conteudo: str) -> str:
+        return self.por_pergunta.get(conteudo, "NAO_ENCONTREI")
+
     def gerar(self, mensagens, **opcoes):
-        texto = self.por_pergunta.get(mensagens[-1].conteudo,
-                                      "NAO_ENCONTREI")
+        texto = self.escolher(mensagens[-1].conteudo)
         numeros = {s: n for n, s in
                    SECAO.findall(mensagens[0].conteudo)}
         if any(s not in numeros for s in MARCA.findall(texto)):
@@ -97,11 +99,12 @@ class Medidor:
 
 
 def criar_recuperador(inq: Inquilino) -> Recuperador:
-    if inq.base == "manual-aurora":
-        return montagem.criar_recuperador()
+    # Índice em memória por empresa, inclusive o da Aurora (o
+    # cap14 usaria o PostgreSQL quando há DATABASE_URL).
     embedder = criar_embedder()
     base = BaseMemoria()
-    docs = carregar_docs(DADOS / "bases" / inq.base)
+    docs = (carregar_docs() if inq.base == "manual-aurora"
+            else carregar_docs(DADOS / "bases" / inq.base))
     base.atualizar(fatiar(docs, "secao"), embedder)
     return Recuperador(base, embedder, criar_reranker())
 

@@ -1,5 +1,6 @@
 flowchart LR
-  C[Chave da<br/>empresa] --> R[Ritmo e<br/>orçamento]
-  R --> I[Índice e prompt<br/>da empresa]
-  I --> V[Conferência<br/>da saída]
-  V --> M[(Consumo)]
+  C[Chave do<br/>usuário] --> P[Plano, ritmo<br/>e orçamento]
+  P --> S[RH, atendimento<br/>ou ERP]
+  S --> F[Fila e<br/>trabalhador]
+  S --> B[(PostgreSQL com<br/>política de linha)]
+  F --> B

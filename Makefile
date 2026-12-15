@@ -97,7 +97,8 @@ proj-5:
 
 # O ensaio com Docker (ensaio.sh) fica fora: ele sobe containers.
 proj-6:
-	cd projetos/p6-plataforma-saas && uv run pytest -q && \
+	cd projetos/p6-plataforma-saas && set -a && . ../../.env && set +a && \
+	uv run pytest -q && \
 	uv run python -m p6.portao --versao 1 && \
 	uv run python -m p6.avaliar && uv run python -m p6.simular && \
 	uv run python -m p6.custo

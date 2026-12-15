@@ -1,7 +1,10 @@
 # Empresas clientes da plataforma (dados fictícios).
 # rotas e dados_podem_sair seguem o formato do capítulo 21; plano,
 # contatos e base são do Projeto 6. A Aurora é a dona da
-# plataforma e usa o manual do capítulo 14.
+# plataforma e usa o manual do capítulo 14. `servicos` diz o que o
+# plano inclui: rh (o assistente do Projeto 3), atendimento (a
+# central do Projeto 4) e erp (o assistente do Projeto 5, que só
+# existe para quem tem o ERP ligado: a Aurora).
 aurora:
   nome: Distribuidora Aurora
   dados_podem_sair: true
@@ -10,10 +13,15 @@ aurora:
     - {nome: anthropic, formato: anthropic,
        modelos: {resposta: claude-sonnet-5-5}}
   base: manual-aurora
-  plano: {mensal_brl: "0", orcamento_usd: "40", por_minuto: 60}
+  plano: {mensal_brl: "0", orcamento_usd: "40", por_minuto: 60,
+          servicos: [rh, atendimento, erp]}
   contatos:
     emails: [rh@aurora.com.br]
     dominios: [aurora.com.br, portal.aurora.com.br]
+  atendimento:            # a base e os contatos do Projeto 4
+    base: projeto-4
+    emails: [atendimento@aurora.example]
+    dominios: [aurora.example]
 boreal:
   nome: Distribuidora Boreal
   # Contrato da Boreal: as perguntas não saem da rede dela.
@@ -23,9 +31,14 @@ boreal:
     - {nome: ollama-local, formato: ollama,
        modelos: {resposta: modelo-local-8b}}
   base: boreal
-  plano: {mensal_brl: "6500", orcamento_usd: "0", por_minuto: 30}
+  plano: {mensal_brl: "6500", orcamento_usd: "0", por_minuto: 30,
+          servicos: [rh, atendimento]}
   contatos:
     emails: [pessoas@boreal.com.br]
+    dominios: [boreal.com.br]
+  atendimento:
+    base: boreal
+    emails: [atendimento@boreal.com.br]
     dominios: [boreal.com.br]
 cerrado:
   nome: Atacadista Cerrado
@@ -35,7 +48,8 @@ cerrado:
     - {nome: anthropic, formato: anthropic,
        modelos: {resposta: claude-sonnet-5-5}}
   base: cerrado
-  plano: {mensal_brl: "1200", orcamento_usd: "1.50", por_minuto: 10}
+  plano: {mensal_brl: "1200", orcamento_usd: "1.50", por_minuto: 10,
+          servicos: [rh]}
   contatos:
     emails: [rh@atacadistacerrado.com.br]
     dominios: [atacadistacerrado.com.br]

@@ -40,7 +40,6 @@ jobs:
           - projetos/p3-chatbot-documentacao
           - projetos/p4-central-atendimento
           - projetos/p5-assistente-erp
-          - projetos/p6-plataforma-saas
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -50,8 +49,9 @@ jobs:
           uv sync --all-extras
           uv run pytest -q
 
-  # O painel do capítulo 24 com um PostgreSQL de verdade. A senha
-  # abaixo é de um banco descartável que só existe durante o job.
+  # O painel do capítulo 24 e a plataforma do Projeto 6 com um
+  # PostgreSQL de verdade. A senha abaixo é de um banco
+  # descartável que só existe durante o job.
   painel-de-custos:
     runs-on: ubuntu-latest
     services:
@@ -79,6 +79,12 @@ jobs:
           uv run pytest -q
           uv run python -m cap24.simular
           uv run python -m cap24.relatorio --controles
+      - name: Plataforma do Projeto 6 (esquemas próprios no banco)
+        working-directory: projetos/p6-plataforma-saas
+        run: |
+          uv sync
+          uv run pytest -q
+          uv run python -m p6.avaliar
 
   php:
     runs-on: ubuntu-latest

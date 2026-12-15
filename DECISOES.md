@@ -399,28 +399,40 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
   descrito no capítulo. O portão trata mudanças de latência abaixo de 100 ms como observação,
   porque o provedor gravado responde em milissegundos e oscila com a máquina. O modelo local da
   Boreal é só uma rota (`modelo-local-8b`), sem modelo de verdade.
-- **Escopo do Projeto 6:** o plano editorial previa um monólito com PostgreSQL e segurança por
-  linha, fila, agentes, workflows, MCP e os projetos 3 a 5 como serviços. O projeto entregue
-  cumpre os três critérios objetivos do plano (teste automatizado de isolamento entre empresas,
-  limite de uso que bloqueia, implantação e reversão de verdade), mas com escopo menor: um
-  processo, consumo em SQLite no volume, isolamento por chave e por índice, sem a fila e sem os
-  projetos 4 e 5 integrados. O texto diz o que ficou de fora; a reversão foi ensaiada num Docker
-  local, não num ambiente de produção.
-- **Docker:** o ensaio do Projeto 6 rodou num Docker real nesta sessão (implantação, portão antes
-  do build, reversão automática e manual, consumo preservado no volume). Atrás do proxy do
+- **Escopo do Projeto 6:** a primeira versão entregue ficou menor que o plano editorial (um
+  processo, consumo em SQLite, sem fila e sem os projetos 4 e 5). A pedido de Eduardo, em
+  15/12/2026, o projeto foi ampliado: consumo, chamados, rascunhos, envios e fila num PostgreSQL
+  só, com segurança por linha (`ENABLE` e `FORCE ROW LEVEL SECURITY`, marca `app.empresa` por
+  transação, três papéis: dono só na migração, app sem `BYPASSRLS`, painel só com leitura do
+  consumo); fila no próprio PostgreSQL (`FOR UPDATE SKIP LOCKED`, prazo e desistência na
+  terceira, numa função `SECURITY DEFINER` de um papel sem login); a central de atendimento do
+  Projeto 4 e o assistente do ERP do Projeto 5 como serviços do plano de cada empresa; migração
+  num container separado no Compose. Ficaram de fora agentes e workflows próprios da plataforma:
+  o ERP segue os roteiros do Projeto 5 (sem chave de API não há modelo que escolha ferramentas).
+  Novo prompt `sugerir-resposta` v2 (o v1 com o nome da empresa). Os rascunhos do atendimento da
+  Boreal são escritos à mão (`dados/atendimento/boreal.yaml`); os da Aurora são os gravados no
+  Projeto 4. O P4 ganhou parâmetros opcionais (`oficiais`, `dominios`) no `Sugeridor`, sem mudar
+  o comportamento dele. Os testes, a avaliação e a simulação do P6 precisam do PostgreSQL da raiz
+  (`DATABASE_URL`) e criam um esquema temporário por execução; no CI, o P6 saiu da matriz e roda
+  no job que já tem PostgreSQL. A plataforma foi ensaiada com uma réplica; duas réplicas foram
+  testadas como dois trabalhadores na mesma fila.
+- **Docker:** o ensaio do Projeto 6 rodou num Docker real nesta sessão (PostgreSQL, migração,
+  os três serviços pela API, portão antes do build, reversão automática e manual, consumo e
+  chamados preservados no banco). Atrás do proxy do
   ambiente, o build precisa do certificado como segredo (`BUILD_OPCOES`), como no capítulo 25. Os
   segredos do ensaio são gerados por `criar-segredos.sh` e ficam fora do Git e do zip.
 - **Largura dos trechos:** algumas linhas dos projetos 4 e 5 foram quebradas para caber em 66
   colunas, sem mudar o comportamento (os testes passam).
 - **Capa e autoria:** a partir desta parte, o PDF usa a capa nova enviada por Eduardo, com os dois
   autores (Eduardo Andrade e Melissa Andrade), e o cabeçalho `autor` passou a ter os dois nomes.
-- **Tamanho:** a Parte VIII completa tem 93 páginas no PDF, contra 15 no plano.
+- **Tamanho:** a Parte VIII completa tem 105 páginas no PDF, contra 15 no plano (93 antes da
+  ampliação do Projeto 6).
 
 | Item | Situação |
 | --- | --- |
 | Projeto 4 (17 testes), dia simulado, avaliação, custo | executado e validado (rascunhos escritos à mão) |
 | Projeto 5 (24 testes), sete ataques, auditoria, custo | executado e validado (roteiro escrito à mão) |
-| Projeto 6 (17 testes), isolamento, mês simulado, portão, custo | executado e validado (respostas escritas à mão) |
+| Projeto 6 (28 testes), isolamento na API e no PostgreSQL, fila, serviços, mês simulado, portão, custo | executado e validado (respostas e rascunhos escritos à mão) |
 | Ensaio do Projeto 6 com Docker | executado e validado (containers reais) |
 | Os três projetos com um modelo real | não feito (sem chave de API) |
 | Fluxo de CI com os projetos 4 a 6 | revisado sem execução no GitHub |
