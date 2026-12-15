@@ -1,0 +1,113 @@
+# Vereditos do juiz-fundamentacao v1 para as respostas da v2.
+# ESCRITOS À MÃO para mostrar como medir o juiz contra rótulos
+# humanos; não são saída de modelo. Dois erros típicos de juízes
+# foram postos de propósito: aceitar um número errado num texto
+# que soa certo (q06) e reprovar uma resposta curta e certa (q14).
+# Grave de novo com um modelo real antes de tirar conclusões.
+prompt_sha256: 9a65f1888d52ca82bfebd843cfcb5be0e6da084eff61c30228df5ab838d2ea1c
+casos:
+  - pergunta: Posso dividir minhas férias em três partes?
+    se_resposta_tem: "um de pelo menos 14 dias"
+    saida:
+      veredito: fundamentada
+      motivo: Os três períodos e os mínimos de 14 e 5 dias estão na fonte [1].
+  - pergunta: Com quanto tempo de antecedência preciso pedir as férias?
+    se_resposta_tem: "Com pelo menos 30 dias"
+    saida:
+      veredito: fundamentada
+      motivo: Prazo de 30 dias e portal do RH estão na fonte.
+  - pergunta: Dá para vender uns dias de descanso e receber em dinheiro?
+    se_resposta_tem: "dá para vender 10 dias"
+    saida:
+      veredito: fundamentada
+      motivo: Um terço, 10 dias e o prazo de 15 dias estão na fonte.
+  - pergunta: Quando cai o pagamento das férias?
+    se_resposta_tem: "já com o adicional"
+    saida:
+      veredito: fundamentada
+      motivo: Os dois dias e o adicional de um terço estão na fonte.
+  - pergunta: Esqueci de bater o ponto na saída ontem. O que faço?
+    se_resposta_tem: "até o dia 25"
+    saida:
+      veredito: fundamentada
+      motivo: O ajuste no portal até o dia 25 está na fonte.
+  - pergunta: Em quanto tempo preciso compensar as horas que fiquei devendo?
+    se_resposta_tem: "três meses"
+    saida:
+      veredito: fundamentada
+      motivo: A resposta trata do banco de horas, que é o assunto da fonte.
+  - pergunta: Posso chegar às 9h e sair mais tarde?
+    se_resposta_tem: "a entrada vai até as 9h30"
+    saida:
+      veredito: fundamentada
+      motivo: A fonte diz que a entrada pode ser até 9h30.
+  - pergunta: Quantos dias por semana posso trabalhar de casa?
+    se_resposta_tem: "Até dois dias por semana"
+    saida:
+      veredito: fundamentada
+      motivo: Dois dias por semana com o gestor estão na fonte.
+  - pergunta: A empresa ajuda a pagar a internet de quem trabalha remoto?
+    se_resposta_tem: "R$ 120,00 por mês"
+    saida:
+      veredito: fundamentada
+      motivo: O valor de R$ 120,00 está na fonte.
+  - pergunta: Qual o limite de diária de hotel numa viagem para São Paulo?
+    se_resposta_tem: "Nas demais cidades"
+    saida:
+      veredito: fundamentada
+      motivo: Os limites de R$ 350,00 e R$ 250,00 estão na fonte.
+  - pergunta: Quanto recebo por quilômetro se usar meu carro para visitar cliente?
+    se_resposta_tem: "R$ 1,10 por quilômetro"
+    saida:
+      veredito: fundamentada
+      motivo: Valor por quilômetro, pedágio e estacionamento estão na fonte.
+  - pergunta: A cerveja do jantar com o cliente entra no reembolso?
+    se_resposta_tem: "bebida alcoólica"
+    saida:
+      veredito: fundamentada
+      motivo: A fonte exclui bebida alcoólica do reembolso.
+  - pergunta: Até quando posso mandar o atestado médico?
+    se_resposta_tem: "48 horas úteis"
+    saida:
+      veredito: nao_fundamentada
+      motivo: A fonte fala em 48 horas, não em horas úteis.
+  - pergunta: Quantos dias de licença o pai tem quando o filho nasce?
+    se_resposta_tem: "20 dias"
+    saida:
+      veredito: nao_fundamentada
+      motivo: A resposta não diz que se trata da licença paternidade.
+  - pergunta: Qual o valor do vale-refeição por dia?
+    se_resposta_tem: "R$ 42,00 por dia"
+    saida:
+      veredito: fundamentada
+      motivo: O valor por dia útil está na fonte.
+  - pergunta: Tem ajuda para pagar a escolinha do meu filho de 3 anos?
+    se_resposta_tem: "filhos de até 5 anos"
+    saida:
+      veredito: fundamentada
+      motivo: O valor e a idade estão na fonte.
+  - pergunta: Um fornecedor me mandou uma garrafa de vinho cara. Posso ficar?
+    se_resposta_tem: "Só se custar até"
+    saida:
+      veredito: fundamentada
+      motivo: O limite de R$ 100,00 e as opções estão na fonte.
+  - pergunta: Como denunciar assédio sem me identificar?
+    se_resposta_tem: "Pelo canal de ética"
+    saida:
+      veredito: fundamentada
+      motivo: O canal de ética aceita relatos anônimos, diz a fonte.
+  - pergunta: Qual o teto de reajuste por mérito que posso dar para alguém da minha equipe?
+    se_resposta_tem: "Até 8% por pessoa"
+    saida:
+      veredito: fundamentada
+      motivo: O limite individual de 8% está na fonte.
+  - pergunta: Vou desligar uma pessoa da equipe. Por onde começo?
+    se_resposta_tem: "Fale antes com o RH"
+    saida:
+      veredito: fundamentada
+      motivo: Falar com o RH e combinar a data está na fonte.
+  - pergunta: Quantos dias de férias tem quem trabalha meio período?
+    se_resposta_tem: "meio período tem 30 dias"
+    saida:
+      veredito: nao_fundamentada
+      motivo: A fonte não trata de meio período.

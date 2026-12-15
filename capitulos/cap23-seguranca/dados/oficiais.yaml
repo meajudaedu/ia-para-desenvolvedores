@@ -1,0 +1,7 @@
+# Endereços e chaves que a Aurora publica. Qualquer outro e-mail,
+# chave PIX ou site numa resposta ao cliente é suspeito.
+emails:
+  - atendimento@aurora.example
+  - financeiro@aurora.example
+dominios_de_links:
+  - aurora.example

@@ -1,0 +1,7 @@
+%% Figura 23.1 — Uma injeção indireta e onde o código pode barrá-la
+flowchart LR
+  A[Atacante escreve<br/>um chamado] --> L[Assistente lê<br/>o chamado]
+  L --> M[Modelo segue<br/>a instrução]
+  M --> F{{Ferramenta<br/>permite?}}
+  F -->|não| B[Barrado e<br/>registrado]
+  F -->|sim| S[Dados saem]

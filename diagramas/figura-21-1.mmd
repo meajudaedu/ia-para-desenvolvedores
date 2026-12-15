@@ -1,0 +1,7 @@
+%% Figura 21.1 — O extrator e a pilha de provedores de uma empresa
+flowchart TB
+  D[Extrator do<br/>capítulo 10] --> C[Cache exato]
+  C --> R{{Roteador}}
+  R --> A1[OpenAI]
+  R --> A2[Anthropic]
+  R --> A3[Ollama local]

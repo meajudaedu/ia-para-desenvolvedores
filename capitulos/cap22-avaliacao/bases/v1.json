@@ -1,0 +1,38 @@
+{
+ "config": {
+  "prompt": "responder-com-fontes v1",
+  "embeddings": "local",
+  "reranker": true,
+  "limiar": 0.01
+ },
+ "recuperacao": {
+  "acerto@1": 20,
+  "acerto@4": 20,
+  "mrr": 1.0
+ },
+ "decisao": {
+  "respondiveis_respondidas": 19,
+  "recusas_certas": 8,
+  "erradas": [
+   "q16"
+  ]
+ },
+ "qualidade": {
+  "completas": 18,
+  "sem_fundamento": []
+ },
+ "latencia_ms": {
+  "p50": 2699.2,
+  "p95": 3399.5,
+  "recuperar_p50": 2698.9
+ },
+ "tokens": {
+  "chamadas": 20,
+  "entrada_media": 457.6,
+  "saida_media": 33.6
+ },
+ "totais": {
+  "respondiveis": 20,
+  "outras": 8
+ }
+}

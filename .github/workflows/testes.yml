@@ -30,6 +30,9 @@ jobs:
           - capitulos/cap18-frameworks
           - capitulos/cap19-mcp
           - capitulos/cap20-multiagentes
+          - capitulos/cap21-arquitetura
+          - capitulos/cap22-avaliacao
+          - capitulos/cap23-seguranca
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

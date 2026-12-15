@@ -37,7 +37,9 @@ def criar_assistente() -> Assistente:
     padrao = (LIMIAR_RERANKER if recuperador.reranker
               else LIMIAR_COSSENO)
     limiar = float(os.environ.get("AURORA_RAG_LIMIAR", padrao))
-    prompt = carregar_prompt("responder-com-fontes")
+    # Versão fixa: uma versão nova só entra depois de passar
+    # pela suíte de avaliação (capítulo 22).
+    prompt = carregar_prompt("responder-com-fontes", 1)
     if os.environ.get("AURORA_PROVEDOR", "simulado") == "simulado":
         provedor, modelo = provedor_gravado(prompt), "gravado"
     else:

@@ -259,3 +259,42 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 20 (9 testes), demandas D-42 e D-43 | executado e validado (roteiros escritos à mão) |
 | Lab 20 com modelos reais | revisado sem execução (sem chave de API) |
 | A2A | descrito a partir das fontes oficiais, sem execução |
+
+## Parte VII, primeira sessão (capítulos 21 a 23) — 15/12/2026
+
+- **Ambiente:** Python 3.14.6, CPU, sem GPU e sem chave de API. Versões do PyPI em 15/12/2026:
+  openai 3.69.1, anthropic 2.21.0, opentelemetry-sdk 1.46.1; Jaeger 2.14.0 em contêiner;
+  imagem `python:3.14-slim` para o contêiner isolado. Os modelos de embeddings e o reranker
+  do cap. 13 foram usados a partir de cópias locais.
+- **Fontes consultadas em 15/12/2026:** convenções semânticas de GenAI do OpenTelemetry;
+  OWASP Top 10 for LLM Applications 2026 (3 de agosto de 2026); OWASP Top 10 for Agentic
+  Applications 2026 (9 de dezembro de 2025); ficha de tramitação do PL 2.338/2023 na Câmara;
+  texto da LGPD no Planalto. A situação do PL no livro é a desta data.
+- **Cap. 21, Lab 21:** o extrator do cap. 10 roda sem mudanças atrás de uma pilha por empresa
+  (cache exato, roteador com reserva e disjuntor, adaptadores OpenAI, Anthropic e Ollama). Os
+  adaptadores rodaram de verdade contra servidores HTTP falsos (`httpx.MockTransport`) com
+  respostas escritas à mão no formato de cada API. O cache semântico rodou com o embedder
+  simulado e com o MiniLM do cap. 13; os números do texto vêm dessas execuções. A nova tentativa
+  continua em `aurora_ia.retry`, fora dos adaptadores (que usam `max_retries=0`).
+- **Cap. 22, Lab 22:** suíte de avaliação do assistente do cap. 14 sobre 28 perguntas, com
+  recuperação real (embeddings e reranker locais) e respostas das versões 1 e 2 do prompt
+  escritas à mão, com erros postos de propósito. O juiz é um prompt versionado
+  (`juiz-fundamentacao` v1) com vereditos gravados à mão. Os rastros foram exportados de verdade
+  para o Jaeger. O `montagem.py` do cap. 14 passou a fixar a versão 1 do prompt, para que a v2
+  não mude o capítulo 14.
+- **Cap. 23, Lab 23:** sete ataques contra o assistente de atendimento, com um "modelo" que é um
+  roteiro escrito à mão e obedece a toda instrução que lê. Dados fictícios e domínios
+  `.example`; nenhum e-mail sai, o laboratório só registra o que teria saído. O contêiner
+  isolado rodou de verdade com Docker.
+- **Diagramas:** fontes das figuras 21.1, 22.1 e 23.1 em `diagramas/`.
+- **Caps. 24 e 25:** ficam para a segunda sessão da Parte VII.
+
+| Item | Situação |
+| --- | --- |
+| Lab 21 (16 testes), troca de provedor, falhas, duas empresas | executado e validado (respostas escritas à mão) |
+| Lab 21, cache semântico com MiniLM | executado e validado |
+| Lab 21 com provedores reais | revisado sem execução (sem chave de API) |
+| Lab 22 (9 testes), suíte com v1 e v2, portão, Jaeger | executado e validado (respostas e juiz escritos à mão) |
+| Lab 22 com modelo real e juiz real | revisado sem execução (sem chave de API) |
+| Lab 23 (22 testes), ataques, matriz, detector, contêiner | executado e validado (roteiros escritos à mão) |
+| Lab 23 contra um modelo real | não feito; o roteiro é o pior caso de propósito |

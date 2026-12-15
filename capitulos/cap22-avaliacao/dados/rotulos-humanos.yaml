@@ -1,0 +1,26 @@
+# Rótulos humanos de fundamentação para as respostas da versão 2.
+# true: a resposta está correta e cada afirmação está nas fontes.
+# Escritos à mão para o capítulo 22, como faria a revisora do RH
+# (Sônia) lendo resposta e manual lado a lado.
+v2:
+  q01: true
+  q02: true
+  q03: true
+  q04: true
+  q05: true
+  q06: false   # o manual diz seis meses
+  q07: true
+  q08: true
+  q09: true
+  q10: true    # certa; só a primeira frase está sem citação
+  q11: true
+  q12: true
+  q13: false   # "úteis" não está no manual
+  q14: true
+  q15: true
+  q16: true
+  q17: true
+  q18: true
+  q19: true
+  q20: true
+  q28: false   # o manual não trata de meio período

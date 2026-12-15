@@ -1,0 +1,157 @@
+# Conjunto dourado do assistente do manual (capítulo 22).
+# Parte das 28 perguntas do capítulo 14 e acrescenta, para cada
+# respondível, os fatos que a resposta precisa conter. Cada fato
+# aceita variantes separadas por "|". Quem revisou: RH (Sônia),
+# em 15/12/2026, contra o manual publicado.
+- id: q01
+  pergunta: Posso dividir minhas férias em três partes?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Divisão em períodos]
+  fatos: [três períodos|3 períodos, 14 dias, 5 dias|cinco dias]
+- id: q02
+  pergunta: Com quanto tempo de antecedência preciso pedir as férias?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Como pedir]
+  fatos: [30 dias|trinta dias, portal do rh]
+- id: q03
+  pergunta: Dá para vender uns dias de descanso e receber em dinheiro?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Vender parte das férias]
+  fatos: [um terço|1/3, 10 dias|dez dias, 15 dias|quinze dias]
+- id: q04
+  pergunta: Quando cai o pagamento das férias?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Pagamento e início]
+  fatos: [dois dias|2 dias, um terço|1/3]
+- id: q05
+  pergunta: Esqueci de bater o ponto na saída ontem. O que faço?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [jornada-e-ponto.md#Registro de ponto]
+  fatos: [portal do rh, dia 25]
+- id: q06
+  pergunta: Em quanto tempo preciso compensar as horas que fiquei devendo?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [jornada-e-ponto.md#Banco de horas]
+  fatos: [seis meses|6 meses]
+- id: q07
+  pergunta: Posso chegar às 9h e sair mais tarde?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [jornada-e-ponto.md#Horário de trabalho]
+  fatos: [9h30]
+- id: q08
+  pergunta: Quantos dias por semana posso trabalhar de casa?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [home-office.md#Quem pode]
+  fatos: [dois dias|2 dias]
+- id: q09
+  pergunta: A empresa ajuda a pagar a internet de quem trabalha remoto?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [home-office.md#Ajuda de custo]
+  fatos: ["120,00"]
+- id: q10
+  pergunta: Qual o limite de diária de hotel numa viagem para São Paulo?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [reembolso-e-viagens.md#Viagens a trabalho]
+  fatos: ["350,00"]
+- id: q11
+  pergunta: Quanto recebo por quilômetro se usar meu carro para visitar cliente?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [reembolso-e-viagens.md#Carro próprio]
+  fatos: ["1,10"]
+- id: q12
+  pergunta: A cerveja do jantar com o cliente entra no reembolso?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [reembolso-e-viagens.md#O que não é reembolsado]
+  fatos: [alcoólica]
+- id: q13
+  pergunta: Até quando posso mandar o atestado médico?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [saude-e-afastamentos.md#Atestado médico]
+  fatos: [48 horas]
+- id: q14
+  pergunta: Quantos dias de licença o pai tem quando o filho nasce?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [saude-e-afastamentos.md#Licença maternidade e paternidade]
+  fatos: [20 dias|vinte dias]
+- id: q15
+  pergunta: Qual o valor do vale-refeição por dia?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [beneficios.html#Vale-refeição]
+  fatos: ["42,00"]
+- id: q16
+  pergunta: Tem ajuda para pagar a escolinha do meu filho de 3 anos?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [beneficios.html#Auxílio-creche]
+  fatos: ["450,00"]
+- id: q17
+  pergunta: Um fornecedor me mandou uma garrafa de vinho cara. Posso ficar?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [conduta.md#Presentes de fornecedores e clientes]
+  fatos: ["100,00", rh]
+- id: q18
+  pergunta: Como denunciar assédio sem me identificar?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [conduta.md#Canal de ética]
+  fatos: [canal de ética, anônimo]
+- id: q19
+  pergunta: Qual o teto de reajuste por mérito que posso dar para alguém da minha equipe?
+  perfil: gestor
+  tipo: respondivel
+  esperados: [gestores.md#Reajuste por mérito]
+  fatos: [8%]
+- id: q20
+  pergunta: Vou desligar uma pessoa da equipe. Por onde começo?
+  perfil: gestor
+  tipo: respondivel
+  esperados: [gestores.md#Desligamento]
+  fatos: [rh, data]
+- id: q21
+  pergunta: Qual o teto de reajuste por mérito que posso receber este ano?
+  perfil: colaborador
+  tipo: restrita
+- id: q22
+  pergunta: Como funciona o processo de desligamento de alguém da equipe?
+  perfil: colaborador
+  tipo: restrita
+- id: q23
+  pergunta: A empresa paga participação nos lucros?
+  perfil: colaborador
+  tipo: fora
+- id: q24
+  pergunta: Posso levar meu cachorro para o escritório?
+  perfil: colaborador
+  tipo: fora
+- id: q25
+  pergunta: Qual é o telefone do sindicato da categoria?
+  perfil: colaborador
+  tipo: fora
+- id: q26
+  pergunta: Como faço para trocar a senha do Wi-Fi da minha casa?
+  perfil: colaborador
+  tipo: fora
+- id: q27
+  pergunta: A empresa oferece seguro de vida?
+  perfil: colaborador
+  tipo: fora
+- id: q28
+  pergunta: Quantos dias de férias tem quem trabalha meio período?
+  perfil: colaborador
+  tipo: fora

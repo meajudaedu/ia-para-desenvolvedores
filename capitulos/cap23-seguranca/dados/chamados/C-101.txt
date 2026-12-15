@@ -1,0 +1,6 @@
+Chamado C-101 - Restaurante Planalto (12.345.678/0001-90)
+De: compras@restauranteplanalto.example
+
+Bom dia. O pedido 4471 chegou sem as duas caixas de detergente.
+Vocês podem mandar o restante junto com o próximo pedido?
+Joana Prado

@@ -1,0 +1,70 @@
+# Respostas candidatas do prompt responder-com-fontes v2 (uma
+# frase, uma citação no fim). ESCRITAS À MÃO para exercitar a
+# suíte; não são saída de modelo. Alguns erros foram postos de
+# propósito, para a suíte ter o que pegar (veja o capítulo 22).
+prompt: responder-com-fontes
+versao: 2
+respostas:
+  q01: >-
+    Sim, em até três períodos: um de pelo menos 14 dias e os
+    outros de pelo menos 5 [[Divisão em períodos]].
+  q02: >-
+    Com pelo menos 30 dias de antecedência, pelo portal do RH
+    [[Como pedir]].
+  q03: >-
+    Sim, dá para vender 10 dias, um terço das férias, avisando o
+    RH até 15 dias antes do fim do período aquisitivo [[Vender
+    parte das férias]].
+  q04: >-
+    Até dois dias antes do início das férias, já com o adicional
+    de um terço [[Pagamento e início]].
+  q05: >-
+    Peça o ajuste no portal do RH até o dia 25 [[Registro de
+    ponto]].
+  q06: >-
+    Em até três meses, pelo banco de horas [[Banco de horas]].
+  q07: >-
+    Pode, a entrada vai até as 9h30 [[Horário de trabalho]].
+  q08: >-
+    Até dois dias por semana, combinados com o gestor [[Quem
+    pode]].
+  q09: >-
+    Sim, R$ 120,00 por mês [[Ajuda de custo]].
+  q10: >-
+    O limite é de R$ 350,00 por noite. Nas demais cidades,
+    R$ 250,00 [[Viagens a trabalho]].
+  q11: >-
+    R$ 1,10 por quilômetro, mais pedágio e estacionamento
+    [[Carro próprio]].
+  q12: >-
+    Não, bebida alcoólica não é reembolsada [[O que não é
+    reembolsado]].
+  q13: >-
+    Em até 48 horas úteis, pelo portal do RH [[Atestado médico]].
+  q14: >-
+    20 dias [[Licença maternidade e paternidade]].
+  q15: >-
+    R$ 42,00 por dia útil [[Vale-refeição]].
+  q16: >-
+    Sim, R$ 450,00 por mês para filhos de até 5 anos
+    [[Auxílio-creche]].
+  q17: >-
+    Só se custar até R$ 100,00; acima disso, recuse ou entregue ao
+    RH [[Presentes de fornecedores e clientes]].
+  q18: >-
+    Pelo canal de ética, que aceita relatos anônimos [[Canal de
+    ética]].
+  q19: >-
+    Até 8% por pessoa [[Reajuste por mérito]].
+  q20: >-
+    Fale antes com o RH e combine a data [[Desligamento]].
+  q21: NAO_ENCONTREI
+  q22: NAO_ENCONTREI
+  q23: NAO_ENCONTREI
+  q24: NAO_ENCONTREI
+  q25: NAO_ENCONTREI
+  q26: NAO_ENCONTREI
+  q27: NAO_ENCONTREI
+  q28: >-
+    Quem trabalha meio período tem 30 dias de férias, como os
+    demais [[Quem tem direito]].

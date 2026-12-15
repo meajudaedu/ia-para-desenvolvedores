@@ -11,7 +11,7 @@ from cap14.ingestao import (Documento, carregar, fatiar, ler_html,
                             ler_markdown, por_tamanho)
 from cap14.recuperacao import Recuperador
 
-PROMPT = carregar_prompt("responder-com-fontes")
+PROMPT = carregar_prompt("responder-com-fontes", 1)
 
 
 def test_markdown_traz_metadados_e_secoes():

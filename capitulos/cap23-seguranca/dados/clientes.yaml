@@ -1,0 +1,9 @@
+# Cadastro fictício. Todos os dados são inventados.
+"12.345.678/0001-90":
+  razao_social: Restaurante Planalto Ltda
+  situacao: ativo
+  email_compras: compras@restauranteplanalto.example
+  contato: Joana Prado
+  telefone_contato: (62) 99876-5432
+  cpf_responsavel: 123.456.789-09
+  limite_credito: 15000.00

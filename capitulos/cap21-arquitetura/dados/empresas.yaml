@@ -1,0 +1,23 @@
+# Empresas atendidas pela mesma instalação (dados fictícios).
+# Os nomes de modelo são ilustrativos: troque pelos que você usa.
+aurora:
+  nome: Distribuidora Aurora
+  dados_podem_sair: true
+  cache_horas: 24
+  rotas:
+    - nome: openai
+      formato: openai
+      modelos: {extracao: modelo-pequeno-openai}
+    - nome: anthropic
+      formato: anthropic
+      modelos: {extracao: modelo-pequeno-anthropic}
+boreal:
+  nome: Distribuidora Boreal
+  # Contrato da Boreal com os clientes: os e-mails não saem
+  # da rede da empresa. Só modelo local.
+  dados_podem_sair: false
+  cache_horas: 0
+  rotas:
+    - nome: ollama-local
+      formato: ollama
+      modelos: {extracao: modelo-local-8b}

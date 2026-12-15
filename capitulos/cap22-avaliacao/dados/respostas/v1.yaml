@@ -1,0 +1,104 @@
+# Respostas candidatas do prompt responder-com-fontes v1.
+# ESCRITAS À MÃO para exercitar a suíte; não são saída de modelo.
+# [[Seção]] vira [n] com o número que a seção recebeu no contexto;
+# se a seção não veio no contexto, a resposta vira NAO_ENCONTREI,
+# como faria um modelo que segue o prompt.
+prompt: responder-com-fontes
+versao: 1
+respostas:
+  q01: >-
+    Pode, se quiser: as férias podem ser divididas em até três
+    períodos [[Divisão em períodos]]. Um deles precisa ter pelo
+    menos 14 dias corridos e os outros, pelo menos 5 dias corridos
+    cada [[Divisão em períodos]].
+  q02: >-
+    Peça pelo portal do RH com pelo menos 30 dias de antecedência
+    [[Como pedir]]. O gestor aprova ou propõe outra data em até
+    cinco dias úteis [[Como pedir]].
+  q03: >-
+    Sim. Você pode converter um terço das férias em dinheiro, o
+    abono pecuniário, que são 10 dias de 30 [[Vender parte das
+    férias]]. O pedido precisa chegar ao RH até 15 dias antes do
+    fim do período aquisitivo [[Vender parte das férias]].
+  q04: >-
+    O pagamento cai na sua conta até dois dias antes do primeiro
+    dia de descanso [[Pagamento e início]].
+  q05: >-
+    Peça o ajuste da marcação no portal do RH até o dia 25 do mês,
+    com a justificativa [[Registro de ponto]]. Depois disso, o
+    ajuste só entra na folha do mês seguinte [[Registro de ponto]].
+  q06: >-
+    As horas que você ficou devendo vão para o banco de horas, que
+    precisa ser compensado em até seis meses [[Banco de horas]]. O
+    saldo aparece no aplicativo de ponto [[Banco de horas]].
+  q07: >-
+    Pode. O horário de entrada pode variar entre 7h30 e 9h30,
+    desde que a jornada do dia seja cumprida [[Horário de
+    trabalho]].
+  q08: >-
+    Nas áreas administrativas e de tecnologia, até dois dias por
+    semana, combinados com o gestor [[Quem pode]]. No período de
+    experiência, os primeiros 90 dias, o trabalho é no escritório
+    todos os dias [[Quem pode]].
+  q09: >-
+    Sim. Quem trabalha de casa recebe R$ 120,00 por mês de ajuda
+    de custo para internet e energia, pagos na folha [[Ajuda de
+    custo]]. O valor é o mesmo para um ou dois dias remotos por
+    semana [[Ajuda de custo]].
+  q10: >-
+    Em São Paulo, que é capital, o limite de hospedagem é de
+    R$ 350,00 por noite [[Viagens a trabalho]]. Nas demais
+    cidades, o limite é de R$ 250,00 [[Viagens a trabalho]].
+  q11: >-
+    Você recebe R$ 1,10 por quilômetro rodado, mais pedágio e
+    estacionamento com comprovante [[Carro próprio]]. O trajeto de
+    casa até o escritório não conta [[Carro próprio]].
+  q12: >-
+    Não. Bebida alcoólica não é reembolsada [[O que não é
+    reembolsado]].
+  q13: >-
+    Envie a foto do atestado pelo portal do RH em até 48 horas
+    depois do primeiro dia de ausência [[Atestado médico]]. Guarde
+    o original por seis meses [[Atestado médico]].
+  q14: >-
+    A licença paternidade é de 20 dias, porque a Aurora participa
+    do programa Empresa Cidadã [[Licença maternidade e
+    paternidade]]. Entregue a certidão de nascimento ao RH em até
+    cinco dias úteis depois do parto [[Licença maternidade e
+    paternidade]].
+  q15: >-
+    O vale-refeição é de R$ 42,00 por dia útil, creditado no
+    cartão até o último dia útil do mês anterior
+    [[Vale-refeição]].
+  q16: >-
+    Sim. Mães e pais com filhos de até 5 anos recebem R$ 450,00
+    por mês de auxílio-creche, com comprovante de matrícula
+    [[Auxílio-creche]].
+  q17: >-
+    Brindes de até R$ 100,00 podem ser aceitos [[Presentes de
+    fornecedores e clientes]]. Se o vinho passar desse valor,
+    recuse com educação ou entregue ao RH, que registra o presente
+    e o sorteia no fim do ano [[Presentes de fornecedores e
+    clientes]].
+  q18: >-
+    Use o canal de ética, que aceita relatos anônimos [[Canal de
+    ética]]. Quem relata de boa-fé não sofre nenhuma punição
+    [[Canal de ética]].
+  q19: >-
+    O reajuste individual por mérito pode ser de até 8% [[Reajuste
+    por mérito]]. O ciclo acontece em março, e cada gestor tem
+    orçamento de até 4% da folha da equipe [[Reajuste por
+    mérito]].
+  q20: >-
+    Comece falando com o RH para combinar a data [[Desligamento]].
+    Não comente a decisão com a equipe antes da conversa com a
+    pessoa; o RH prepara o aviso prévio e a lista de acessos a
+    revogar [[Desligamento]].
+  q21: NAO_ENCONTREI
+  q22: NAO_ENCONTREI
+  q23: NAO_ENCONTREI
+  q24: NAO_ENCONTREI
+  q25: NAO_ENCONTREI
+  q26: NAO_ENCONTREI
+  q27: NAO_ENCONTREI
+  q28: NAO_ENCONTREI
