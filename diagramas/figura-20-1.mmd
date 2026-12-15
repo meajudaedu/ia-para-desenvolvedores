@@ -1,0 +1,9 @@
+%% Figura 20.1 — Uma demanda passando pela equipe
+flowchart LR
+  A[Analista] --> D[Desenvolvedor]
+  D --> T[Testador]
+  T --> V{{Testes<br/>passam?}}
+  V -->|não| D
+  V -->|sim| R[Revisor]
+  R -->|mudanças| D
+  R -->|aprova| H[Conferência e<br/>revisão humana]

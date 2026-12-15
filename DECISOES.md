@@ -224,4 +224,38 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 17 (16 testes) e os três chamados com roteiros | executado e validado |
 | Lab 18 (12 testes), três versões e aprovação em outro processo | executado e validado |
 | Labs 17 e 18 com modelo real | revisado sem execução (sem chave de API) |
-| Caps. 19 e 20 (MCP e multiagentes) | não escritos; ficam para a próxima sessão |
+| Caps. 19 e 20 (MCP e multiagentes) | escritos na segunda sessão (abaixo) |
+
+## Parte VI, segunda sessão (capítulos 19 e 20) — 15/12/2026
+
+- **Ambiente:** o mesmo da primeira sessão (Python 3.14.6, CPU, sem GPU e sem chave de API).
+  Versões do PyPI em 15/12/2026: mcp 2.3.0, uvicorn 0.57.0, a2a-sdk 1.4.1 (só citado).
+- **Fontes consultadas em 15/12/2026:** especificação MCP 2026-07-28 (changelog, transportes e
+  autorização) e o anúncio da revisão no blog do protocolo; página do SDK Python; anúncio da
+  Linux Foundation sobre o A2A 1.0 (9 de abril de 2026); texto da Anthropic sobre o sistema de
+  pesquisa com vários agentes (13 de junho de 2025), de onde vêm os números de 4 e 15 vezes mais
+  tokens citados no cap. 20.
+- **Cap. 19, Lab 19:** servidor MCP do ERP sobre as ferramentas do `cap11`, com `MCPServer`
+  (o antigo FastMCP), transporte HTTP sem estado, verificação de token pelo SDK e dois escopos
+  (`erp:ler` e `pedidos:solicitar`). A aprovação de pedidos continua fora do servidor. O
+  `porteiro.py` recusa no HTTP (403 `insufficient_scope`) a chamada de ferramenta sem o escopo,
+  lendo o cabeçalho `Mcp-Name`. O emissor de tokens é um arquivo local (`tokens.json`, com hash),
+  no lugar de um servidor de autorização OAuth de verdade; o texto diz isso. O assistente do
+  passo 7 usa roteiros escritos à mão. A sessão HTTP com `curl` e o cliente de teste rodaram de
+  verdade e as saídas do livro vêm dessas execuções.
+- **Cap. 20, Lab 20:** equipe de quatro especialistas (analista, desenvolvedor, testador e
+  revisor) coordenada por código, sobre um repositório Git copiado de `src/cap20/projeto/`. Os
+  commits, os testes, as recusas da oficina, o `estado.json` e o `rastro.jsonl` são reais; os
+  passos dos especialistas vêm de roteiros escritos à mão (`roteiros.py`), um por demanda, papel
+  e rodada. Tokens são estimativas do provedor simulado. Nada é mesclado em `main`, nenhum
+  remoto é configurado e nada é enviado.
+- **Diagramas:** fontes das figuras 19.1 e 20.1 em `diagramas/`.
+
+| Item | Situação |
+| --- | --- |
+| Lab 19 (12 testes), sessão HTTP com 401, 403 e recursos | executado e validado |
+| Lab 19, assistente com os dois tokens | executado e validado (roteiros escritos à mão) |
+| Lab 19 com servidor de autorização OAuth real e modelo real | revisado sem execução |
+| Lab 20 (9 testes), demandas D-42 e D-43 | executado e validado (roteiros escritos à mão) |
+| Lab 20 com modelos reais | revisado sem execução (sem chave de API) |
+| A2A | descrito a partir das fontes oficiais, sem execução |

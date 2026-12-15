@@ -20,3 +20,9 @@ capitulos/cap16-workflows/n8n/credenciais.json
 capitulos/cap17-agentes/rastros/
 capitulos/cap18-frameworks/rastros/
 capitulos/cap18-frameworks/checkpoints.sqlite
+
+# Laboratório 19: tokens emitidos (só os hashes, mas são credenciais)
+capitulos/cap19-mcp/tokens.json
+
+# Laboratório 20: repositório e rastros criados pela equipe
+capitulos/cap20-multiagentes/trabalho/

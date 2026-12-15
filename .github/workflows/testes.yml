@@ -28,6 +28,8 @@ jobs:
           - capitulos/cap16-workflows
           - capitulos/cap17-agentes
           - capitulos/cap18-frameworks
+          - capitulos/cap19-mcp
+          - capitulos/cap20-multiagentes
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

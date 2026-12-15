@@ -1,0 +1,9 @@
+%% Figura 19.1 — Host, clientes e servidores MCP na Aurora
+flowchart LR
+  P[Pessoa] --> H[Host: assistente<br/>comercial]
+  H <--> M[Modelo]
+  H --> C1[Cliente 1]
+  H --> C2[Cliente 2]
+  C1 <-->|MCP sobre HTTP<br/>com token| S1[Servidor<br/>erp-aurora]
+  C2 <-->|MCP sobre STDIO| S2[Servidor local<br/>de arquivos]
+  S1 --> E[(ERP)]
