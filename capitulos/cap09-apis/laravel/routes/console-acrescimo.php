@@ -1,5 +1,3 @@
-})->purpose('Display an inspiring quote');
-
 Artisan::command('aurora:chave {empresa} {usuario}',
     function (string $empresa, string $usuario) {
         $chave = 'aur_'.Illuminate\Support\Str::random(43);
