@@ -1,0 +1,133 @@
+# Perguntas de avaliação da busca (capítulo 13).
+# parafrase: a pergunta usa palavras diferentes das do documento.
+# literal: a pergunta traz um código, comando ou termo exato.
+# esperados: trechos aceitos como resposta (arquivo#seção).
+
+- pergunta: Como é calculada a remuneração variável de quem
+    vende dentro da empresa?
+  tipo: parafrase
+  esperados: [comissao.md#Vendedor interno]
+- pergunta: Quanto ganha a mais o vendedor externo autônomo quando passa bem da meta?
+  tipo: parafrase
+  esperados: [comissao.md#Representante]
+- pergunta: O cliente pagou duas semanas depois do vencimento. Muda o que o vendedor recebe?
+  tipo: parafrase
+  esperados: [comissao.md#Atraso no pagamento do cliente]
+- pergunta: Posso subir uma versão nova do sistema numa sexta
+    à noite?
+  tipo: parafrase
+  esperados: [tecnica/deploy.md#Janela de deploy]
+- pergunta: A versão que acabou de ir ao ar está dando problema. Como desfaço?
+  tipo: parafrase
+  esperados: [tecnica/deploy.md#Rollback]
+- pergunta: De quanto em quanto tempo se faz cópia de segurança do banco e por quanto tempo ela fica guardada?
+  tipo: parafrase
+  esperados: [tecnica/banco-de-dados.md#Backup e restauração]
+- pergunta: Dá para recuperar os dados como estavam ontem às 15h?
+  tipo: parafrase
+  esperados: [tecnica/banco-de-dados.md#Backup e restauração]
+- pergunta: Onde devo rodar um relatório pesado para não atrapalhar quem está vendendo?
+  tipo: parafrase
+  esperados: [tecnica/banco-de-dados.md#Réplica de leitura]
+- pergunta: Minha consulta foi interrompida depois de alguns segundos. Por quê?
+  tipo: parafrase
+  esperados: [tecnica/banco-de-dados.md#Conexões]
+- pergunta: O vendedor tentou fechar uma venda e o sistema disse que o comprador está devendo. O que aconteceu?
+  tipo: parafrase
+  esperados: [tecnica/erros-da-api.md#ERR-CRED-403, politica-de-credito.md#Títulos atrasados]
+- pergunta: A integração mandou o mesmo pedido duas vezes por causa de uma queda de rede. Vai sair pedido em dobro?
+  tipo: parafrase
+  esperados: [tecnica/erros-da-api.md#ERR-PED-409]
+- pergunta: Não tem mercadoria suficiente em Goiânia para o pedido. O que a resposta da API informa?
+  tipo: parafrase
+  esperados: [tecnica/erros-da-api.md#ERR-EST-409]
+- pergunta: Por quanto tempo a mercadoria fica separada para um pedido que ainda não foi faturado?
+  tipo: parafrase
+  esperados: [tecnica/estoque-e-reservas.md#Reserva]
+- pergunta: Quem autoriza corrigir a quantidade de um produto fora da contagem semestral?
+  tipo: parafrase
+  esperados: [tecnica/estoque-e-reservas.md#Inventário]
+- pergunta: Um processamento em segundo plano falhou várias vezes seguidas. Para onde ele vai?
+  tipo: parafrase
+  esperados: [tecnica/filas-e-jobs.md#Tentativas e fila de mortos]
+- pergunta: Como garantir que o faturamento não emita duas notas se o processo rodar de novo?
+  tipo: parafrase
+  esperados: [tecnica/filas-e-jobs.md#Idempotência]
+- pergunta: O que acontece com a emissão da nota quando o sistema da Receita estadual está fora do ar?
+  tipo: parafrase
+  esperados: [tecnica/integracoes.md#Nota fiscal eletrônica]
+- pergunta: Como a empresa confirma que um cliente pagou por Pix?
+  tipo: parafrase
+  esperados: [tecnica/integracoes.md#Bancos e boletos]
+- pergunta: Como sabemos que uma notificação da transportadora é verdadeira?
+  tipo: parafrase
+  esperados: [tecnica/integracoes.md#Transportadoras]
+- pergunta: Posso registrar o CNPJ do cliente no log para facilitar a investigação?
+  tipo: parafrase
+  esperados: [tecnica/observabilidade.md#Logs, padroes-de-codigo.md#Logs]
+- pergunta: Quando o sistema avisa a equipe que a lentidão passou do aceitável?
+  tipo: parafrase
+  esperados: [tecnica/observabilidade.md#Alertas]
+- pergunta: O site dos clientes caiu às 3 da manhã. Em quanto tempo alguém precisa reagir?
+  tipo: parafrase
+  esperados: [tecnica/plantao-e-incidentes.md#Severidade]
+- pergunta: Resolvemos uma pane grave. O que precisa ser feito nos dias seguintes?
+  tipo: parafrase
+  esperados: [tecnica/plantao-e-incidentes.md#Depois do incidente]
+- pergunta: Quem fala com os clientes enquanto o sistema está com problema?
+  tipo: parafrase
+  esperados: [tecnica/plantao-e-incidentes.md#Durante o incidente]
+- pergunta: Preciso olhar uma tabela direto no banco de produção. Como consigo permissão?
+  tipo: parafrase
+  esperados: [tecnica/acesso-e-segredos.md#Acesso a produção]
+- pergunta: Com que frequência as chaves dos fornecedores de modelos de linguagem são trocadas?
+  tipo: parafrase
+  esperados: [tecnica/acesso-e-segredos.md#Rotação]
+- pergunta: Onde guardo a senha do banco que o serviço novo vai usar?
+  tipo: parafrase
+  esperados: [tecnica/acesso-e-segredos.md#Cofre de segredos]
+- pergunta: Acabei de entrar na equipe. O que instalo para rodar o projeto na minha máquina?
+  tipo: parafrase
+  esperados: [tecnica/ambiente-local.md#Primeiro dia]
+- pergunta: Código escrito pelo assistente de IA precisa ser revisado do mesmo jeito?
+  tipo: parafrase
+  esperados: [tecnica/testes-e-qualidade.md#Revisão de código]
+- pergunta: Um teste falha de vez em quando sem motivo. Posso desativá-lo?
+  tipo: parafrase
+  esperados: [tecnica/testes-e-qualidade.md#Quando o CI falha]
+- pergunta: Posso usar uma cópia dos dados reais, com nomes trocados, nos testes?
+  tipo: parafrase
+  esperados: [tecnica/testes-e-qualidade.md#Dados de teste]
+- pergunta: Como ligar uma funcionalidade nova só para uma parte dos clientes?
+  tipo: parafrase
+  esperados: [tecnica/deploy.md#Feature flags]
+- pergunta: ERR-EST-409
+  tipo: literal
+  esperados: [tecnica/erros-da-api.md#ERR-EST-409]
+- pergunta: statement_timeout
+  tipo: literal
+  esperados: [tecnica/banco-de-dados.md#Conexões]
+- pergunta: CREATE INDEX CONCURRENTLY
+  tipo: literal
+  esperados: [tecnica/banco-de-dados.md#Índices]
+- pergunta: make reprocessar
+  tipo: literal
+  esperados: [tecnica/filas-e-jobs.md#Reprocessar]
+- pergunta: X-Request-Id
+  tipo: literal
+  esperados: [tecnica/observabilidade.md#Correlação de requisições]
+- pergunta: Idempotency-Key
+  tipo: literal
+  esperados: [tecnica/erros-da-api.md#ERR-PED-409]
+- pergunta: porta 5432 ocupada
+  tipo: literal
+  esperados: [tecnica/ambiente-local.md#Problemas comuns]
+- pergunta: ERR-PED-422 SKU inexistente
+  tipo: literal
+  esperados: [tecnica/erros-da-api.md#ERR-PED-422]
+- pergunta: arquivo CSV na pasta SFTP
+  tipo: literal
+  esperados: [tecnica/integracoes.md#Pedidos vindos do ERP do cliente]
+- pergunta: o que significa ERR-AUT-401
+  tipo: literal
+  esperados: [tecnica/erros-da-api.md#ERR-AUT-401]

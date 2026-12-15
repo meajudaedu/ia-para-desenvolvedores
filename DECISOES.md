@@ -135,3 +135,54 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 12, comparação com OCR (Tesseract 5.3.4) | executado com OCR real |
 | Validador de boleto | conferido com o leiaute de cobrança de um banco (v36) e exemplos sintéticos, não com boletos reais |
 | Labs 10 a 12 com modelo real | revisado sem execução (sem chave de API) |
+
+## Parte V (capítulos 13 a 15) — 14/12/2026
+
+- **Ambiente:** Python 3.14.11, PostgreSQL 18.7 com pgvector 1.0.0 (imagem `pgvector/pgvector:pg18`
+  no `compose.yaml`), CPU de 4 núcleos, sem GPU. Versões do PyPI em 14/12/2026: torch 2.15.0,
+  transformers 5.27.1, sentence-transformers 6.3.0, peft 0.22.0, pgvector 0.5.1, psycopg 3.3.10.
+- **Modelos locais:** o Hugging Face não estava acessível no ambiente de execução. Os três modelos
+  usados (`paraphrase-multilingual-MiniLM-L12-v2`, `paraphrase-multilingual-mpnet-base-v2` e
+  `bge-reranker-v2-m3`, todos Apache 2.0) foram copiados das imagens Docker oficiais de módulos da
+  Weaviate, que trazem os mesmos pesos, e apontados por caminho local
+  (`AURORA_EMBEDDINGS_MODELO`, `AURORA_RERANKER_MODELO`, `AURORA_MODELO_BASE`). O livro mostra os
+  nomes do Hugging Face, que é o que o leitor vai usar.
+- **Cap. 13, Lab 13:** documentação técnica fictícia em `aurora/documentos/tecnica/` (12
+  documentos, 75 trechos por seção). Embedders local, Ollama, OpenAI e simulado atrás da mesma
+  interface; nome do modelo gravado com cada vetor e mistura recusada. Busca por palavras (BM25),
+  vetorial, híbrida (RRF, k = 60) e com reranker; 42 perguntas com o trecho esperado, separadas em
+  paráfrase e literal. Experimento de HNSW com 50 mil vetores sintéticos (estruturados e
+  aleatórios), `ef_search` por `set_config` com parâmetro.
+- **Cap. 14, Lab 14:** manual do colaborador fictício em `aurora/documentos/manual/` (7 Markdown e
+  1 HTML, públicos `todos` e `gestores`). Público padrão `gestores` quando a meta falta (falha
+  fechada); filtro de perfil no `WHERE` das duas buscas; varredura iterativa `relaxed_order`;
+  assinatura com texto, público e data. Três portas para "não encontrei" (limiar, sinal
+  `NAO_ENCONTREI`, citação conferida). Limiares (0,01 com reranker, 0,45 sem) escolhidos com as
+  mesmas 28 perguntas da avaliação: os números são otimistas e o livro diz isso.
+- **Prompt novo:** `responder-com-fontes/v1`, travado em `versoes.lock`. As gravações **foram
+  escritas à mão** a partir das fontes recuperadas e não são saída de modelo; uma delas não tem
+  citação de propósito. Grave de novo com um modelo real.
+- **Cap. 15, Lab 15:** o plano editorial previa um laboratório com GPU gratuita. Como os limites
+  das GPUs gratuitas não são garantidos e este ambiente não tem GPU, o laboratório executável
+  ajusta com LoRA (PEFT, `r` = 8, `query` e `value`) um classificador de chamados sobre o
+  MiniLM multilíngue, na CPU, e o compara com TF-IDF, descrição das filas, embeddings congelados
+  e fine-tuning completo. Chamados sintéticos de 5 filas, com frases-modelo de teste separadas das
+  de treino; validação sorteada dentro do treino de propósito, para mostrar o vazamento. Três
+  sementes (80,5%, 80,5% e 89,0%) porque o resultado varia. O fine-tuning completo usou uma
+  configuração só (taxa 3e-5, 4 épocas), sem busca de hiperparâmetros.
+- **SFT generativo:** `receitas/sft_generativo.py` (TRL `SFTTrainer`, Qwen3-0.6B, LoRA `r` = 16,
+  `all-linear`) conferida com a documentação do TRL 1.20.0 e **não executada** (pede GPU). Os dois
+  JSONL têm um exemplo cada, só para mostrar o formato.
+- **Fatos de pgvector, embeddings da OpenAI, fine-tuning da OpenAI (em encerramento), Colab e TRL:**
+  páginas oficiais consultadas em 14/12/2026.
+- **Diagramas:** fontes Mermaid das figuras 13.1, 14.1, 14.2, 15.1 e 15.2 em `diagramas/`.
+
+| Item | Situação |
+| --- | --- |
+| Lab 13 (12 testes, com PostgreSQL) e avaliação com MiniLM e mpnet | executado e validado |
+| Lab 13, experimento HNSW (50 mil vetores) | executado e validado |
+| Lab 13, embeddings por Ollama e OpenAI | revisado sem execução (sem servidor nem chave) |
+| Lab 14 (15 testes, com PostgreSQL), avaliação e demonstração com gravações | executado e validado |
+| Lab 14 com modelo real | revisado sem execução (sem chave de API) |
+| Lab 15 (5 testes), comparação com 3 sementes e classificação com o adaptador | executado e validado, na CPU |
+| Lab 15, SFT generativo com TRL | revisado sem execução (sem GPU) |

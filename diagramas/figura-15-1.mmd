@@ -1,0 +1,8 @@
+%% Figura 15.1 — LoRA: o peso original congelado e um desvio pequeno
+flowchart LR
+  X[Entrada x] --> W[W congelada<br/>d × d]
+  X --> A[A treina<br/>r × d]
+  A --> B[B treina<br/>d × r]
+  W --> S((+))
+  B --> S
+  S --> Y[Saída]

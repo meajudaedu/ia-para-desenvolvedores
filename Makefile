@@ -1,5 +1,5 @@
 # Atalhos do repositório. Os laboratórios ganham alvos próprios conforme os capítulos são escritos.
-.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12
+.PHONY: test up up-local down lab-07 lab-08 lab-09 lab-10 lab-11 lab-12 lab-13 lab-14 lab-15
 
 test:
 	cd comum/python && uv run pytest -q
@@ -30,3 +30,12 @@ lab-11:
 
 lab-12:
 	cd capitulos/cap12-multimodal && uv run pytest -q
+
+lab-13:
+	cd capitulos/cap13-embeddings && uv run pytest -q
+
+lab-14:
+	cd capitulos/cap14-rag && uv run pytest -q
+
+lab-15:
+	cd capitulos/cap15-fine-tuning && uv run pytest -q

@@ -1,0 +1,44 @@
+# Respostas para o laboratório 14 sem chave de API.
+# origem: escrita à mão a partir das fontes que a recuperação
+# devolveu (MiniLM + bge-reranker-v2-m3), não geradas por modelo.
+# Grave de novo com um modelo real antes de confiar nelas.
+prompt_sha256: d1a0e0fb7466bd4c75e710114bc64130d27f3d010350238585b8205cef7c5fb4
+casos:
+  - pergunta: Posso dividir minhas férias em três partes?
+    resposta: >-
+      Pode, se quiser: as férias podem ser divididas em até três
+      períodos [1]. Um deles precisa ter pelo menos 14 dias
+      corridos e os outros, pelo menos 5 dias corridos cada [1].
+  - pergunta: >-
+      Qual o teto de reajuste por mérito que posso dar para
+      alguém da minha equipe?
+    resposta: >-
+      O reajuste individual por mérito pode ser de até 8% [1]. O
+      ciclo acontece em março, cada gestor tem orçamento de até
+      4% da folha da equipe e as propostas passam pelo RH antes
+      de serem comunicadas [1].
+  - pergunta: >-
+      Quantos dias de férias tem quem trabalha meio período?
+    resposta: NAO_ENCONTREI
+  - pergunta: >-
+      A empresa ajuda a pagar a internet de quem trabalha
+      remoto?
+    se_contexto_tem: "R$ 120,00"
+    resposta: >-
+      Sim. Quem trabalha de casa recebe R$ 120,00 por mês de ajuda
+      de custo para internet e energia, pagos na folha [1]. O
+      valor é o mesmo para um ou dois dias remotos por semana [1].
+  - pergunta: >-
+      A empresa ajuda a pagar a internet de quem trabalha
+      remoto?
+    se_contexto_tem: "R$ 150,00"
+    resposta: >-
+      Sim. Quem trabalha de casa recebe R$ 150,00 por mês de ajuda
+      de custo para internet e energia, pagos na folha [1]. O
+      valor é o mesmo para um ou dois dias remotos por semana [1].
+  - pergunta: >-
+      Quanto recebo por quilômetro se usar meu carro para
+      visitar cliente?
+    resposta: >-
+      Você recebe R$ 1,10 por quilômetro rodado, mais pedágio e
+      estacionamento com comprovante.

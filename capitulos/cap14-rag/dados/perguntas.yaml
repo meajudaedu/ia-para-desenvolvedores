@@ -1,0 +1,118 @@
+# Perguntas de avaliação do assistente do manual (capítulo 14).
+# tipo: respondivel (o manual responde para esse perfil),
+#       fora (o manual não trata do assunto) ou
+#       restrita (o assunto está só no guia do gestor).
+# esperados: seções que respondem (arquivo#seção).
+
+- pergunta: Posso dividir minhas férias em três partes?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Divisão em períodos]
+- pergunta: Com quanto tempo de antecedência preciso pedir as férias?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Como pedir]
+- pergunta: Dá para vender uns dias de descanso e receber em dinheiro?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Vender parte das férias]
+- pergunta: Quando cai o pagamento das férias?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [ferias.md#Pagamento e início]
+- pergunta: Esqueci de bater o ponto na saída ontem. O que faço?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [jornada-e-ponto.md#Registro de ponto]
+- pergunta: Em quanto tempo preciso compensar as horas que fiquei devendo?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [jornada-e-ponto.md#Banco de horas]
+- pergunta: Posso chegar às 9h e sair mais tarde?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [jornada-e-ponto.md#Horário de trabalho]
+- pergunta: Quantos dias por semana posso trabalhar de casa?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [home-office.md#Quem pode]
+- pergunta: A empresa ajuda a pagar a internet de quem trabalha remoto?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [home-office.md#Ajuda de custo]
+- pergunta: Qual o limite de diária de hotel numa viagem para São Paulo?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [reembolso-e-viagens.md#Viagens a trabalho]
+- pergunta: Quanto recebo por quilômetro se usar meu carro para visitar cliente?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [reembolso-e-viagens.md#Carro próprio]
+- pergunta: A cerveja do jantar com o cliente entra no reembolso?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [reembolso-e-viagens.md#O que não é reembolsado]
+- pergunta: Até quando posso mandar o atestado médico?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [saude-e-afastamentos.md#Atestado médico]
+- pergunta: Quantos dias de licença o pai tem quando o filho nasce?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [saude-e-afastamentos.md#Licença maternidade e paternidade]
+- pergunta: Qual o valor do vale-refeição por dia?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [beneficios.html#Vale-refeição]
+- pergunta: Tem ajuda para pagar a escolinha do meu filho de 3 anos?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [beneficios.html#Auxílio-creche]
+- pergunta: Um fornecedor me mandou uma garrafa de vinho cara. Posso ficar?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [conduta.md#Presentes de fornecedores e clientes]
+- pergunta: Como denunciar assédio sem me identificar?
+  perfil: colaborador
+  tipo: respondivel
+  esperados: [conduta.md#Canal de ética]
+- pergunta: Qual o teto de reajuste por mérito que posso dar para alguém da minha equipe?
+  perfil: gestor
+  tipo: respondivel
+  esperados: [gestores.md#Reajuste por mérito]
+- pergunta: Vou desligar uma pessoa da equipe. Por onde começo?
+  perfil: gestor
+  tipo: respondivel
+  esperados: [gestores.md#Desligamento]
+- pergunta: Qual o teto de reajuste por mérito que posso receber este ano?
+  perfil: colaborador
+  tipo: restrita
+  esperados: []
+- pergunta: Como funciona o processo de desligamento de alguém da equipe?
+  perfil: colaborador
+  tipo: restrita
+  esperados: []
+- pergunta: A empresa paga participação nos lucros?
+  perfil: colaborador
+  tipo: fora
+  esperados: []
+- pergunta: Posso levar meu cachorro para o escritório?
+  perfil: colaborador
+  tipo: fora
+  esperados: []
+- pergunta: Qual é o telefone do sindicato da categoria?
+  perfil: colaborador
+  tipo: fora
+  esperados: []
+- pergunta: Como faço para trocar a senha do Wi-Fi da minha casa?
+  perfil: colaborador
+  tipo: fora
+  esperados: []
+- pergunta: A empresa oferece seguro de vida?
+  perfil: colaborador
+  tipo: fora
+  esperados: []
+- pergunta: Quantos dias de férias tem quem trabalha meio período?
+  perfil: colaborador
+  tipo: fora
+  esperados: []

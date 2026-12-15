@@ -1,0 +1,11 @@
+%% Figura 14.2 — As três portas para "não encontrei"
+flowchart TD
+  P[Pergunta] --> R[Recuperação]
+  R --> L{{Melhor nota<br/>acima do limiar?}}
+  L -- não --> N[Não encontrei]
+  L -- sim --> M[Modelo gera]
+  M --> S{{Escreveu<br/>NAO_ENCONTREI?}}
+  S -- sim --> N
+  S -- não --> C{{Cita fontes<br/>que existem?}}
+  C -- não --> N
+  C -- sim --> OK[Resposta com fontes]

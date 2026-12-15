@@ -1,0 +1,35 @@
+[project]
+name = "cap13-embeddings"
+version = "0.1.0"
+description = "Laboratório 13: busca semântica na documentação técnica com PostgreSQL e pgvector"
+requires-python = ">=3.14"
+dependencies = [
+    "aurora-ia",
+    "cap08-context-engineering",
+    "numpy>=2.5",
+    "pyyaml>=6.0.3",
+    "psycopg[binary]>=3.3",
+    "pgvector>=0.5.1",
+]
+
+[project.optional-dependencies]
+# Modelo de embeddings e reranker locais (baixa o PyTorch, cerca de 3 GB)
+local = ["sentence-transformers>=6.3"]
+provedores = ["aurora-ia[provedores]"]
+
+[tool.uv.sources]
+aurora-ia = { path = "../../comum/python", editable = true }
+cap08-context-engineering = { path = "../cap08-context-engineering", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cap13"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

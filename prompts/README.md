@@ -26,3 +26,4 @@ Regras:
 | `revisar-diff` | 1, 2 | revisão de pull request em JSON |
 | `planejar-tarefa` | 1 | plano com critério de aceite |
 | `gerar-testes` | 1 | testes pytest a partir das regras |
+| `responder-com-fontes` | 1 | RAG com citação das fontes (laboratório 14) |

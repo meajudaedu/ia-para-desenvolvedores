@@ -1,0 +1,8 @@
+%% Figura 15.2 — Prompt, contexto, RAG e só então fine-tuning
+flowchart TD
+  P[Prompt bem escrito<br/>com exemplos] --> M1{{Bom o bastante<br/>no seu teste?}}
+  M1 -- sim --> F[Pare aqui]
+  M1 -- falta<br/>conhecimento --> C{{Cabe no<br/>contexto?}}
+  C -- sim --> D[Contexto direto<br/>com cache]
+  C -- não --> R[RAG]
+  M1 -- falta comportamento,<br/>formato ou custo --> T[Fine-tuning<br/>com LoRA]

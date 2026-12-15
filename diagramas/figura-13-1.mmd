@@ -1,0 +1,8 @@
+%% Figura 13.1 — Busca híbrida com reranking
+flowchart LR
+  P[Pergunta] --> B[Busca por<br/>palavras]
+  P --> V[Busca<br/>vetorial]
+  B -- 20 --> F[Fusão RRF]
+  V -- 20 --> F
+  F -- candidatos --> R[Reranker]
+  R -- 4 melhores --> S[Resposta<br/>ou contexto]

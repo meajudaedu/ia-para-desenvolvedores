@@ -22,6 +22,9 @@ jobs:
           - capitulos/cap10-respostas-estruturadas
           - capitulos/cap11-tool-calling
           - capitulos/cap12-multimodal
+          - capitulos/cap13-embeddings
+          - capitulos/cap14-rag
+          - capitulos/cap15-fine-tuning
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

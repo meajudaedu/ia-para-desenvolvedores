@@ -1,0 +1,15 @@
+%% Figura 14.1 — As duas metades do RAG
+flowchart LR
+  subgraph Indexação
+    D[Documentos] --> L[Leitura e<br/>metadados]
+    L --> C[Pedaços]
+    C --> E[Embeddings]
+    E --> B[(Base)]
+  end
+  subgraph Pergunta
+    Q[Pergunta e<br/>perfil] --> R[Recuperação<br/>com filtro]
+    B --> R
+    R --> K[Reranking<br/>e limiar]
+    K --> G[Modelo gera<br/>com citações]
+    G --> V[Conferência<br/>das citações]
+  end

@@ -1,0 +1,782 @@
+texto,fila
+"oi, SEFAZ fora e as notas estão em contingência alguém ajuda?",fiscal
+canhoto da entrega do Atacadão Serra não voltou alguém ajuda?,logistica
+"bom dia, a rota de amanhã de Brasília está sem motorista",logistica
+urgente: campanha de dezembro acumula com a faixa? pode ver?,comercial
+"bom dia, a fila de faturamento encheu, tem job na fila de mortos pode ver?",sistema
+"pessoal, a flag do novo checkout ligou para todo mundo",sistema
+"pessoal, a tela de títulos abre em branco alguém ajuda?",sistema
+"oi, rejeição na NF-e do pedido do Atacado Cerrado",fiscal
+"oi, pedido do Atacadão Serra caiu na trava de crédito, preciso de liberação alguém ajuda?",financeiro
+"a fila de faturamento encheu, tem job na fila de mortos",sistema
+urgente: integração devolvendo 401 desde cedo alguém ajuda?,sistema
+comissão do representante veio menor este mês pode ver?,comercial
+a faixa de 7 unidades não aplicou os 5% obrigado,comercial
+"bom dia, limite do Atacadão Serra estourou com o pedido de 105 caixas alguém ajuda?",financeiro
+"oi, a rota de amanhã de Goiânia está sem motorista",logistica
+"bom dia, meta do mês: o pedido do Empório Central entra na conta? pode ver?",comercial
+"bom dia, rejeição na NF-e do pedido do Atacadão Serra pode ver?",fiscal
+o Mercado Bom Preço quer a tabela nova antes de fechar,comercial
+cliente Supermercado Lago quer parcelar o título vencido alguém ajuda?,financeiro
+Atacadão Serra pagou o boleto e a baixa não entrou,financeiro
+"bom dia, cliente Atacadão Serra quer parcelar o título vencido",financeiro
+meta do mês: o pedido do Atacado Cerrado entra na conta?,comercial
+"bom dia, retorno do banco de hoje não veio, os títulos continuam em aberto obrigado",financeiro
+"bom dia, a faixa de 38 unidades não aplicou os 5% obrigado",comercial
+"pessoal, CFOP errado na nota de transferência para Brasília obrigado",fiscal
+"bom dia, Mercado Bom Preço pediu o XML da nota de novembro obrigado",fiscal
+"oi, rejeição na NF-e do pedido do Empório Central obrigado",fiscal
+"bom dia, romaneio de Goiânia saiu sem a carga do Mercado Bom Preço alguém ajuda?",logistica
+"bom dia, webhook da TransPlanalto parou de mandar a situação da entrega obrigado",logistica
+"bom dia, canhoto da entrega do Armazém Vila não voltou alguém ajuda?",logistica
+"bom dia, o Atacado Cerrado quer a tabela nova antes de fechar",comercial
+"bom dia, a faixa de 12 unidades não aplicou os 5% pode ver?",comercial
+CFOP errado na nota de transferência para Brasília alguém ajuda?,fiscal
+"bom dia, webhook da Via Centro parou de mandar a situação da entrega alguém ajuda?",logistica
+canhoto da entrega do Atacado Cerrado não voltou obrigado,logistica
+"bom dia, webhook da TransPlanalto parou de mandar a situação da entrega pode ver?",logistica
+integração devolvendo 401 desde cedo,sistema
+"bom dia, meta do mês: o pedido do Supermercado Lago entra na conta?",comercial
+nota de devolução do Empório Central ainda não foi emitida obrigado,fiscal
+"oi, a rota de amanhã de Brasília está sem motorista",logistica
+nota do Atacadão Serra voltou denegada pode ver?,fiscal
+deu 403 de crédito no pedido do Atacado Cerrado pode ver?,financeiro
+"lentidão no portal, mais de 38 segundos para abrir pedido obrigado",sistema
+"oi, preciso de uma CC-e para corrigir o endereço do Empório Central",fiscal
+meta do mês: o pedido do Armazém Vila entra na conta?,comercial
+"bom dia, certificado digital vence em 16 dias pode ver?",fiscal
+"Brasília zerado de 230 itens, o portal ainda mostra saldo",logistica
+"bom dia, limite do Mercado Bom Preço estourou com o pedido de 7 caixas",financeiro
+"bom dia, rejeição na NF-e do pedido do Mercado Bom Preço alguém ajuda?",fiscal
+"retorno do banco de hoje não veio, os títulos continuam em aberto",financeiro
+a flag do novo checkout ligou para todo mundo,sistema
+"pessoal, comissão do representante veio menor este mês",comercial
+canhoto da entrega do Empório Central não voltou obrigado,logistica
+canhoto da entrega do Supermercado Lago não voltou obrigado,logistica
+"oi, portal travado na tela de pedido para o Empório Central",sistema
+Atacado Cerrado pagou o boleto e a baixa não entrou pode ver?,financeiro
+Atacado Cerrado pagou o boleto e a baixa não entrou,financeiro
+"Goiânia zerado de 105 itens, o portal ainda mostra saldo obrigado",logistica
+a reserva do pedido do Mercado Bom Preço caiu antes do faturamento alguém ajuda?,logistica
+"pessoal, CFOP errado na nota de transferência para Brasília pode ver?",fiscal
+Armazém Vila pagou o boleto e a baixa não entrou,financeiro
+integração devolvendo 401 desde cedo pode ver?,sistema
+"pessoal, SEFAZ fora e as notas estão em contingência obrigado",fiscal
+"bom dia, certificado digital vence em 45 dias alguém ajuda?",fiscal
+"bom dia, título do Atacadão Serra está na régua há 16 dias, ainda dá pra faturar?",financeiro
+"bom dia, a rota de amanhã de Brasília está sem motorista alguém ajuda?",logistica
+Empório Central pagou o boleto e a baixa não entrou,financeiro
+"oi, preciso de uma CC-e para corrigir o endereço do Atacadão Serra obrigado",fiscal
+"pessoal, a tela de títulos abre em branco pode ver?",sistema
+"oi, vendedor quer dar mais 3 pontos de desconto ao Mercado Bom Preço pode ver?",comercial
+"bom dia, pedido do Mercado Bom Preço caiu na trava de crédito, preciso de liberação obrigado",financeiro
+"oi, a flag do novo checkout ligou para todo mundo",sistema
+"Goiânia zerado de 64 itens, o portal ainda mostra saldo alguém ajuda?",logistica
+"bom dia, romaneio de Goiânia saiu sem a carga do Atacado Cerrado",logistica
+"retorno do banco de hoje não veio, os títulos continuam em aberto obrigado",financeiro
+"pessoal, a flag do novo checkout ligou para todo mundo pode ver?",sistema
+"bom dia, comissão do representante veio menor este mês alguém ajuda?",comercial
+a faixa de 105 unidades não aplicou os 5% alguém ajuda?,comercial
+"oi, webhook da Rápido Goiás parou de mandar a situação da entrega obrigado",logistica
+"bom dia, limite do Supermercado Lago estourou com o pedido de 12 caixas obrigado",financeiro
+"bom dia, campanha de dezembro acumula com a faixa?",comercial
+"a fila de faturamento encheu, tem job na fila de mortos pode ver?",sistema
+"bom dia, pedido do Supermercado Lago caiu na trava de crédito, preciso de liberação",financeiro
+"bom dia, nota do Empório Central voltou denegada alguém ajuda?",fiscal
+deu 403 de crédito no pedido do Armazém Vila pode ver?,financeiro
+"bom dia, nota do Atacadão Serra voltou denegada alguém ajuda?",fiscal
+certificado digital vence em 16 dias,fiscal
+"bom dia, a Rápido Goiás não passou para a coleta em Goiânia obrigado",logistica
+"oi, vendedor quer dar mais 3 pontos de desconto ao Armazém Vila alguém ajuda?",comercial
+"bom dia, webhook da Rápido Goiás parou de mandar a situação da entrega",logistica
+a faixa de 105 unidades não aplicou os 5% pode ver?,comercial
+"pessoal, CFOP errado na nota de transferência para Goiânia",fiscal
+Atacado Cerrado pediu desconto fora da tabela para 105 caixas obrigado,comercial
+"Brasília zerado de 38 itens, o portal ainda mostra saldo obrigado",logistica
+"oi, rejeição na NF-e do pedido do Atacadão Serra",fiscal
+"oi, comissão do representante veio menor este mês alguém ajuda?",comercial
+"bom dia, o Armazém Vila quer a tabela nova antes de fechar",comercial
+a reserva do pedido do Supermercado Lago caiu antes do faturamento alguém ajuda?,logistica
+deu 403 de crédito no pedido do Atacadão Serra alguém ajuda?,financeiro
+"Brasília zerado de 230 itens, o portal ainda mostra saldo obrigado",logistica
+"bom dia, o Pix do Atacado Cerrado não conciliou no extrato",financeiro
+"bom dia, o Pix do Mercado Bom Preço não conciliou no extrato",financeiro
+"bom dia, meta do mês: o pedido do Supermercado Lago entra na conta? obrigado",comercial
+"oi, portal travado na tela de pedido para o Armazém Vila obrigado",sistema
+"bom dia, vendedor quer dar mais 3 pontos de desconto ao Empório Central",comercial
+"bom dia, a reserva do pedido do Empório Central caiu antes do faturamento alguém ajuda?",logistica
+CFOP errado na nota de transferência para Goiânia alguém ajuda?,fiscal
+nota de devolução do Empório Central ainda não foi emitida alguém ajuda?,fiscal
+"oi, vendedor quer dar mais 3 pontos de desconto ao Atacado Cerrado obrigado",comercial
+a reserva do pedido do Mercado Bom Preço caiu antes do faturamento,logistica
+Atacadão Serra pagou o boleto e a baixa não entrou alguém ajuda?,financeiro
+carga do Atacadão Serra chegou com avaria em 64 caixas,logistica
+"pessoal, integração devolvendo 401 desde cedo alguém ajuda?",sistema
+"pessoal, a fila de faturamento encheu, tem job na fila de mortos pode ver?",sistema
+"bom dia, lentidão no portal, mais de 12 segundos para abrir pedido",sistema
+carga do Empório Central chegou com avaria em 230 caixas,logistica
+deu 403 de crédito no pedido do Atacado Cerrado,financeiro
+"pessoal, preciso de uma CC-e para corrigir o endereço do Atacado Cerrado",fiscal
+cliente Empório Central quer parcelar o título vencido obrigado,financeiro
+"bom dia, o Pix do Atacadão Serra não conciliou no extrato",financeiro
+"pessoal, webhook da TransPlanalto parou de mandar a situação da entrega",logistica
+"oi, a flag do novo checkout ligou para todo mundo alguém ajuda?",sistema
+nota de devolução do Armazém Vila ainda não foi emitida,fiscal
+a flag do novo checkout ligou para todo mundo alguém ajuda?,sistema
+"pessoal, preciso da aprovação da Helena para a proposta do Atacado Cerrado pode ver?",comercial
+"urgente: retorno do banco de hoje não veio, os títulos continuam em aberto alguém ajuda?",financeiro
+"oi, CFOP errado na nota de transferência para Brasília alguém ajuda?",fiscal
+"bom dia, deu 403 de crédito no pedido do Empório Central obrigado",financeiro
+Empório Central pediu o XML da nota de novembro,fiscal
+carga do Empório Central chegou com avaria em 7 caixas,logistica
+"Goiânia zerado de 64 itens, o portal ainda mostra saldo",logistica
+"oi, comissão do representante veio menor este mês obrigado",comercial
+"bom dia, Atacadão Serra pagou o boleto e a baixa não entrou alguém ajuda?",financeiro
+"bom dia, depois do deploy de ontem o botão de reenviar sumiu obrigado",sistema
+o Pix do Atacadão Serra não conciliou no extrato,financeiro
+nota de devolução do Supermercado Lago ainda não foi emitida obrigado,fiscal
+"bom dia, CFOP errado na nota de transferência para Brasília alguém ajuda?",fiscal
+"bom dia, rejeição na NF-e do pedido do Atacadão Serra",fiscal
+canhoto da entrega do Atacado Cerrado não voltou,logistica
+a faixa de 105 unidades não aplicou os 5% obrigado,comercial
+a TransPlanalto não passou para a coleta em Brasília obrigado,logistica
+o arquivo SFTP do Armazém Vila não foi importado pode ver?,sistema
+"oi, rejeição na NF-e do pedido do Mercado Bom Preço",fiscal
+certificado digital vence em 16 dias pode ver?,fiscal
+"oi, nota de devolução do Armazém Vila ainda não foi emitida alguém ajuda?",fiscal
+"oi, preciso de uma CC-e para corrigir o endereço do Supermercado Lago",fiscal
+"bom dia, deu 403 de crédito no pedido do Armazém Vila",financeiro
+"oi, webhook da TransPlanalto parou de mandar a situação da entrega pode ver?",logistica
+a TransPlanalto não passou para a coleta em Goiânia pode ver?,logistica
+Atacado Cerrado pediu desconto fora da tabela para 12 caixas alguém ajuda?,comercial
+"bom dia, a tela de títulos abre em branco pode ver?",sistema
+o arquivo SFTP do Atacado Cerrado não foi importado,sistema
+"bom dia, limite do Armazém Vila estourou com o pedido de 105 caixas alguém ajuda?",financeiro
+Empório Central pagou o boleto e a baixa não entrou pode ver?,financeiro
+"bom dia, o arquivo SFTP do Atacado Cerrado não foi importado obrigado",sistema
+Armazém Vila pediu desconto fora da tabela para 230 caixas,comercial
+"oi, título do Armazém Vila está na régua há 3 dias, ainda dá pra faturar?",financeiro
+"bom dia, a fila de faturamento encheu, tem job na fila de mortos obrigado",sistema
+urgente: SEFAZ fora e as notas estão em contingência obrigado,fiscal
+comissão do representante veio menor este mês,comercial
+certificado digital vence em 3 dias alguém ajuda?,fiscal
+Empório Central pediu desconto fora da tabela para 7 caixas pode ver?,comercial
+o Pix do Mercado Bom Preço não conciliou no extrato obrigado,financeiro
+"bom dia, a tela de títulos abre em branco obrigado",sistema
+Atacadão Serra pediu desconto fora da tabela para 64 caixas obrigado,comercial
+"pessoal, depois do deploy de ontem o botão de reenviar sumiu alguém ajuda?",sistema
+"oi, romaneio de Goiânia saiu sem a carga do Mercado Bom Preço",logistica
+"oi, CFOP errado na nota de transferência para Goiânia obrigado",fiscal
+Atacadão Serra pediu desconto fora da tabela para 64 caixas pode ver?,comercial
+"urgente: a fila de faturamento encheu, tem job na fila de mortos pode ver?",sistema
+"oi, campanha de dezembro acumula com a faixa? pode ver?",comercial
+Supermercado Lago pagou o boleto e a baixa não entrou,financeiro
+"oi, webhook da Rápido Goiás parou de mandar a situação da entrega pode ver?",logistica
+"pessoal, preciso da aprovação da Helena para a proposta do Mercado Bom Preço pode ver?",comercial
+nota do Empório Central voltou denegada obrigado,fiscal
+CFOP errado na nota de transferência para Goiânia pode ver?,fiscal
+"bom dia, canhoto da entrega do Mercado Bom Preço não voltou alguém ajuda?",logistica
+a faixa de 38 unidades não aplicou os 5% obrigado,comercial
+carga do Atacado Cerrado chegou com avaria em 12 caixas alguém ajuda?,logistica
+"oi, retorno do banco de hoje não veio, os títulos continuam em aberto",financeiro
+"pessoal, a fila de faturamento encheu, tem job na fila de mortos obrigado",sistema
+"bom dia, a faixa de 105 unidades não aplicou os 5% alguém ajuda?",comercial
+"pessoal, comissão do representante veio menor este mês alguém ajuda?",comercial
+a reserva do pedido do Atacadão Serra caiu antes do faturamento,logistica
+"bom dia, vendedor quer dar mais 3 pontos de desconto ao Empório Central pode ver?",comercial
+nota do Atacado Cerrado voltou denegada pode ver?,fiscal
+"bom dia, certificado digital vence em 45 dias pode ver?",fiscal
+"bom dia, rejeição na NF-e do pedido do Atacado Cerrado pode ver?",fiscal
+"bom dia, limite do Mercado Bom Preço estourou com o pedido de 38 caixas obrigado",financeiro
+"bom dia, a tela de títulos abre em branco alguém ajuda?",sistema
+"bom dia, romaneio de Brasília saiu sem a carga do Mercado Bom Preço obrigado",logistica
+a Via Centro não passou para a coleta em Brasília alguém ajuda?,logistica
+a TransPlanalto não passou para a coleta em Goiânia alguém ajuda?,logistica
+campanha de dezembro acumula com a faixa?,comercial
+o Pix do Empório Central não conciliou no extrato,financeiro
+"bom dia, a reserva do pedido do Atacadão Serra caiu antes do faturamento pode ver?",logistica
+"bom dia, integração devolvendo 401 desde cedo pode ver?",sistema
+"pessoal, depois do deploy de ontem o botão de reenviar sumiu",sistema
+"bom dia, deu 403 de crédito no pedido do Mercado Bom Preço pode ver?",financeiro
+urgente: comissão do representante veio menor este mês obrigado,comercial
+"pessoal, a flag do novo checkout ligou para todo mundo obrigado",sistema
+a rota de amanhã de Goiânia está sem motorista alguém ajuda?,logistica
+"oi, webhook da Via Centro parou de mandar a situação da entrega obrigado",logistica
+"oi, título do Atacadão Serra está na régua há 20 dias, ainda dá pra faturar?",financeiro
+"bom dia, pedido do Armazém Vila caiu na trava de crédito, preciso de liberação obrigado",financeiro
+o arquivo SFTP do Armazém Vila não foi importado obrigado,sistema
+"a fila de faturamento encheu, tem job na fila de mortos obrigado",sistema
+"bom dia, deu 403 de crédito no pedido do Atacadão Serra",financeiro
+"bom dia, título do Supermercado Lago está na régua há 16 dias, ainda dá pra faturar? pode ver?",financeiro
+"oi, preciso da aprovação da Helena para a proposta do Armazém Vila",comercial
+"oi, romaneio de Brasília saiu sem a carga do Armazém Vila obrigado",logistica
+"pessoal, retorno do banco de hoje não veio, os títulos continuam em aberto obrigado",financeiro
+cliente Armazém Vila quer parcelar o título vencido pode ver?,financeiro
+"urgente: a fila de faturamento encheu, tem job na fila de mortos alguém ajuda?",sistema
+urgente: a tela de títulos abre em branco obrigado,sistema
+"bom dia, limite do Mercado Bom Preço estourou com o pedido de 38 caixas",financeiro
+"bom dia, Brasília zerado de 230 itens, o portal ainda mostra saldo",logistica
+"pessoal, SEFAZ fora e as notas estão em contingência",fiscal
+"bom dia, preciso da aprovação da Helena para a proposta do Supermercado Lago obrigado",comercial
+"pessoal, webhook da Rápido Goiás parou de mandar a situação da entrega alguém ajuda?",logistica
+"bom dia, a reserva do pedido do Atacado Cerrado caiu antes do faturamento alguém ajuda?",logistica
+"bom dia, a Rápido Goiás não passou para a coleta em Brasília alguém ajuda?",logistica
+"bom dia, deu 403 de crédito no pedido do Atacadão Serra alguém ajuda?",financeiro
+"bom dia, a faixa de 12 unidades não aplicou os 5% alguém ajuda?",comercial
+"pessoal, título do Atacado Cerrado está na régua há 20 dias, ainda dá pra faturar? obrigado",financeiro
+a faixa de 12 unidades não aplicou os 5% obrigado,comercial
+"bom dia, deu 403 de crédito no pedido do Atacado Cerrado obrigado",financeiro
+a rota de amanhã de Brasília está sem motorista pode ver?,logistica
+"bom dia, a Rápido Goiás não passou para a coleta em Goiânia alguém ajuda?",logistica
+"bom dia, a reserva do pedido do Empório Central caiu antes do faturamento pode ver?",logistica
+"oi, depois do deploy de ontem o botão de reenviar sumiu obrigado",sistema
+"oi, SEFAZ fora e as notas estão em contingência",fiscal
+o arquivo SFTP do Atacado Cerrado não foi importado pode ver?,sistema
+carga do Atacadão Serra chegou com avaria em 7 caixas,logistica
+"bom dia, o Pix do Mercado Bom Preço não conciliou no extrato obrigado",financeiro
+"pessoal, a rota de amanhã de Brasília está sem motorista alguém ajuda?",logistica
+nota do Atacadão Serra voltou denegada alguém ajuda?,fiscal
+nota do Armazém Vila voltou denegada alguém ajuda?,fiscal
+a reserva do pedido do Atacado Cerrado caiu antes do faturamento pode ver?,logistica
+deu 403 de crédito no pedido do Atacado Cerrado obrigado,financeiro
+Atacado Cerrado pediu desconto fora da tabela para 230 caixas,comercial
+"pessoal, SEFAZ fora e as notas estão em contingência alguém ajuda?",fiscal
+"bom dia, SEFAZ fora e as notas estão em contingência",fiscal
+"oi, webhook da Rápido Goiás parou de mandar a situação da entrega alguém ajuda?",logistica
+cliente Supermercado Lago quer parcelar o título vencido pode ver?,financeiro
+o Pix do Mercado Bom Preço não conciliou no extrato,financeiro
+"pessoal, preciso da aprovação da Helena para a proposta do Empório Central alguém ajuda?",comercial
+"retorno do banco de hoje não veio, os títulos continuam em aberto pode ver?",financeiro
+"bom dia, o Armazém Vila quer a tabela nova antes de fechar obrigado",comercial
+"pessoal, vendedor quer dar mais 3 pontos de desconto ao Supermercado Lago",comercial
+carga do Atacado Cerrado chegou com avaria em 230 caixas pode ver?,logistica
+a faixa de 38 unidades não aplicou os 5% alguém ajuda?,comercial
+"bom dia, o Supermercado Lago quer a tabela nova antes de fechar alguém ajuda?",comercial
+"lentidão no portal, mais de 230 segundos para abrir pedido",sistema
+Supermercado Lago pediu o XML da nota de novembro pode ver?,fiscal
+depois do deploy de ontem o botão de reenviar sumiu,sistema
+"bom dia, título do Atacado Cerrado está na régua há 16 dias, ainda dá pra faturar? obrigado",financeiro
+"bom dia, depois do deploy de ontem o botão de reenviar sumiu",sistema
+"bom dia, a rota de amanhã de Goiânia está sem motorista obrigado",logistica
+"bom dia, o arquivo SFTP do Mercado Bom Preço não foi importado pode ver?",sistema
+"bom dia, nota de devolução do Supermercado Lago ainda não foi emitida pode ver?",fiscal
+"bom dia, rejeição na NF-e do pedido do Atacado Cerrado",fiscal
+o Pix do Atacadão Serra não conciliou no extrato alguém ajuda?,financeiro
+Armazém Vila pediu o XML da nota de novembro alguém ajuda?,fiscal
+cliente Mercado Bom Preço quer parcelar o título vencido,financeiro
+SEFAZ fora e as notas estão em contingência obrigado,fiscal
+"oi, a tela de títulos abre em branco",sistema
+a reserva do pedido do Atacado Cerrado caiu antes do faturamento alguém ajuda?,logistica
+carga do Atacadão Serra chegou com avaria em 230 caixas obrigado,logistica
+"bom dia, Armazém Vila pagou o boleto e a baixa não entrou",financeiro
+"bom dia, carga do Atacadão Serra chegou com avaria em 7 caixas obrigado",logistica
+"bom dia, o Atacadão Serra quer a tabela nova antes de fechar",comercial
+"Goiânia zerado de 230 itens, o portal ainda mostra saldo pode ver?",logistica
+"bom dia, meta do mês: o pedido do Empório Central entra na conta?",comercial
+a rota de amanhã de Brasília está sem motorista,logistica
+a tela de títulos abre em branco obrigado,sistema
+limite do Atacado Cerrado estourou com o pedido de 64 caixas,financeiro
+"bom dia, portal travado na tela de pedido para o Empório Central",sistema
+"bom dia, deu 403 de crédito no pedido do Armazém Vila obrigado",financeiro
+"bom dia, SEFAZ fora e as notas estão em contingência pode ver?",fiscal
+o arquivo SFTP do Empório Central não foi importado obrigado,sistema
+Atacadão Serra pediu desconto fora da tabela para 64 caixas,comercial
+carga do Atacadão Serra chegou com avaria em 38 caixas pode ver?,logistica
+"pessoal, preciso da aprovação da Helena para a proposta do Atacado Cerrado",comercial
+nota do Supermercado Lago voltou denegada,fiscal
+"bom dia, canhoto da entrega do Atacado Cerrado não voltou alguém ajuda?",logistica
+"bom dia, comissão do representante veio menor este mês",comercial
+"bom dia, preciso de uma CC-e para corrigir o endereço do Atacado Cerrado alguém ajuda?",fiscal
+"bom dia, integração devolvendo 401 desde cedo obrigado",sistema
+cliente Mercado Bom Preço quer parcelar o título vencido obrigado,financeiro
+"bom dia, carga do Atacadão Serra chegou com avaria em 12 caixas alguém ajuda?",logistica
+"bom dia, certificado digital vence em 20 dias pode ver?",fiscal
+integração devolvendo 401 desde cedo obrigado,sistema
+"bom dia, retorno do banco de hoje não veio, os títulos continuam em aberto",financeiro
+Atacadão Serra pediu desconto fora da tabela para 12 caixas,comercial
+urgente: a tela de títulos abre em branco,sistema
+"bom dia, lentidão no portal, mais de 230 segundos para abrir pedido pode ver?",sistema
+"bom dia, deu 403 de crédito no pedido do Supermercado Lago",financeiro
+"pessoal, vendedor quer dar mais 3 pontos de desconto ao Mercado Bom Preço alguém ajuda?",comercial
+"pessoal, a tela de títulos abre em branco",sistema
+"lentidão no portal, mais de 12 segundos para abrir pedido alguém ajuda?",sistema
+CFOP errado na nota de transferência para Brasília,fiscal
+cliente Empório Central quer parcelar o título vencido pode ver?,financeiro
+"bom dia, SEFAZ fora e as notas estão em contingência obrigado",fiscal
+o Pix do Atacadão Serra não conciliou no extrato pode ver?,financeiro
+o arquivo SFTP do Empório Central não foi importado,sistema
+a reserva do pedido do Empório Central caiu antes do faturamento obrigado,logistica
+deu 403 de crédito no pedido do Atacadão Serra obrigado,financeiro
+Mercado Bom Preço pediu desconto fora da tabela para 64 caixas pode ver?,comercial
+"oi, depois do deploy de ontem o botão de reenviar sumiu",sistema
+"bom dia, preciso da aprovação da Helena para a proposta do Armazém Vila",comercial
+a reserva do pedido do Armazém Vila caiu antes do faturamento,logistica
+deu 403 de crédito no pedido do Armazém Vila,financeiro
+"bom dia, o arquivo SFTP do Mercado Bom Preço não foi importado obrigado",sistema
+"bom dia, deu 403 de crédito no pedido do Supermercado Lago pode ver?",financeiro
+"bom dia, o arquivo SFTP do Armazém Vila não foi importado",sistema
+"Goiânia zerado de 230 itens, o portal ainda mostra saldo obrigado",logistica
+"oi, portal travado na tela de pedido para o Atacadão Serra",sistema
+"bom dia, meta do mês: o pedido do Empório Central entra na conta? alguém ajuda?",comercial
+nota de devolução do Supermercado Lago ainda não foi emitida alguém ajuda?,fiscal
+a Via Centro não passou para a coleta em Goiânia alguém ajuda?,logistica
+nota do Empório Central voltou denegada alguém ajuda?,fiscal
+"pessoal, depois do deploy de ontem o botão de reenviar sumiu pode ver?",sistema
+a Via Centro não passou para a coleta em Brasília pode ver?,logistica
+"oi, título do Armazém Vila está na régua há 16 dias, ainda dá pra faturar?",financeiro
+"bom dia, preciso da aprovação da Helena para a proposta do Mercado Bom Preço obrigado",comercial
+"oi, webhook da Rápido Goiás parou de mandar a situação da entrega",logistica
+o Empório Central quer a tabela nova antes de fechar obrigado,comercial
+"Brasília zerado de 64 itens, o portal ainda mostra saldo obrigado",logistica
+"oi, romaneio de Brasília saiu sem a carga do Supermercado Lago pode ver?",logistica
+"bom dia, retorno do banco de hoje não veio, os títulos continuam em aberto alguém ajuda?",financeiro
+"oi, vendedor quer dar mais 3 pontos de desconto ao Empório Central pode ver?",comercial
+"Brasília zerado de 105 itens, o portal ainda mostra saldo",logistica
+"bom dia, o Pix do Atacado Cerrado não conciliou no extrato obrigado",financeiro
+nota do Atacadão Serra voltou denegada,fiscal
+nota de devolução do Supermercado Lago ainda não foi emitida,fiscal
+carga do Atacado Cerrado chegou com avaria em 12 caixas pode ver?,logistica
+Supermercado Lago pediu desconto fora da tabela para 105 caixas pode ver?,comercial
+"lentidão no portal, mais de 105 segundos para abrir pedido pode ver?",sistema
+"oi, título do Mercado Bom Preço está na régua há 45 dias, ainda dá pra faturar?",financeiro
+urgente: integração devolvendo 401 desde cedo pode ver?,sistema
+comissão do representante veio menor este mês alguém ajuda?,comercial
+"oi, portal travado na tela de pedido para o Atacado Cerrado pode ver?",sistema
+"bom dia, rejeição na NF-e do pedido do Mercado Bom Preço obrigado",fiscal
+"bom dia, depois do deploy de ontem o botão de reenviar sumiu alguém ajuda?",sistema
+"bom dia, romaneio de Goiânia saiu sem a carga do Armazém Vila pode ver?",logistica
+"lentidão no portal, mais de 230 segundos para abrir pedido pode ver?",sistema
+cliente Armazém Vila quer parcelar o título vencido,financeiro
+"bom dia, canhoto da entrega do Supermercado Lago não voltou obrigado",logistica
+a rota de amanhã de Goiânia está sem motorista,logistica
+"oi, a tela de títulos abre em branco alguém ajuda?",sistema
+"urgente: a fila de faturamento encheu, tem job na fila de mortos obrigado",sistema
+certificado digital vence em 16 dias obrigado,fiscal
+urgente: a flag do novo checkout ligou para todo mundo alguém ajuda?,sistema
+SEFAZ fora e as notas estão em contingência pode ver?,fiscal
+"bom dia, lentidão no portal, mais de 230 segundos para abrir pedido alguém ajuda?",sistema
+urgente: comissão do representante veio menor este mês alguém ajuda?,comercial
+a faixa de 7 unidades não aplicou os 5% alguém ajuda?,comercial
+certificado digital vence em 20 dias alguém ajuda?,fiscal
+o Atacado Cerrado quer a tabela nova antes de fechar alguém ajuda?,comercial
+"bom dia, nota do Armazém Vila voltou denegada",fiscal
+"bom dia, a faixa de 12 unidades não aplicou os 5%",comercial
+carga do Atacado Cerrado chegou com avaria em 105 caixas,logistica
+"bom dia, a reserva do pedido do Atacado Cerrado caiu antes do faturamento",logistica
+CFOP errado na nota de transferência para Brasília obrigado,fiscal
+"bom dia, a faixa de 230 unidades não aplicou os 5% obrigado",comercial
+a faixa de 105 unidades não aplicou os 5%,comercial
+"bom dia, limite do Supermercado Lago estourou com o pedido de 230 caixas obrigado",financeiro
+"pessoal, campanha de dezembro acumula com a faixa? pode ver?",comercial
+"a fila de faturamento encheu, tem job na fila de mortos alguém ajuda?",sistema
+"pessoal, webhook da Rápido Goiás parou de mandar a situação da entrega obrigado",logistica
+a TransPlanalto não passou para a coleta em Goiânia,logistica
+deu 403 de crédito no pedido do Atacadão Serra,financeiro
+meta do mês: o pedido do Atacadão Serra entra na conta? pode ver?,comercial
+"bom dia, Atacadão Serra pediu o XML da nota de novembro obrigado",fiscal
+"oi, comissão do representante veio menor este mês",comercial
+"pessoal, a fila de faturamento encheu, tem job na fila de mortos",sistema
+"pessoal, retorno do banco de hoje não veio, os títulos continuam em aberto",financeiro
+"bom dia, Armazém Vila pagou o boleto e a baixa não entrou alguém ajuda?",financeiro
+a Via Centro não passou para a coleta em Goiânia pode ver?,logistica
+limite do Armazém Vila estourou com o pedido de 230 caixas,financeiro
+"oi, preciso de uma CC-e para corrigir o endereço do Atacadão Serra alguém ajuda?",fiscal
+meta do mês: o pedido do Atacadão Serra entra na conta?,comercial
+"bom dia, cliente Mercado Bom Preço quer parcelar o título vencido pode ver?",financeiro
+"oi, a rota de amanhã de Goiânia está sem motorista obrigado",logistica
+"bom dia, certificado digital vence em 16 dias",fiscal
+"bom dia, preciso de uma CC-e para corrigir o endereço do Empório Central obrigado",fiscal
+"bom dia, o arquivo SFTP do Atacadão Serra não foi importado alguém ajuda?",sistema
+"bom dia, portal travado na tela de pedido para o Mercado Bom Preço",sistema
+"pessoal, campanha de dezembro acumula com a faixa? alguém ajuda?",comercial
+a faixa de 64 unidades não aplicou os 5%,comercial
+Atacadão Serra pediu o XML da nota de novembro pode ver?,fiscal
+"bom dia, a TransPlanalto não passou para a coleta em Brasília",logistica
+"bom dia, Supermercado Lago pagou o boleto e a baixa não entrou",financeiro
+"bom dia, limite do Empório Central estourou com o pedido de 7 caixas pode ver?",financeiro
+"oi, preciso da aprovação da Helena para a proposta do Supermercado Lago pode ver?",comercial
+"pessoal, a rota de amanhã de Brasília está sem motorista obrigado",logistica
+"oi, nota do Armazém Vila voltou denegada alguém ajuda?",fiscal
+"oi, CFOP errado na nota de transferência para Goiânia",fiscal
+"lentidão no portal, mais de 38 segundos para abrir pedido alguém ajuda?",sistema
+o Pix do Supermercado Lago não conciliou no extrato obrigado,financeiro
+"oi, preciso da aprovação da Helena para a proposta do Atacadão Serra",comercial
+"bom dia, o arquivo SFTP do Armazém Vila não foi importado pode ver?",sistema
+"bom dia, limite do Supermercado Lago estourou com o pedido de 12 caixas pode ver?",financeiro
+urgente: depois do deploy de ontem o botão de reenviar sumiu alguém ajuda?,sistema
+"bom dia, vendedor quer dar mais 3 pontos de desconto ao Armazém Vila",comercial
+"oi, pedido do Atacado Cerrado caiu na trava de crédito, preciso de liberação alguém ajuda?",financeiro
+depois do deploy de ontem o botão de reenviar sumiu obrigado,sistema
+"pedido do Armazém Vila caiu na trava de crédito, preciso de liberação alguém ajuda?",financeiro
+Atacadão Serra pediu o XML da nota de novembro alguém ajuda?,fiscal
+certificado digital vence em 45 dias alguém ajuda?,fiscal
+"oi, integração devolvendo 401 desde cedo pode ver?",sistema
+urgente: comissão do representante veio menor este mês,comercial
+"pessoal, título do Empório Central está na régua há 45 dias, ainda dá pra faturar? alguém ajuda?",financeiro
+nota de devolução do Empório Central ainda não foi emitida,fiscal
+"bom dia, certificado digital vence em 20 dias obrigado",fiscal
+"bom dia, lentidão no portal, mais de 7 segundos para abrir pedido alguém ajuda?",sistema
+campanha de dezembro acumula com a faixa? alguém ajuda?,comercial
+"oi, pedido do Empório Central caiu na trava de crédito, preciso de liberação obrigado",financeiro
+"bom dia, Mercado Bom Preço pediu o XML da nota de novembro",fiscal
+Mercado Bom Preço pagou o boleto e a baixa não entrou obrigado,financeiro
+urgente: a tela de títulos abre em branco pode ver?,sistema
+a reserva do pedido do Supermercado Lago caiu antes do faturamento pode ver?,logistica
+"lentidão no portal, mais de 38 segundos para abrir pedido",sistema
+"pessoal, vendedor quer dar mais 3 pontos de desconto ao Empório Central",comercial
+"bom dia, portal travado na tela de pedido para o Empório Central alguém ajuda?",sistema
+"bom dia, preciso da aprovação da Helena para a proposta do Supermercado Lago",comercial
+"bom dia, título do Empório Central está na régua há 20 dias, ainda dá pra faturar?",financeiro
+"bom dia, canhoto da entrega do Atacadão Serra não voltou obrigado",logistica
+nota de devolução do Atacado Cerrado ainda não foi emitida alguém ajuda?,fiscal
+carga do Atacadão Serra chegou com avaria em 105 caixas obrigado,logistica
+a Rápido Goiás não passou para a coleta em Goiânia obrigado,logistica
+urgente: depois do deploy de ontem o botão de reenviar sumiu pode ver?,sistema
+"pessoal, romaneio de Brasília saiu sem a carga do Armazém Vila",logistica
+Supermercado Lago pediu o XML da nota de novembro obrigado,fiscal
+"bom dia, webhook da Rápido Goiás parou de mandar a situação da entrega pode ver?",logistica
+meta do mês: o pedido do Atacado Cerrado entra na conta? alguém ajuda?,comercial
+"bom dia, Atacado Cerrado pagou o boleto e a baixa não entrou",financeiro
+carga do Armazém Vila chegou com avaria em 38 caixas alguém ajuda?,logistica
+"bom dia, comissão do representante veio menor este mês pode ver?",comercial
+"bom dia, lentidão no portal, mais de 64 segundos para abrir pedido pode ver?",sistema
+urgente: integração devolvendo 401 desde cedo,sistema
+"oi, pedido do Supermercado Lago caiu na trava de crédito, preciso de liberação pode ver?",financeiro
+canhoto da entrega do Supermercado Lago não voltou,logistica
+"bom dia, CFOP errado na nota de transferência para Brasília",fiscal
+"Goiânia zerado de 38 itens, o portal ainda mostra saldo",logistica
+"lentidão no portal, mais de 105 segundos para abrir pedido obrigado",sistema
+limite do Armazém Vila estourou com o pedido de 105 caixas alguém ajuda?,financeiro
+"bom dia, campanha de dezembro acumula com a faixa? obrigado",comercial
+"oi, preciso da aprovação da Helena para a proposta do Atacado Cerrado alguém ajuda?",comercial
+o Armazém Vila quer a tabela nova antes de fechar pode ver?,comercial
+urgente: a flag do novo checkout ligou para todo mundo,sistema
+"bom dia, cliente Armazém Vila quer parcelar o título vencido",financeiro
+"bom dia, integração devolvendo 401 desde cedo",sistema
+"oi, integração devolvendo 401 desde cedo obrigado",sistema
+nota de devolução do Atacadão Serra ainda não foi emitida pode ver?,fiscal
+"bom dia, webhook da Via Centro parou de mandar a situação da entrega",logistica
+"oi, título do Empório Central está na régua há 3 dias, ainda dá pra faturar? obrigado",financeiro
+"bom dia, a TransPlanalto não passou para a coleta em Brasília obrigado",logistica
+"bom dia, a rota de amanhã de Goiânia está sem motorista alguém ajuda?",logistica
+a flag do novo checkout ligou para todo mundo pode ver?,sistema
+"bom dia, pedido do Armazém Vila caiu na trava de crédito, preciso de liberação",financeiro
+"bom dia, portal travado na tela de pedido para o Atacadão Serra obrigado",sistema
+"urgente: a fila de faturamento encheu, tem job na fila de mortos",sistema
+SEFAZ fora e as notas estão em contingência alguém ajuda?,fiscal
+"bom dia, o arquivo SFTP do Atacado Cerrado não foi importado",sistema
+"oi, retorno do banco de hoje não veio, os títulos continuam em aberto pode ver?",financeiro
+"bom dia, lentidão no portal, mais de 7 segundos para abrir pedido",sistema
+"pessoal, vendedor quer dar mais 3 pontos de desconto ao Mercado Bom Preço obrigado",comercial
+"bom dia, pedido do Atacado Cerrado caiu na trava de crédito, preciso de liberação obrigado",financeiro
+"oi, rejeição na NF-e do pedido do Atacadão Serra obrigado",fiscal
+nota do Empório Central voltou denegada,fiscal
+"oi, a fila de faturamento encheu, tem job na fila de mortos pode ver?",sistema
+"oi, portal travado na tela de pedido para o Armazém Vila pode ver?",sistema
+"bom dia, cliente Mercado Bom Preço quer parcelar o título vencido",financeiro
+"oi, preciso da aprovação da Helena para a proposta do Atacado Cerrado obrigado",comercial
+limite do Atacado Cerrado estourou com o pedido de 7 caixas pode ver?,financeiro
+"bom dia, webhook da Via Centro parou de mandar a situação da entrega obrigado",logistica
+"urgente: retorno do banco de hoje não veio, os títulos continuam em aberto",financeiro
+urgente: a flag do novo checkout ligou para todo mundo obrigado,sistema
+nota do Atacado Cerrado voltou denegada,fiscal
+"urgente: retorno do banco de hoje não veio, os títulos continuam em aberto obrigado",financeiro
+"bom dia, o Pix do Atacadão Serra não conciliou no extrato pode ver?",financeiro
+"bom dia, carga do Mercado Bom Preço chegou com avaria em 38 caixas obrigado",logistica
+Atacado Cerrado pediu o XML da nota de novembro,fiscal
+"bom dia, preciso de uma CC-e para corrigir o endereço do Armazém Vila alguém ajuda?",fiscal
+"bom dia, retorno do banco de hoje não veio, os títulos continuam em aberto pode ver?",financeiro
+"bom dia, romaneio de Brasília saiu sem a carga do Atacadão Serra obrigado",logistica
+"oi, preciso de uma CC-e para corrigir o endereço do Supermercado Lago pode ver?",fiscal
+"pessoal, preciso de uma CC-e para corrigir o endereço do Atacado Cerrado pode ver?",fiscal
+"bom dia, preciso de uma CC-e para corrigir o endereço do Supermercado Lago",fiscal
+"bom dia, romaneio de Brasília saiu sem a carga do Atacadão Serra pode ver?",logistica
+"bom dia, comissão do representante veio menor este mês obrigado",comercial
+"Goiânia zerado de 7 itens, o portal ainda mostra saldo obrigado",logistica
+"bom dia, Mercado Bom Preço pagou o boleto e a baixa não entrou",financeiro
+"Goiânia zerado de 7 itens, o portal ainda mostra saldo pode ver?",logistica
+"bom dia, romaneio de Brasília saiu sem a carga do Armazém Vila pode ver?",logistica
+"bom dia, vendedor quer dar mais 3 pontos de desconto ao Mercado Bom Preço",comercial
+"bom dia, deu 403 de crédito no pedido do Atacado Cerrado alguém ajuda?",financeiro
+"bom dia, preciso da aprovação da Helena para a proposta do Empório Central obrigado",comercial
+"oi, pedido do Armazém Vila caiu na trava de crédito, preciso de liberação obrigado",financeiro
+"oi, SEFAZ fora e as notas estão em contingência obrigado",fiscal
+"bom dia, integração devolvendo 401 desde cedo alguém ajuda?",sistema
+"bom dia, vendedor quer dar mais 3 pontos de desconto ao Supermercado Lago",comercial
+Atacado Cerrado pediu desconto fora da tabela para 230 caixas pode ver?,comercial
+o Empório Central quer a tabela nova antes de fechar pode ver?,comercial
+"bom dia, Empório Central pagou o boleto e a baixa não entrou obrigado",financeiro
+canhoto da entrega do Armazém Vila não voltou alguém ajuda?,logistica
+"bom dia, SEFAZ fora e as notas estão em contingência alguém ajuda?",fiscal
+a faixa de 38 unidades não aplicou os 5%,comercial
+"bom dia, nota de devolução do Atacadão Serra ainda não foi emitida obrigado",fiscal
+"bom dia, preciso de uma CC-e para corrigir o endereço do Empório Central",fiscal
+"bom dia, o arquivo SFTP do Atacadão Serra não foi importado",sistema
+"bom dia, Mercado Bom Preço pagou o boleto e a baixa não entrou alguém ajuda?",financeiro
+canhoto da entrega do Mercado Bom Preço não voltou obrigado,logistica
+"oi, a rota de amanhã de Goiânia está sem motorista pode ver?",logistica
+"oi, título do Armazém Vila está na régua há 16 dias, ainda dá pra faturar? pode ver?",financeiro
+canhoto da entrega do Supermercado Lago não voltou alguém ajuda?,logistica
+"oi, rejeição na NF-e do pedido do Supermercado Lago",fiscal
+"bom dia, limite do Mercado Bom Preço estourou com o pedido de 64 caixas obrigado",financeiro
+"bom dia, meta do mês: o pedido do Atacado Cerrado entra na conta? pode ver?",comercial
+Atacadão Serra pediu o XML da nota de novembro obrigado,fiscal
+a Rápido Goiás não passou para a coleta em Brasília pode ver?,logistica
+comissão do representante veio menor este mês obrigado,comercial
+"oi, pedido do Mercado Bom Preço caiu na trava de crédito, preciso de liberação",financeiro
+nota do Atacado Cerrado voltou denegada obrigado,fiscal
+"bom dia, Armazém Vila pediu o XML da nota de novembro",fiscal
+"lentidão no portal, mais de 12 segundos para abrir pedido",sistema
+"bom dia, o Mercado Bom Preço quer a tabela nova antes de fechar",comercial
+"bom dia, o arquivo SFTP do Mercado Bom Preço não foi importado",sistema
+"bom dia, nota de devolução do Atacadão Serra ainda não foi emitida",fiscal
+"oi, certificado digital vence em 16 dias",fiscal
+campanha de dezembro acumula com a faixa? obrigado,comercial
+"bom dia, pedido do Empório Central caiu na trava de crédito, preciso de liberação obrigado",financeiro
+o Atacadão Serra quer a tabela nova antes de fechar obrigado,comercial
+"bom dia, Armazém Vila pediu o XML da nota de novembro pode ver?",fiscal
+"oi, retorno do banco de hoje não veio, os títulos continuam em aberto alguém ajuda?",financeiro
+meta do mês: o pedido do Atacadão Serra entra na conta? alguém ajuda?,comercial
+"bom dia, campanha de dezembro acumula com a faixa? pode ver?",comercial
+"bom dia, Brasília zerado de 38 itens, o portal ainda mostra saldo",logistica
+certificado digital vence em 45 dias,fiscal
+a faixa de 64 unidades não aplicou os 5% alguém ajuda?,comercial
+"oi, romaneio de Goiânia saiu sem a carga do Empório Central obrigado",logistica
+Atacadão Serra pediu o XML da nota de novembro,fiscal
+o Empório Central quer a tabela nova antes de fechar,comercial
+"bom dia, nota do Mercado Bom Preço voltou denegada",fiscal
+"oi, romaneio de Brasília saiu sem a carga do Supermercado Lago obrigado",logistica
+a TransPlanalto não passou para a coleta em Goiânia obrigado,logistica
+Atacado Cerrado pediu desconto fora da tabela para 64 caixas alguém ajuda?,comercial
+nota de devolução do Atacadão Serra ainda não foi emitida obrigado,fiscal
+"retorno do banco de hoje não veio, os títulos continuam em aberto alguém ajuda?",financeiro
+cliente Supermercado Lago quer parcelar o título vencido obrigado,financeiro
+a rota de amanhã de Goiânia está sem motorista obrigado,logistica
+a TransPlanalto não passou para a coleta em Brasília pode ver?,logistica
+"bom dia, Atacadão Serra pagou o boleto e a baixa não entrou",financeiro
+"oi, pedido do Mercado Bom Preço caiu na trava de crédito, preciso de liberação pode ver?",financeiro
+"bom dia, rejeição na NF-e do pedido do Armazém Vila obrigado",fiscal
+"bom dia, portal travado na tela de pedido para o Armazém Vila pode ver?",sistema
+"oi, título do Atacado Cerrado está na régua há 20 dias, ainda dá pra faturar? obrigado",financeiro
+"oi, a rota de amanhã de Brasília está sem motorista obrigado",logistica
+"oi, a fila de faturamento encheu, tem job na fila de mortos alguém ajuda?",sistema
+"bom dia, preciso de uma CC-e para corrigir o endereço do Mercado Bom Preço pode ver?",fiscal
+deu 403 de crédito no pedido do Armazém Vila alguém ajuda?,financeiro
+"bom dia, rejeição na NF-e do pedido do Armazém Vila",fiscal
+"oi, preciso de uma CC-e para corrigir o endereço do Atacadão Serra",fiscal
+"oi, portal travado na tela de pedido para o Empório Central alguém ajuda?",sistema
+"pessoal, a rota de amanhã de Brasília está sem motorista",logistica
+"bom dia, a rota de amanhã de Goiânia está sem motorista pode ver?",logistica
+urgente: a flag do novo checkout ligou para todo mundo pode ver?,sistema
+o Atacadão Serra quer a tabela nova antes de fechar,comercial
+"bom dia, nota do Supermercado Lago voltou denegada pode ver?",fiscal
+"bom dia, nota do Supermercado Lago voltou denegada",fiscal
+"bom dia, a rota de amanhã de Goiânia está sem motorista",logistica
+"bom dia, pedido do Atacado Cerrado caiu na trava de crédito, preciso de liberação",financeiro
+SEFAZ fora e as notas estão em contingência,fiscal
+"pessoal, título do Atacado Cerrado está na régua há 45 dias, ainda dá pra faturar? pode ver?",financeiro
+"pedido do Armazém Vila caiu na trava de crédito, preciso de liberação pode ver?",financeiro
+"oi, rejeição na NF-e do pedido do Supermercado Lago alguém ajuda?",fiscal
+urgente: SEFAZ fora e as notas estão em contingência alguém ajuda?,fiscal
+Mercado Bom Preço pediu o XML da nota de novembro,fiscal
+"oi, preciso de uma CC-e para corrigir o endereço do Mercado Bom Preço",fiscal
+"pessoal, vendedor quer dar mais 3 pontos de desconto ao Mercado Bom Preço",comercial
+"bom dia, nota de devolução do Atacado Cerrado ainda não foi emitida",fiscal
+"oi, campanha de dezembro acumula com a faixa? obrigado",comercial
+"oi, rejeição na NF-e do pedido do Armazém Vila alguém ajuda?",fiscal
+nota do Mercado Bom Preço voltou denegada pode ver?,fiscal
+canhoto da entrega do Mercado Bom Preço não voltou pode ver?,logistica
+"bom dia, a reserva do pedido do Armazém Vila caiu antes do faturamento",logistica
+a faixa de 7 unidades não aplicou os 5%,comercial
+"oi, webhook da Via Centro parou de mandar a situação da entrega pode ver?",logistica
+"Brasília zerado de 64 itens, o portal ainda mostra saldo pode ver?",logistica
+"oi, a fila de faturamento encheu, tem job na fila de mortos obrigado",sistema
+canhoto da entrega do Atacadão Serra não voltou,logistica
+"oi, cliente Atacado Cerrado quer parcelar o título vencido alguém ajuda?",financeiro
+"oi, pedido do Atacado Cerrado caiu na trava de crédito, preciso de liberação obrigado",financeiro
+urgente: campanha de dezembro acumula com a faixa?,comercial
+"bom dia, meta do mês: o pedido do Atacadão Serra entra na conta?",comercial
+"bom dia, Brasília zerado de 38 itens, o portal ainda mostra saldo pode ver?",logistica
+"bom dia, a reserva do pedido do Armazém Vila caiu antes do faturamento pode ver?",logistica
+a Via Centro não passou para a coleta em Goiânia,logistica
+Atacadão Serra pediu desconto fora da tabela para 230 caixas,comercial
+"bom dia, portal travado na tela de pedido para o Atacadão Serra",sistema
+"bom dia, webhook da Rápido Goiás parou de mandar a situação da entrega obrigado",logistica
+"bom dia, o Armazém Vila quer a tabela nova antes de fechar pode ver?",comercial
+"bom dia, preciso de uma CC-e para corrigir o endereço do Empório Central pode ver?",fiscal
+meta do mês: o pedido do Armazém Vila entra na conta? pode ver?,comercial
+"bom dia, Atacado Cerrado pediu desconto fora da tabela para 105 caixas",comercial
+"oi, CFOP errado na nota de transferência para Brasília obrigado",fiscal
+"oi, título do Mercado Bom Preço está na régua há 45 dias, ainda dá pra faturar? alguém ajuda?",financeiro
+"bom dia, título do Supermercado Lago está na régua há 3 dias, ainda dá pra faturar? alguém ajuda?",financeiro
+canhoto da entrega do Armazém Vila não voltou,logistica
+a faixa de 64 unidades não aplicou os 5% pode ver?,comercial
+urgente: depois do deploy de ontem o botão de reenviar sumiu,sistema
+Empório Central pagou o boleto e a baixa não entrou obrigado,financeiro
+"bom dia, romaneio de Goiânia saiu sem a carga do Armazém Vila alguém ajuda?",logistica
+"bom dia, limite do Atacado Cerrado estourou com o pedido de 64 caixas pode ver?",financeiro
+"oi, retorno do banco de hoje não veio, os títulos continuam em aberto obrigado",financeiro
+o Pix do Atacado Cerrado não conciliou no extrato alguém ajuda?,financeiro
+"bom dia, rejeição na NF-e do pedido do Mercado Bom Preço pode ver?",fiscal
+"bom dia, CFOP errado na nota de transferência para Goiânia obrigado",fiscal
+"urgente: retorno do banco de hoje não veio, os títulos continuam em aberto pode ver?",financeiro
+"bom dia, preciso de uma CC-e para corrigir o endereço do Mercado Bom Preço alguém ajuda?",fiscal
+o arquivo SFTP do Atacadão Serra não foi importado pode ver?,sistema
+"oi, romaneio de Brasília saiu sem a carga do Atacadão Serra obrigado",logistica
+"bom dia, meta do mês: o pedido do Supermercado Lago entra na conta? pode ver?",comercial
+"bom dia, lentidão no portal, mais de 105 segundos para abrir pedido alguém ajuda?",sistema
+"oi, rejeição na NF-e do pedido do Supermercado Lago obrigado",fiscal
+Atacadão Serra pediu desconto fora da tabela para 230 caixas pode ver?,comercial
+"oi, preciso de uma CC-e para corrigir o endereço do Supermercado Lago obrigado",fiscal
+"bom dia, cliente Supermercado Lago quer parcelar o título vencido",financeiro
+o Pix do Atacadão Serra não conciliou no extrato obrigado,financeiro
+"bom dia, portal travado na tela de pedido para o Atacado Cerrado alguém ajuda?",sistema
+"oi, a fila de faturamento encheu, tem job na fila de mortos",sistema
+Armazém Vila pediu desconto fora da tabela para 64 caixas obrigado,comercial
+"pessoal, preciso de uma CC-e para corrigir o endereço do Armazém Vila",fiscal
+"bom dia, pedido do Armazém Vila caiu na trava de crédito, preciso de liberação pode ver?",financeiro
+"oi, cliente Armazém Vila quer parcelar o título vencido pode ver?",financeiro
+"bom dia, nota de devolução do Mercado Bom Preço ainda não foi emitida",fiscal
+"pessoal, integração devolvendo 401 desde cedo",sistema
+"bom dia, meta do mês: o pedido do Atacadão Serra entra na conta? pode ver?",comercial
+"oi, integração devolvendo 401 desde cedo alguém ajuda?",sistema
+"oi, título do Empório Central está na régua há 3 dias, ainda dá pra faturar?",financeiro
+"pedido do Armazém Vila caiu na trava de crédito, preciso de liberação",financeiro
+"bom dia, webhook da TransPlanalto parou de mandar a situação da entrega alguém ajuda?",logistica
+"bom dia, o arquivo SFTP do Empório Central não foi importado",sistema
+depois do deploy de ontem o botão de reenviar sumiu pode ver?,sistema
+"pessoal, a flag do novo checkout ligou para todo mundo alguém ajuda?",sistema
+"bom dia, lentidão no portal, mais de 105 segundos para abrir pedido obrigado",sistema
+"oi, romaneio de Brasília saiu sem a carga do Armazém Vila pode ver?",logistica
+"bom dia, a flag do novo checkout ligou para todo mundo pode ver?",sistema
+"pessoal, integração devolvendo 401 desde cedo obrigado",sistema
+certificado digital vence em 20 dias pode ver?,fiscal
+Empório Central pediu desconto fora da tabela para 230 caixas,comercial
+a reserva do pedido do Empório Central caiu antes do faturamento alguém ajuda?,logistica
+"pessoal, depois do deploy de ontem o botão de reenviar sumiu obrigado",sistema
+"oi, campanha de dezembro acumula com a faixa?",comercial
+o Atacado Cerrado quer a tabela nova antes de fechar pode ver?,comercial
+cliente Armazém Vila quer parcelar o título vencido obrigado,financeiro
+o arquivo SFTP do Atacado Cerrado não foi importado alguém ajuda?,sistema
+cliente Mercado Bom Preço quer parcelar o título vencido pode ver?,financeiro
+"Goiânia zerado de 64 itens, o portal ainda mostra saldo obrigado",logistica
+Armazém Vila pagou o boleto e a baixa não entrou obrigado,financeiro
+"pessoal, retorno do banco de hoje não veio, os títulos continuam em aberto alguém ajuda?",financeiro
+"oi, vendedor quer dar mais 3 pontos de desconto ao Atacado Cerrado",comercial
+Mercado Bom Preço pediu desconto fora da tabela para 7 caixas,comercial
+"bom dia, deu 403 de crédito no pedido do Mercado Bom Preço",financeiro
+nota de devolução do Supermercado Lago ainda não foi emitida pode ver?,fiscal
+"bom dia, Mercado Bom Preço pediu o XML da nota de novembro pode ver?",fiscal
+"oi, integração devolvendo 401 desde cedo",sistema
+a Rápido Goiás não passou para a coleta em Brasília alguém ajuda?,logistica
+"oi, vendedor quer dar mais 3 pontos de desconto ao Supermercado Lago obrigado",comercial
+"bom dia, carga do Mercado Bom Preço chegou com avaria em 64 caixas obrigado",logistica
+a tela de títulos abre em branco,sistema
+"oi, preciso da aprovação da Helena para a proposta do Mercado Bom Preço",comercial
+"bom dia, depois do deploy de ontem o botão de reenviar sumiu pode ver?",sistema
+"bom dia, lentidão no portal, mais de 64 segundos para abrir pedido",sistema
+"pessoal, preciso da aprovação da Helena para a proposta do Empório Central",comercial
+meta do mês: o pedido do Empório Central entra na conta? alguém ajuda?,comercial
+a tela de títulos abre em branco alguém ajuda?,sistema
+"oi, preciso da aprovação da Helena para a proposta do Empório Central obrigado",comercial
+"oi, rejeição na NF-e do pedido do Atacado Cerrado obrigado",fiscal
+"bom dia, preciso da aprovação da Helena para a proposta do Atacadão Serra",comercial
+"bom dia, nota do Empório Central voltou denegada",fiscal
+"bom dia, o Supermercado Lago quer a tabela nova antes de fechar pode ver?",comercial
+"bom dia, pedido do Empório Central caiu na trava de crédito, preciso de liberação pode ver?",financeiro
+"pessoal, vendedor quer dar mais 3 pontos de desconto ao Mercado Bom Preço pode ver?",comercial
+"bom dia, limite do Supermercado Lago estourou com o pedido de 105 caixas",financeiro
+"bom dia, a tela de títulos abre em branco",sistema
+a reserva do pedido do Atacado Cerrado caiu antes do faturamento,logistica
+"oi, romaneio de Brasília saiu sem a carga do Mercado Bom Preço",logistica
+"bom dia, meta do mês: o pedido do Armazém Vila entra na conta? pode ver?",comercial
+certificado digital vence em 3 dias,fiscal
+certificado digital vence em 45 dias obrigado,fiscal
+canhoto da entrega do Empório Central não voltou alguém ajuda?,logistica
+a TransPlanalto não passou para a coleta em Brasília,logistica
+"bom dia, romaneio de Goiânia saiu sem a carga do Mercado Bom Preço pode ver?",logistica
+Empório Central pediu desconto fora da tabela para 230 caixas pode ver?,comercial
+"bom dia, romaneio de Goiânia saiu sem a carga do Atacado Cerrado pode ver?",logistica
+carga do Atacado Cerrado chegou com avaria em 38 caixas obrigado,logistica
+"bom dia, limite do Empório Central estourou com o pedido de 7 caixas",financeiro
+CFOP errado na nota de transferência para Brasília pode ver?,fiscal
+nota de devolução do Mercado Bom Preço ainda não foi emitida obrigado,fiscal
+"bom dia, a fila de faturamento encheu, tem job na fila de mortos",sistema
+"bom dia, meta do mês: o pedido do Atacadão Serra entra na conta? obrigado",comercial
+limite do Atacado Cerrado estourou com o pedido de 105 caixas alguém ajuda?,financeiro
+"lentidão no portal, mais de 38 segundos para abrir pedido pode ver?",sistema
+"pessoal, portal travado na tela de pedido para o Armazém Vila obrigado",sistema
+"bom dia, a flag do novo checkout ligou para todo mundo alguém ajuda?",sistema
+cliente Empório Central quer parcelar o título vencido,financeiro
+"bom dia, o Supermercado Lago quer a tabela nova antes de fechar",comercial
+urgente: SEFAZ fora e as notas estão em contingência,fiscal
+"oi, CFOP errado na nota de transferência para Brasília",fiscal
+canhoto da entrega do Atacado Cerrado não voltou alguém ajuda?,logistica
+cliente Atacado Cerrado quer parcelar o título vencido,financeiro
+o arquivo SFTP do Atacadão Serra não foi importado obrigado,sistema
+a tela de títulos abre em branco pode ver?,sistema
+o Pix do Empório Central não conciliou no extrato obrigado,financeiro
+canhoto da entrega do Atacadão Serra não voltou obrigado,logistica
+"oi, vendedor quer dar mais 3 pontos de desconto ao Atacadão Serra",comercial
+"bom dia, o Pix do Armazém Vila não conciliou no extrato",financeiro
+"pessoal, a fila de faturamento encheu, tem job na fila de mortos alguém ajuda?",sistema
+carga do Empório Central chegou com avaria em 7 caixas alguém ajuda?,logistica
+o Armazém Vila quer a tabela nova antes de fechar,comercial
+Atacado Cerrado pediu o XML da nota de novembro obrigado,fiscal
+"bom dia, a flag do novo checkout ligou para todo mundo obrigado",sistema
+"oi, título do Empório Central está na régua há 20 dias, ainda dá pra faturar? alguém ajuda?",financeiro
+"bom dia, CFOP errado na nota de transferência para Brasília obrigado",fiscal
+Empório Central pediu o XML da nota de novembro pode ver?,fiscal
+"bom dia, o Pix do Atacadão Serra não conciliou no extrato obrigado",financeiro
+carga do Atacado Cerrado chegou com avaria em 12 caixas,logistica
+"bom dia, o Pix do Supermercado Lago não conciliou no extrato",financeiro
+"bom dia, certificado digital vence em 45 dias",fiscal
+"oi, a rota de amanhã de Brasília está sem motorista alguém ajuda?",logistica
+urgente: integração devolvendo 401 desde cedo obrigado,sistema
+CFOP errado na nota de transferência para Goiânia,fiscal
+"oi, SEFAZ fora e as notas estão em contingência pode ver?",fiscal
+"oi, título do Atacadão Serra está na régua há 16 dias, ainda dá pra faturar?",financeiro
+"oi, portal travado na tela de pedido para o Supermercado Lago alguém ajuda?",sistema
+"pessoal, preciso da aprovação da Helena para a proposta do Atacadão Serra pode ver?",comercial
+"pessoal, campanha de dezembro acumula com a faixa? obrigado",comercial
+"bom dia, limite do Empório Central estourou com o pedido de 12 caixas",financeiro
+"bom dia, romaneio de Brasília saiu sem a carga do Mercado Bom Preço pode ver?",logistica
+"oi, a tela de títulos abre em branco obrigado",sistema
+"bom dia, a reserva do pedido do Atacadão Serra caiu antes do faturamento",logistica
+a flag do novo checkout ligou para todo mundo obrigado,sistema
+carga do Atacadão Serra chegou com avaria em 230 caixas pode ver?,logistica
+"pessoal, portal travado na tela de pedido para o Armazém Vila pode ver?",sistema
+certificado digital vence em 20 dias,fiscal
+o Pix do Atacado Cerrado não conciliou no extrato,financeiro
+"bom dia, lentidão no portal, mais de 38 segundos para abrir pedido",sistema
+o arquivo SFTP do Atacadão Serra não foi importado,sistema
+"oi, preciso da aprovação da Helena para a proposta do Armazém Vila obrigado",comercial
+"bom dia, meta do mês: o pedido do Atacado Cerrado entra na conta?",comercial
+"pessoal, comissão do representante veio menor este mês pode ver?",comercial
+"oi, webhook da TransPlanalto parou de mandar a situação da entrega",logistica
+"bom dia, Brasília zerado de 105 itens, o portal ainda mostra saldo obrigado",logistica
+depois do deploy de ontem o botão de reenviar sumiu alguém ajuda?,sistema
+"oi, portal travado na tela de pedido para o Atacado Cerrado alguém ajuda?",sistema
+"Brasília zerado de 7 itens, o portal ainda mostra saldo obrigado",logistica
+"oi, comissão do representante veio menor este mês pode ver?",comercial
+"bom dia, a reserva do pedido do Atacadão Serra caiu antes do faturamento alguém ajuda?",logistica
+"oi, certificado digital vence em 20 dias",fiscal
+Supermercado Lago pediu o XML da nota de novembro alguém ajuda?,fiscal
+urgente: campanha de dezembro acumula com a faixa? obrigado,comercial
+"bom dia, preciso de uma CC-e para corrigir o endereço do Armazém Vila",fiscal
+"oi, portal travado na tela de pedido para o Armazém Vila",sistema
+"pessoal, vendedor quer dar mais 3 pontos de desconto ao Atacado Cerrado pode ver?",comercial
+"pessoal, rejeição na NF-e do pedido do Armazém Vila obrigado",fiscal
+"bom dia, portal travado na tela de pedido para o Mercado Bom Preço obrigado",sistema
+integração devolvendo 401 desde cedo alguém ajuda?,sistema
+nota de devolução do Atacadão Serra ainda não foi emitida,fiscal
+"bom dia, o Atacado Cerrado quer a tabela nova antes de fechar pode ver?",comercial
+"oi, CFOP errado na nota de transferência para Goiânia pode ver?",fiscal
+nota de devolução do Mercado Bom Preço ainda não foi emitida,fiscal
+"oi, título do Atacadão Serra está na régua há 45 dias, ainda dá pra faturar? obrigado",financeiro
+"oi, portal travado na tela de pedido para o Empório Central obrigado",sistema
+"oi, vendedor quer dar mais 3 pontos de desconto ao Empório Central",comercial
+campanha de dezembro acumula com a faixa? pode ver?,comercial
+"bom dia, a flag do novo checkout ligou para todo mundo",sistema
+Armazém Vila pediu o XML da nota de novembro,fiscal
+"bom dia, limite do Atacadão Serra estourou com o pedido de 7 caixas",financeiro
