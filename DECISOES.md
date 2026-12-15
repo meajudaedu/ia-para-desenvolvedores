@@ -468,6 +468,6 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 
 - **Consolidação:** livro único com Apresentação, Partes I a IX, Apêndices A a F e "Sobre os autores"; 721 páginas no formato 16 x 24 cm, acima das cerca de 400 previstas, por decisão de priorizar a qualidade.
 - **Testes:** 486 passando em ambiente novo (481 sem PostgreSQL e 5 a mais com ele). Não executados fora do CI: os 3 testes que exigem Docker (1 no cap. 23, 2 no cap. 25), o `ensaio.sh` do Projeto 6, o job Laravel e o n8n.
-- **Etiquetas:** o que depende de chave paga, modelo local ou GPU continua `revisado`. A lista de execuções para trocar a etiqueta está em `docs/CHECKLIST-MELISSA.md`.
+- **Etiquetas:** o que depende de chave paga, modelo local ou GPU continua `revisado`. A edição 1.1 troca a etiqueta onde houver execução real.
 - **Datas:** os quadros "Consultado em" (14 e 15/12/2026) estão listados na planilha de fatos datáveis, base da atualização semestral.
 - **Modelos reutilizáveis:** `modelos/` ganhou prompt, arquitetura, operação e checklists (Apêndice D).
