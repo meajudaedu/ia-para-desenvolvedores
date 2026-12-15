@@ -27,3 +27,4 @@ Regras:
 | `planejar-tarefa` | 1 | plano com critério de aceite |
 | `gerar-testes` | 1 | testes pytest a partir das regras |
 | `responder-com-fontes` | 1 | RAG com citação das fontes (laboratório 14) |
+| `triar-chamado` | 1 | segunda opinião na triagem (laboratório 16) |

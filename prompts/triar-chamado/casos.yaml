@@ -1,0 +1,24 @@
+# Chamados escritos para o laboratório 16, fora dos exemplos.
+- id: boleto-duplicado
+  variaveis:
+    chamado: >-
+      Recebemos dois boletos para a mesma nota, qual devo pagar?
+  verificacoes:
+    - uma_de: [financeiro]
+- id: xml-sumiu
+  variaveis:
+    chamado: >-
+      O XML da nota 5120 não chegou no e-mail do contador.
+  verificacoes:
+    - uma_de: [fiscal]
+- id: so-o-numero
+  variaveis:
+    chamado: "Pedido 10411, urgente."
+  verificacoes:
+    - uma_de: [indefinido]
+- id: carga-avariada
+  variaveis:
+    chamado: >-
+      Três caixas de detergente chegaram amassadas e vazando.
+  verificacoes:
+    - uma_de: [logistica]

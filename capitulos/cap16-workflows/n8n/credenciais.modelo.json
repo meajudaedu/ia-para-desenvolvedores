@@ -1,0 +1,20 @@
+[
+  {
+    "id": "portalAurora16",
+    "name": "Portal da Aurora",
+    "type": "httpHeaderAuth",
+    "data": {
+      "name": "X-Aurora-Token",
+      "value": "${AURORA_N8N_WEBHOOK_TOKEN}"
+    }
+  },
+  {
+    "id": "apiTriagem16",
+    "name": "API da triagem",
+    "type": "httpHeaderAuth",
+    "data": {
+      "name": "Authorization",
+      "value": "Bearer ${AURORA_TRIAGEM_TOKEN}"
+    }
+  }
+]

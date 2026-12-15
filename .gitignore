@@ -12,3 +12,11 @@ vendor/
 # Gerados pelos laboratórios 9 a 12
 *.sqlite
 chaves.txt
+
+# Laboratório 16: credenciais do n8n geradas a partir do .env
+capitulos/cap16-workflows/n8n/credenciais.json
+
+# Laboratório 17: rastros dos atendimentos
+capitulos/cap17-agentes/rastros/
+capitulos/cap18-frameworks/rastros/
+capitulos/cap18-frameworks/checkpoints.sqlite

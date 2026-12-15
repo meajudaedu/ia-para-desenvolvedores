@@ -1,0 +1,280 @@
+[
+  {
+    "id": "triagem16",
+    "name": "Triagem de chamados (capítulo 16)",
+    "nodes": [
+      {
+        "id": "webhook",
+        "name": "Chamado do portal",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2.3,
+        "position": [
+          0,
+          0
+        ],
+        "webhookId": "6b1f1c2e-7d0a-4c55-9a51-16a0c0de0016",
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "triagem",
+          "authentication": "headerAuth",
+          "responseMode": "onReceived",
+          "options": {
+            "responseCode": {
+              "values": {
+                "responseCode": 202
+              }
+            }
+          }
+        },
+        "credentials": {
+          "httpHeaderAuth": {
+            "id": "portalAurora16",
+            "name": "Portal da Aurora"
+          }
+        }
+      },
+      {
+        "id": "config",
+        "name": "Configuração",
+        "type": "n8n-nodes-base.set",
+        "typeVersion": 3.4,
+        "position": [
+          220,
+          0
+        ],
+        "parameters": {
+          "mode": "manual",
+          "assignments": {
+            "assignments": [
+              {
+                "id": "a1",
+                "name": "api",
+                "value": "http://host.docker.internal:8016",
+                "type": "string"
+              }
+            ]
+          },
+          "includeOtherFields": true,
+          "options": {}
+        }
+      },
+      {
+        "id": "dedup",
+        "name": "Remover repetidos",
+        "type": "n8n-nodes-base.removeDuplicates",
+        "typeVersion": 2,
+        "position": [
+          440,
+          0
+        ],
+        "parameters": {
+          "operation": "removeItemsSeenInPreviousExecutions",
+          "logic": "removeItemsWithAlreadySeenKeyValues",
+          "dedupeValue": "={{ $json.body.id_externo }}",
+          "options": {
+            "scope": "node"
+          }
+        }
+      },
+      {
+        "id": "classificar",
+        "name": "Classificar",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.5,
+        "position": [
+          660,
+          0
+        ],
+        "parameters": {
+          "method": "POST",
+          "url": "={{ $('Configuração').item.json.api }}/triagem",
+          "authentication": "genericCredentialType",
+          "genericAuthType": "httpHeaderAuth",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ JSON.stringify({ texto: $json.body.texto }) }}",
+          "options": {}
+        },
+        "credentials": {
+          "httpHeaderAuth": {
+            "id": "apiTriagem16",
+            "name": "API da triagem"
+          }
+        },
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 2000
+      },
+      {
+        "id": "se-auto",
+        "name": "Segue sozinho?",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.4,
+        "position": [
+          880,
+          0
+        ],
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "strict",
+              "version": 3
+            },
+            "conditions": [
+              {
+                "id": "c1",
+                "leftValue": "={{ $json.destino }}",
+                "rightValue": "automatico",
+                "operator": {
+                  "type": "string",
+                  "operation": "equals"
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "options": {}
+        }
+      },
+      {
+        "id": "encaminhar-à-central",
+        "name": "Encaminhar à central",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.5,
+        "position": [
+          1100,
+          -120
+        ],
+        "parameters": {
+          "method": "POST",
+          "url": "={{ $('Configuração').item.json.api }}/central/encaminhamentos",
+          "authentication": "genericCredentialType",
+          "genericAuthType": "httpHeaderAuth",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ JSON.stringify({ fila: $json.fila, prioridade: $json.prioridade }) }}",
+          "options": {},
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "Idempotency-Key",
+                "value": "=portal:{{ $('Remover repetidos').item.json.body.id_externo }}"
+              }
+            ]
+          }
+        },
+        "credentials": {
+          "httpHeaderAuth": {
+            "id": "apiTriagem16",
+            "name": "API da triagem"
+          }
+        },
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 2000
+      },
+      {
+        "id": "abrir-revisão",
+        "name": "Abrir revisão",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.5,
+        "position": [
+          1100,
+          120
+        ],
+        "parameters": {
+          "method": "POST",
+          "url": "={{ $('Configuração').item.json.api }}/revisoes",
+          "authentication": "genericCredentialType",
+          "genericAuthType": "httpHeaderAuth",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ JSON.stringify({ referencia: 'portal:' + $('Remover repetidos').item.json.body.id_externo, texto: $('Remover repetidos').item.json.body.texto, sugestao: $json.fila, prioridade: $json.prioridade }) }}",
+          "options": {}
+        },
+        "credentials": {
+          "httpHeaderAuth": {
+            "id": "apiTriagem16",
+            "name": "API da triagem"
+          }
+        },
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 2000
+      }
+    ],
+    "connections": {
+      "Chamado do portal": {
+        "main": [
+          [
+            {
+              "node": "Configuração",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Configuração": {
+        "main": [
+          [
+            {
+              "node": "Remover repetidos",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Remover repetidos": {
+        "main": [
+          [
+            {
+              "node": "Classificar",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Classificar": {
+        "main": [
+          [
+            {
+              "node": "Segue sozinho?",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Segue sozinho?": {
+        "main": [
+          [
+            {
+              "node": "Encaminhar à central",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Abrir revisão",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "settings": {
+      "executionOrder": "v1",
+      "timezone": "America/Sao_Paulo",
+      "saveDataSuccessExecution": "all"
+    },
+    "active": false
+  }
+]

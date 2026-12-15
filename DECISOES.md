@@ -186,3 +186,42 @@ Guardado capítulo a capítulo: tecnologias, versões, conceitos apresentados e 
 | Lab 14 com modelo real | revisado sem execução (sem chave de API) |
 | Lab 15 (5 testes), comparação com 3 sementes e classificação com o adaptador | executado e validado, na CPU |
 | Lab 15, SFT generativo com TRL | revisado sem execução (sem GPU) |
+
+## Parte VI, primeira sessão (capítulos 16 a 18) — 15/12/2026
+
+- **Ambiente:** Python 3.14.6, Docker, CPU, sem GPU e sem chave de API. Versões do PyPI em
+  15/12/2026: pydantic-ai-slim 2.81.0, langgraph 1.3.3, langgraph-checkpoint-sqlite 3.2.0,
+  fastapi 0.168.1, scikit-learn 1.10, pydantic 2.14.4. n8n 3.6.4 (imagem `n8nio/n8n:3.6.4` do
+  Docker Hub; `docker.n8n.io` não resolvia no ambiente).
+- **Cap. 16, Lab 16:** triagem dos chamados em código (FastAPI com HMAC, fila no SQLite com
+  lease, trabalhadores, regras, TF-IDF do cap. 15 e segunda opinião por prompt) e no n8n. A
+  avaliação usa o conjunto de teste sintético do cap. 15. O fluxo do n8n foi importado,
+  publicado e executado de verdade no n8n 3.6.4 com 12 chamados. Ajustes do ambiente que não
+  são do leitor: `N8N_LISTEN_ADDRESS=0.0.0.0` (sem IPv6 aqui) e `extra_hosts` para alcançar a API
+  no host. A segunda opinião por modelo usa uma gravação escrita à mão (prompt
+  `triar-chamado` v1), sem chamada real.
+- **Cap. 17, Lab 17:** agente de suporte sem framework sobre `aurora_ia`. Os três chamados são
+  dirigidos por roteiros escritos à mão (`roteiros.py`), não por saídas de modelo. Tokens são
+  estimativas do provedor simulado. Dados de operação simulados (`dados/operacao.json`).
+- **Cap. 18, Lab 18:** o mesmo agente em PydanticAI 2.81 e LangGraph 1.3, com os mesmos
+  roteiros (no PydanticAI, por `FunctionModel`). O PydanticAI mostra um aviso e consulta
+  `info.pydantic.dev` ao rodar; a linha de comando e os testes desligam os dois por variável de
+  ambiente. A contagem de tokens do PydanticAI usa regras próprias e não é comparável à do
+  provedor simulado. Os outros frameworks do capítulo foram descritos a partir das páginas
+  oficiais dos pacotes (PyPI e Packagist em 15/12/2026), sem execução. O crewai 1.15.52 declara
+  Python abaixo de 3.14 (o pip recusa a instalação no 3.14; conferido).
+- **Diagramação:** `skill/scripts/montar.py` do kit mudou em dois pontos: a figura e a legenda
+  ficam juntas numa `minipage` (a legenda da figura 16.1 caía na página seguinte) e blocos de
+  código longos pedem `\needspace` de 5 linhas, para o cabeçalho não ficar sozinho no pé da
+  página.
+- **Diagramas:** fontes Mermaid das figuras 16.1, 16.2, 17.1 e 18.1 em `diagramas/`.
+
+| Item | Situação |
+| --- | --- |
+| Lab 16 (25 testes), avaliação e caminho em código com 20 chamados | executado e validado |
+| Lab 16, fluxo no n8n 3.6.4 com 12 chamados | executado e validado |
+| Lab 16, segunda opinião com modelo real | revisado sem execução (sem chave de API) |
+| Lab 17 (16 testes) e os três chamados com roteiros | executado e validado |
+| Lab 18 (12 testes), três versões e aprovação em outro processo | executado e validado |
+| Labs 17 e 18 com modelo real | revisado sem execução (sem chave de API) |
+| Caps. 19 e 20 (MCP e multiagentes) | não escritos; ficam para a próxima sessão |

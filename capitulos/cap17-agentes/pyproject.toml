@@ -1,0 +1,27 @@
+[project]
+name = "cap17-agentes"
+version = "0.1.0"
+description = "Laboratório 17: agente de suporte técnico sem framework, com limites e rastro de cada passo"
+requires-python = ">=3.14"
+dependencies = [
+    "aurora-ia",
+    "cap08-context-engineering",
+    "pydantic>=2.14",
+]
+
+[project.optional-dependencies]
+provedores = ["aurora-ia[provedores]"]
+
+[tool.uv.sources]
+aurora-ia = { path = "../../comum/python", editable = true }
+cap08-context-engineering = { path = "../cap08-context-engineering", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cap17"]

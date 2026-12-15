@@ -1,0 +1,38 @@
+{
+  "nota": "Retrato simulado da operação da Aurora em 15/12/2026, 09:40. Dados de exemplo, sem nome nem documento de cliente, como pede a regra de logs.",
+  "agora": "2026-12-15T09:40:00-03:00",
+  "servicos": {
+    "portal": {"situacao": "normal", "erros_pct": 0.4,
+               "p95_ms": 640},
+    "api-pedidos": {"situacao": "normal", "erros_pct": 0.9,
+                    "p95_ms": 410},
+    "faturamento": {"situacao": "normal", "erros_pct": 0.2,
+                    "p95_ms": 380},
+    "fila-de-jobs": {"situacao": "alerta",
+                     "parados": {"faturamento": 3, "boletos": 0,
+                                 "email": 1240, "importacao": 2},
+                     "mortos": {"email": 37}},
+    "nfe": {"situacao": "normal", "erros_pct": 0.0,
+            "p95_ms": 900}
+  },
+  "logs": [
+    {"em": "2026-12-15T07:55:02-03:00", "servico": "fila-de-jobs",
+     "nivel": "erro", "codigo": "EMAIL-SMTP-535",
+     "mensagem": "servidor de e-mail recusou a autenticação"},
+    {"em": "2026-12-15T07:55:40-03:00", "servico": "fila-de-jobs",
+     "nivel": "erro", "codigo": "EMAIL-SMTP-535",
+     "mensagem": "servidor de e-mail recusou a autenticação"},
+    {"em": "2026-12-15T08:31:10-03:00", "servico": "fila-de-jobs",
+     "nivel": "aviso", "codigo": "JOB-MORTO",
+     "mensagem": "job de e-mail foi para a fila de mortos"},
+    {"em": "2026-12-15T08:40:00-03:00", "servico": "fila-de-jobs",
+     "nivel": "alerta", "codigo": "FILA-500",
+     "mensagem": "fila email com mais de 500 jobs parados"},
+    {"em": "2026-12-15T09:12:44-03:00", "servico": "api-pedidos",
+     "nivel": "aviso", "codigo": "ERR-CRED-403",
+     "mensagem": "pedido recusado: crédito bloqueado (cliente 7)"},
+    {"em": "2026-12-15T09:38:51-03:00", "servico": "fila-de-jobs",
+     "nivel": "erro", "codigo": "EMAIL-SMTP-535",
+     "mensagem": "servidor de e-mail recusou a autenticação"}
+  ]
+}

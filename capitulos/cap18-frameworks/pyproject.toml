@@ -1,0 +1,28 @@
+[project]
+name = "cap18-frameworks"
+version = "0.1.0"
+description = "Laboratório 18: o agente do capítulo 17 refeito com PydanticAI e com LangGraph"
+requires-python = ">=3.14"
+dependencies = [
+    "aurora-ia",
+    "cap08-context-engineering",
+    "cap17-agentes",
+    "pydantic-ai-slim==2.81.0",
+    "langgraph==1.3.3",
+    "langgraph-checkpoint-sqlite==3.2.0",
+]
+
+[tool.uv.sources]
+aurora-ia = { path = "../../comum/python", editable = true }
+cap08-context-engineering = { path = "../cap08-context-engineering", editable = true }
+cap17-agentes = { path = "../cap17-agentes", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cap18"]

@@ -1,0 +1,9 @@
+%% Figura 16.2 — O fluxo da triagem de chamados
+flowchart TB
+  W[Webhook grava<br/>e enfileira] --> T[Trabalhador]
+  T --> R{{Uma regra<br/>casa?}}
+  R -->|sim| C[Central]
+  R -->|não| M{{Confiança<br/>no limiar?}}
+  M -->|sim| C
+  M -->|não| H[Revisão<br/>humana]
+  H --> C

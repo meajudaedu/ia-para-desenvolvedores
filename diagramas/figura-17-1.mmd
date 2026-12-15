@@ -1,0 +1,10 @@
+%% Figura 17.1 — O ciclo de um agente e quem decide cada parte
+flowchart TB
+  O[Objetivo] --> C[Código monta o contexto]
+  C --> M[Modelo escolhe o passo]
+  M --> L{{Limites<br/>permitem?}}
+  L -->|não| P[Para e registra]
+  L -->|sim| E[Código executa<br/>e registra no rastro]
+  E --> F{{Ferramenta<br/>final?}}
+  F -->|sim| P
+  F -->|não| C

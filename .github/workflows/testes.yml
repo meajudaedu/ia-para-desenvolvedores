@@ -25,6 +25,9 @@ jobs:
           - capitulos/cap13-embeddings
           - capitulos/cap14-rag
           - capitulos/cap15-fine-tuning
+          - capitulos/cap16-workflows
+          - capitulos/cap17-agentes
+          - capitulos/cap18-frameworks
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

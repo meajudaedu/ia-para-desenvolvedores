@@ -1,0 +1,9 @@
+%% Figura 18.1 — O agente de suporte como grafo no LangGraph
+flowchart TB
+    S([início]) --> P[pensar]
+    P -->|ferramenta| A[agir]
+    A -->|continua| P
+    A -->|resposta| V{{aprovar: pausa<br/>e checkpoint}}
+    A -->|escalado ou freio| F([fim])
+    P -->|limite| F
+    V -->|decisão| F

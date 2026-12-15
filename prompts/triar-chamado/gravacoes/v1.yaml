@@ -1,0 +1,8 @@
+prompt_sha256: 039ce513460a93ea68e91a176444f49116e98dbfbcd9e2a1e7f5efaaa14d35c8
+origem: escrita à mão para testar o arnês, não é saída de modelo;
+  grave com um modelo real usando --gravar
+respostas:
+  boleto-duplicado: financeiro
+  xml-sumiu: fiscal
+  so-o-numero: indefinido
+  carga-avariada: logistica

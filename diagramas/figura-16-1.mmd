@@ -1,0 +1,14 @@
+%% Figura 16.1 — A queda entre o efeito e a conclusão
+sequenceDiagram
+  participant T1 as Trabalhador 1
+  participant F as Fila
+  participant C as Central
+  participant T2 as Trabalhador 2
+  T1->>F: pega a tarefa (prazo 60 s)
+  T1->>C: encaminhar portal:P-1
+  C-->>T1: criado
+  Note over T1,F: cai antes de concluir
+  T2->>F: prazo venceu, pega de novo
+  T2->>C: encaminhar portal:P-1
+  C-->>T2: já existia
+  T2->>F: concluída
