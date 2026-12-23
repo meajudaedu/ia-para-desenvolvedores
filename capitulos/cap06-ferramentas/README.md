@@ -7,8 +7,12 @@
 uv sync
 git checkout -b agente/desconto-volume
 # peça ao agente a tarefa descrita no capítulo
+git status && git diff HEAD             # revise, inclusive os arquivos novos
+git add <arquivos revisados> && git commit -m "Desconto por volume"
 uv run python ferramentas/verificar_branch.py main
 ```
+
+O verificador compara `main...HEAD`: ele só enxerga o que já está em commit na branch.
 
 A verificação reprova: trabalho direto na `main`, arquivo protegido alterado, possível segredo
 no diff, diff grande demais e testes falhando. A pasta deste laboratório não depende do pacote `aurora_ia` e traz a solução pronta em

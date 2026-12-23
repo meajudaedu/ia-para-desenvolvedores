@@ -19,6 +19,10 @@ uv run python -m cap16.revisar
 uv run python -m cap16.revisar portal:P-1017 --fila sistema --por lucas
 ```
 
+Guarde os valores no `.env` da raiz. Em cada terminal novo, carregue o arquivo antes de rodar:
+`set -a; . ../../.env; set +a`. A versão no n8n usa também `AURORA_N8N_WEBHOOK_TOKEN` e pede o
+`envsubst` (pacote gettext), que lê as variáveis do terminal, e não o `.env`.
+
 - `src/cap16/banco.py`: tabelas; chamado e tarefa na mesma transação.
 - `src/cap16/regras.py`: regras fixas de fila e de prioridade.
 - `src/cap16/classificador.py`: a cascata e a segunda opinião
