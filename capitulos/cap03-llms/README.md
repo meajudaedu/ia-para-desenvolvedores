@@ -1,7 +1,7 @@
 # Capítulo 3 — Como funcionam as LLMs
 
 **Laboratório 3:** bancada de parâmetros de geração e de consumo de tokens.
-No livro: páginas 38 a 52.
+No livro: páginas 38 a 51.
 
 **Pré-requisitos:** Python 3.14, `uv` e pelo menos um provedor para a medição real. Sem chave de API,
 use o Ollama (instalação na página 72 do livro).

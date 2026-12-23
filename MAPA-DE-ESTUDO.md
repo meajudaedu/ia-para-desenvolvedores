@@ -1,5 +1,5 @@
 # Inteligência Artificial para Desenvolvedores
-## Mapa de estudo · Eduardo Andrade e Melissa Andrade · Edição 1.0, v3
+## Mapa de estudo · Eduardo Andrade e Melissa Andrade · Edição 1.0, v4
 
 Os números são os impressos no livro. Some seis para chegar à página do PDF. Cada link abre a pasta da atividade na [edição 1.0 do GitHub](https://github.com/meajudaedu/ia-para-desenvolvedores/tree/edicao-1.0).
 
